@@ -3115,5 +3115,33 @@
   "tags": [],
   "image": "images/stages-of-a-genocide.jpg",
   "link": "analysis/stages-of-genocide.html"
+},
+{
+  "id": 125,
+  "year": "1000–1612",
+  "sortYear": 1000,
+  "category": "Islamic Jihad",
+  "title": "Hindus Slaughtered by Islamists",
+  "summary": "Chronicles of Islamic rule in India from 1000 AD onwards record massacres, mass enslavement, forced conversions and the destruction of temples under successive rulers.",
+  "figure": "~400 million",
+  "figureLabel": "Hindus Killed, Enslaved or Forcibly Converted",
+  "number": 550000,
+  "type": [
+    "Slavery",
+    "Murder",
+    "Forced Conversion",
+    "Rape"
+  ],
+  "geography": {
+    "country": "India",
+    "state": null
+  },
+  "tags": [
+    "Slavery",
+    "Murder"
+  ],
+  "image": "images/ghazni.jpg",
+  "link": "islamic-jihad/hindus-slaughtered-by-islamists.html",
+  "historicalDate": ""
 }
 ]
