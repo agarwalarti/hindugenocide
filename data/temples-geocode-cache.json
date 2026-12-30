@@ -1,4 +1,872 @@
 {
+ "Achalpur|Amravati|Maharashtra|India": {
+  "lat": 21.24079,
+  "lon": 77.4278,
+  "matched": "Achalpur, Amravati, Maharashtra, India",
+  "precision": "town",
+  "query": "Achalpur, Amravati, Maharashtra"
+ },
+ "Acharwak|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Adoni|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.62614,
+  "lon": 77.27237,
+  "matched": "Adoni, Kurnool, Andhra Pradesh, 518301, India",
+  "precision": "town",
+  "query": "Adoni, Kurnool, Andhra Pradesh"
+ },
+ "Afzalpur|Vijayapura|Karnataka|India": {
+  "lat": 17.20058,
+  "lon": 76.36058,
+  "matched": "Afzalpur, Afzalpura taluku, Kalaburagi, Karnataka, 585301, India",
+  "precision": "town",
+  "query": "Afzalpur, Karnataka"
+ },
+ "Agartal|Shajapur|Madhya Pradesh|India": {
+  "lat": 23.4171,
+  "lon": 76.60748,
+  "matched": "Shajapur, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Shajapur, Madhya Pradesh"
+ },
+ "Agra|Agra|Uttar Pradesh|India": {
+  "lat": 27.17526,
+  "lon": 78.00982,
+  "matched": "Agra, Uttar Pradesh, 280001, India",
+  "precision": "town",
+  "query": "Agra, Agra, Uttar Pradesh"
+ },
+ "Ahmedabad|Ahmedabad|Gujarat|India": {
+  "lat": 23.02154,
+  "lon": 72.58006,
+  "matched": "Ahmedabad, Gujarat, 380001, India",
+  "precision": "town",
+  "query": "Ahmedabad, Ahmedabad, Gujarat"
+ },
+ "Ajaigarh|Panna|Madhya Pradesh|India": {
+  "lat": 24.90291,
+  "lon": 80.25787,
+  "matched": "Ajaigarh, Ajaigarh Tahsil, Panna, Madhya Pradesh, 488220, India",
+  "precision": "town",
+  "query": "Ajaigarh, Panna, Madhya Pradesh"
+ },
+ "Ajmer|Ajmer|Rajasthan|India": {
+  "lat": 26.4691,
+  "lon": 74.639,
+  "matched": "Ajmer, Ajmer Tehsil, Ajmer, Rajasthan, India",
+  "precision": "town",
+  "query": "Ajmer, Ajmer, Rajasthan"
+ },
+ "Akbarpur|Ayodhya|Uttar Pradesh|India": {
+  "lat": 26.42007,
+  "lon": 82.53825,
+  "matched": "Akbarpur, Ambedkar Nagar, Uttar Pradesh, 224122, India",
+  "precision": "town",
+  "query": "Akbarpur, Uttar Pradesh"
+ },
+ "Akot|Akola|Maharashtra|India": {
+  "lat": 21.04746,
+  "lon": 77.05528,
+  "matched": "Akot, Akola District, Maharashtra, India",
+  "precision": "town",
+  "query": "Akot, Akola, Maharashtra"
+ },
+ "Alamgir Hill|Cuttack|Odisha|India": {
+  "lat": 20.4686,
+  "lon": 85.8792,
+  "matched": "Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",
+  "precision": "district",
+  "query": "Cuttack, Odisha"
+ },
+ "Alampur|Mahabubnagar|Telangana|India": {
+  "lat": 15.87996,
+  "lon": 78.13508,
+  "matched": "Alampur, Alampur mandal, Jogulamba Gadwal, Telangana, 509152, India",
+  "precision": "town",
+  "query": "Alampur, Telangana"
+ },
+ "Alapur|Budaun|Uttar Pradesh|India": {
+  "lat": 26.45258,
+  "lon": 82.89852,
+  "matched": "Alapur, Allapur, Ambedkar Nagar, Uttar Pradesh, 224181, India",
+  "precision": "town",
+  "query": "Alapur, Uttar Pradesh"
+ },
+ "Alapur|Morena|Madhya Pradesh|India": {
+  "lat": 26.34339,
+  "lon": 77.81917,
+  "matched": "Alapur, Joura Tahsil, Morena, Madhya Pradesh, 476221, India",
+  "precision": "town",
+  "query": "Alapur, Morena, Madhya Pradesh"
+ },
+ "Aligarh|Aligarh|Uttar Pradesh|India": {
+  "lat": 27.88154,
+  "lon": 78.06902,
+  "matched": "Aligarh, Koil, Aligarh, Uttar Pradesh, 202001, India",
+  "precision": "town",
+  "query": "Aligarh, Aligarh, Uttar Pradesh"
+ },
+ "Almel|Shivamogga|Karnataka|India": {
+  "lat": 13.93261,
+  "lon": 75.57498,
+  "matched": "Shivamogga, Shivamogga taluk, Shimoga, Karnataka, 577201, India",
+  "precision": "district",
+  "query": "Shivamogga, Karnataka"
+ },
+ "Alnavar|Dharwad|Karnataka|India": {
+  "lat": 15.42719,
+  "lon": 74.73839,
+  "matched": "Alnavar, Alnavara taluku, Dharwad, Karnataka, 581103, India",
+  "precision": "town",
+  "query": "Alnavar, Dharwad, Karnataka"
+ },
+ "Alwar|Alwar|Rajasthan|India": {
+  "lat": 27.56459,
+  "lon": 76.61322,
+  "matched": "Alwar, Alwar Tehsil, Alwar, Rajasthan, India",
+  "precision": "town",
+  "query": "Alwar, Alwar, Rajasthan"
+ },
+ "Amarpur|Nagaur|Rajasthan|India": {
+  "lat": 27.40317,
+  "lon": 74.54782,
+  "matched": "Amarpur, Didwana Tehsil, Didwana-Kuchaman, Rajasthan, India",
+  "precision": "town",
+  "query": "Amarpur, Rajasthan"
+ },
+ "Amba Jogi|Ahilyanagar|Maharashtra|India": {
+  "lat": 19.09295,
+  "lon": 74.74935,
+  "matched": "Ahilyanagar, Nagar Subdistrict, Ahilyanagar District, Maharashtra, 414001, India",
+  "precision": "district",
+  "query": "Ahilyanagar, Maharashtra"
+ },
+ "Ambahata|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.85747,
+  "lon": 77.33515,
+  "matched": "Ambahata, Nakur, Saharanpur, Uttar Pradesh, 247340, India",
+  "precision": "town",
+  "query": "Ambahata, Saharanpur, Uttar Pradesh"
+ },
+ "Ambasamudram|Tirunelveli|Tamil Nadu|India": {
+  "lat": 8.70866,
+  "lon": 77.34547,
+  "matched": "Ambasamudram, Tirunelveli, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Ambasamudram, Tirunelveli, Tamil Nadu"
+ },
+ "Amber|Jaipur|Rajasthan|India": {
+  "lat": 26.98883,
+  "lon": 75.85589,
+  "matched": "Amber, Jaipur Municipal Corporation, Amber Tehsil, Jaipur, Rajasthan, 303101, India",
+  "precision": "town",
+  "query": "Amber, Jaipur, Rajasthan"
+ },
+ "Amburher|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Amer|Vaishali|Bihar|India": {
+  "lat": 25.74917,
+  "lon": 85.39722,
+  "matched": "Vaishali, Bihar, India",
+  "precision": "district",
+  "query": "Vaishali, Bihar"
+ },
+ "Amethi|Sultanpur|Uttar Pradesh|India": {
+  "lat": 26.34627,
+  "lon": 81.6252,
+  "matched": "Amethi, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Amethi, Uttar Pradesh"
+ },
+ "Ammapettah|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Amner|Amravati|Maharashtra|India": {
+  "lat": 21.39277,
+  "lon": 78.40394,
+  "matched": "Amner, Warud, Amravati, Maharashtra, India",
+  "precision": "town",
+  "query": "Amner, Amravati, Maharashtra"
+ },
+ "Amod|Bharuch|Gujarat|India": {
+  "lat": 21.99078,
+  "lon": 72.87063,
+  "matched": "Amod, Amod Taluka, Bharuch, Gujarat, 392110, India",
+  "precision": "town",
+  "query": "Amod, Bharuch, Gujarat"
+ },
+ "Amoljhori|Munger|Bihar|India": {
+  "lat": 25.22029,
+  "lon": 86.51615,
+  "matched": "Munger, Bihar, India",
+  "precision": "district",
+  "query": "Munger, Bihar"
+ },
+ "Amran|Jamnagar|Gujarat|India": {
+  "lat": 22.82688,
+  "lon": 70.55727,
+  "matched": "Amran, Jodiya Taluka, Jamnagar, Gujarat, India",
+  "precision": "town",
+  "query": "Amran, Jamnagar, Gujarat"
+ },
+ "Amroha|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.79526,
+  "lon": 78.34362,
+  "matched": "Amroha, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Amroha, Uttar Pradesh"
+ },
+ "Amthua|Gaya|Bihar|India": {
+  "lat": 24.79644,
+  "lon": 85.00796,
+  "matched": "Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India",
+  "precision": "district",
+  "query": "Gaya, Bihar"
+ },
+ "Anandapur|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Andol|Medak|Telangana|India": {
+  "lat": 17.93751,
+  "lon": 78.21174,
+  "matched": "Medak, Telangana, India",
+  "precision": "district",
+  "query": "Medak, Telangana"
+ },
+ "Annamalai|Coimbatore|Tamil Nadu|India": {
+  "lat": 13.02448,
+  "lon": 80.25394,
+  "matched": "Raja Annamalai Puram, Zone 9 Teynampet, Chennai, Chennai Metropolitan Area, Mylapore, Chennai District, Tamil Nadu, 600028, India",
+  "precision": "town",
+  "query": "Annamalai, Tamil Nadu"
+ },
+ "Antur Fort|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.87726,
+  "lon": 75.33902,
+  "matched": "Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India",
+  "precision": "district",
+  "query": "Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Aonla|Bareilly|Uttar Pradesh|India": {
+  "lat": 28.33666,
+  "lon": 79.19083,
+  "matched": "Aonla, Bareilly, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Aonla, Bareilly, Uttar Pradesh"
+ },
+ "Apti|Satara|Maharashtra|India": {
+  "lat": 20.6931,
+  "lon": 78.28066,
+  "matched": "Apti, Deoli, Wardha, Maharashtra, India",
+  "precision": "town",
+  "query": "Apti, Maharashtra"
+ },
+ "Arcot|North Arcot|Tamil Nadu|India": {
+  "lat": 12.90789,
+  "lon": 79.32039,
+  "matched": "Arcot, Ranipet, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Arcot, Tamil Nadu"
+ },
+ "Arni|North Arcot|Tamil Nadu|India": {
+  "lat": 12.6677,
+  "lon": 79.28528,
+  "matched": "Arani, Tiruvannamalai, Tamil Nadu, 632301, India",
+  "precision": "town",
+  "query": "Arni, Tamil Nadu"
+ },
+ "Ashti|Wardha|Maharashtra|India": {
+  "lat": 21.20566,
+  "lon": 78.18279,
+  "matched": "Ashti, Wardha, Maharashtra, India",
+  "precision": "town",
+  "query": "Ashti, Wardha, Maharashtra"
+ },
+ "Asirgarh|Khargone|Madhya Pradesh|India": {
+  "lat": 21.47174,
+  "lon": 76.29251,
+  "matched": "Asirgarh, Nepanagar Tahsil, Burhanpur, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Asirgarh, Madhya Pradesh"
+ },
+ "Asla|Varanasi|Uttar Pradesh|India": {
+  "lat": 25.33565,
+  "lon": 83.00763,
+  "matched": "Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+  "precision": "district",
+  "query": "Varanasi, Uttar Pradesh"
+ },
+ "Atranjikhera|Etah|Uttar Pradesh|India": {
+  "lat": 27.55504,
+  "lon": 78.59922,
+  "matched": "Etah, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Etah, Uttar Pradesh"
+ },
+ "Augasi|Banda|Uttar Pradesh|India": {
+  "lat": 25.44385,
+  "lon": 80.55952,
+  "matched": "Banda, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Banda, Uttar Pradesh"
+ },
+ "Auraiya|Etawah|Uttar Pradesh|India": {
+  "lat": 26.65582,
+  "lon": 79.51608,
+  "matched": "Auraiya, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Auraiya, Uttar Pradesh"
+ },
+ "Aurangabad Sayyid|Bulandshahr|Uttar Pradesh|India": {
+  "lat": 28.38741,
+  "lon": 77.97438,
+  "matched": "Bulandshahr, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Bulandshahr, Uttar Pradesh"
+ },
+ "Ausa|Dharashiv|Maharashtra|India": {
+  "lat": 18.25102,
+  "lon": 76.50096,
+  "matched": "Ausa, Latur District, Maharashtra, 413520, India",
+  "precision": "town",
+  "query": "Ausa, Maharashtra"
+ },
+ "Ayodhya|Ayodhya|Uttar Pradesh|India": {
+  "lat": 26.79907,
+  "lon": 82.20523,
+  "matched": "Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",
+  "precision": "town",
+  "query": "Ayodhya, Ayodhya, Uttar Pradesh"
+ },
+ "Azampur|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.65165,
+  "lon": 78.77197,
+  "matched": "Azampur, Bilari, Moradabad, Uttar Pradesh, 244415, India",
+  "precision": "town",
+  "query": "Azampur, Moradabad, Uttar Pradesh"
+ },
+ "Baba Budan|Chikkamagaluru|Karnataka|India": {
+  "lat": 13.40587,
+  "lon": 75.63876,
+  "matched": "Chikkamagaluru, Karnataka, India",
+  "precision": "district",
+  "query": "Chikkamagaluru, Karnataka"
+ },
+ "Bachhraon|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.87966,
+  "lon": 78.80953,
+  "matched": "Moradabad, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Moradabad, Uttar Pradesh"
+ },
+ "Badami|Vijayapura|Karnataka|India": {
+  "lat": 15.92039,
+  "lon": 75.68079,
+  "matched": "Badami, Badami taluku, Bagalkote, Karnataka, 587201, India",
+  "precision": "town",
+  "query": "Badami, Karnataka"
+ },
+ "Badausa|Banda|Uttar Pradesh|India": {
+  "lat": 25.2418,
+  "lon": 80.65787,
+  "matched": "Badausa, Atarra, Banda, Uttar Pradesh, 210202, India",
+  "precision": "town",
+  "query": "Badausa, Banda, Uttar Pradesh"
+ },
+ "Badgam|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.03664,
+  "lon": 74.72254,
+  "matched": "Badgam tehsil, Budgam, Jammu and Kashmir, India",
+  "precision": "town",
+  "query": "Badgam, Kashmir, Jammu and Kashmir"
+ },
+ "Badi Khatu|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Bahadurgarh|Patiala|Punjab|India": {
+  "lat": 30.19974,
+  "lon": 76.23439,
+  "matched": "Bahadurgarh, Tarkhan Majra, Samana Tahsil, Patiala, Punjab, 147101, India",
+  "precision": "town",
+  "query": "Bahadurgarh, Patiala, Punjab"
+ },
+ "Bahraich|Bahraich|Uttar Pradesh|India": {
+  "lat": 27.5752,
+  "lon": 81.5954,
+  "matched": "Bahraich, Uttar Pradesh, 271801, India",
+  "precision": "town",
+  "query": "Bahraich, Bahraich, Uttar Pradesh"
+ },
+ "Bahror|Alwar|Rajasthan|India": {
+  "lat": 27.414,
+  "lon": 76.61704,
+  "matched": "Alwar, Rajasthan, India",
+  "precision": "district",
+  "query": "Alwar, Rajasthan"
+ },
+ "Baidia|Khargone|Madhya Pradesh|India": {
+  "lat": 21.95447,
+  "lon": 75.75212,
+  "matched": "Khargone, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Khargone, Madhya Pradesh"
+ },
+ "Bakalia|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Balandu|Pabna||Bangladesh": {
+  "lat": 24.00681,
+  "lon": 89.24483,
+  "matched": "Pabna, Pabna Sadar Upazila, Pabna District, Rajshahi Division, 6600, Bangladesh",
+  "precision": "district",
+  "query": "Pabna, Bangladesh"
+ },
+ "Balapir|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Balapur|Akola|Maharashtra|India": {
+  "lat": 20.7327,
+  "lon": 76.83633,
+  "matched": "Balapur, Akola District, Maharashtra, India",
+  "precision": "town",
+  "query": "Balapur, Akola, Maharashtra"
+ },
+ "Balasore|Balasore|Odisha|India": {
+  "lat": 21.50171,
+  "lon": 86.92167,
+  "matched": "Balasore, Baleshwar (M), Baleshwar, Odisha, 756001, India",
+  "precision": "town",
+  "query": "Balasore, Odisha"
+ },
+ "Balkonda|Nizamabad|Telangana|India": {
+  "lat": 18.87272,
+  "lon": 78.3358,
+  "matched": "Balkonda, Balkonda mandal, Nizamabad, Telangana, 503217, India",
+  "precision": "town",
+  "query": "Balkonda, Nizamabad, Telangana"
+ },
+ "Ballari|Ballari|Karnataka|India": {
+  "lat": 15.14302,
+  "lon": 76.91733,
+  "matched": "Ballari, Bellary taluk, Ballari, Karnataka, 583101, India",
+  "precision": "town",
+  "query": "Ballari, Ballari, Karnataka"
+ },
+ "Balur|Dharwad|Karnataka|India": {
+  "lat": 13.14823,
+  "lon": 75.51088,
+  "matched": "Balur, Mudigere taluk, Chikkamagaluru, Karnataka, 577122, India",
+  "precision": "town",
+  "query": "Balur, Karnataka"
+ },
+ "Bangarmau|Unao|Uttar Pradesh|India": {
+  "lat": 26.89164,
+  "lon": 80.21506,
+  "matched": "Bangarmau, Safipur, Unnao, Uttar Pradesh, 241500, India",
+  "precision": "town",
+  "query": "Bangarmau, Uttar Pradesh"
+ },
+ "Bania Pukur|Kolkata|West Bengal|India": {
+  "lat": 22.57265,
+  "lon": 88.3639,
+  "matched": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+  "precision": "district",
+  "query": "Kolkata, West Bengal"
+ },
+ "Baniyachung|Sylhet||Bangladesh": {
+  "lat": 24.73589,
+  "lon": 91.68525,
+  "matched": "Sylhet Division, Bangladesh",
+  "precision": "district",
+  "query": "Sylhet, Bangladesh"
+ },
+ "Bankapur|Dharwad|Karnataka|India": {
+  "lat": 14.92174,
+  "lon": 75.26393,
+  "matched": "Bankapur, Shiggaon taluk, Haveri, Karnataka, 581202, India",
+  "precision": "town",
+  "query": "Bankapur, Karnataka"
+ },
+ "Barambad|Bharatpur|Rajasthan|India": {
+  "lat": 27.0247,
+  "lon": 77.29201,
+  "matched": "Bharatpur, Rajasthan, India",
+  "precision": "district",
+  "query": "Bharatpur, Rajasthan"
+ },
+ "Baran|Kota|Rajasthan|India": {
+  "lat": 25.09819,
+  "lon": 76.51699,
+  "matched": "Baran, Baran Tehsil, Baran, Rajasthan, 325205, India",
+  "precision": "town",
+  "query": "Baran, Kota, Rajasthan"
+ },
+ "Barauda|Ratlam|Madhya Pradesh|India": {
+  "lat": 23.5075,
+  "lon": 80.67827,
+  "matched": "Barauda, Chandia Tahsil, Umaria, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Barauda, Madhya Pradesh"
+ },
+ "Bareilly|Bareilly|Uttar Pradesh|India": {
+  "lat": 28.45823,
+  "lon": 79.40475,
+  "matched": "Bareilly, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Bareilly, Bareilly, Uttar Pradesh"
+ },
+ "Bari|Bharatpur|Rajasthan|India": {
+  "lat": 27.10742,
+  "lon": 77.08915,
+  "matched": "Amoli Bari, Weir Tehsil, Bharatpur, Rajasthan, 321407, India",
+  "precision": "town",
+  "query": "Bari, Bharatpur, Rajasthan"
+ },
+ "Bari|Dholpur|Rajasthan|India": {
+  "lat": 26.64694,
+  "lon": 77.61565,
+  "matched": "Bari, Bari Tehsil, Dhaulpur, Rajasthan, 328021, India",
+  "precision": "town",
+  "query": "Bari, Rajasthan"
+ },
+ "Barmih-ka-Khera|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.40742,
+  "lon": 78.48214,
+  "matched": "Bijnor, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Bijnor, Uttar Pradesh"
+ },
+ "Barnagar|Ujjain|Madhya Pradesh|India": {
+  "lat": 23.05104,
+  "lon": 75.37971,
+  "matched": "Barnagar, Badnagar Tahsil, Ujjain, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Barnagar, Ujjain, Madhya Pradesh"
+ },
+ "Barnawa|Meerut|Uttar Pradesh|India": {
+  "lat": 29.11518,
+  "lon": 77.4289,
+  "matched": "Barnawa, Baraut, Baghpat, Uttar Pradesh, 250345, India",
+  "precision": "town",
+  "query": "Barnawa, Uttar Pradesh"
+ },
+ "Barwala|Hisar|Haryana|India": {
+  "lat": 29.35631,
+  "lon": 75.93262,
+  "matched": "Barwala, Hisar, Haryana, India",
+  "precision": "town",
+  "query": "Barwala, Hisar, Haryana"
+ },
+ "Basarh|Vaishali|Bihar|India": {
+  "lat": 25.74917,
+  "lon": 85.39722,
+  "matched": "Vaishali, Bihar, India",
+  "precision": "district",
+  "query": "Vaishali, Bihar"
+ },
+ "Basavpatna|Shivamogga|Karnataka|India": {
+  "lat": 13.93261,
+  "lon": 75.57498,
+  "matched": "Shivamogga, Shivamogga taluk, Shimoga, Karnataka, 577201, India",
+  "precision": "district",
+  "query": "Shivamogga, Karnataka"
+ },
+ "Basim|Akola|Maharashtra|India": {
+  "lat": 20.76181,
+  "lon": 77.19212,
+  "matched": "Akola District, Maharashtra, India",
+  "precision": "district",
+  "query": "Akola, Maharashtra"
+ },
+ "Basni|Nagaur|Rajasthan|India": {
+  "lat": 27.17118,
+  "lon": 73.64503,
+  "matched": "Basni, Nagaur Tehsil, Nagaur, Rajasthan, 341021, India",
+  "precision": "town",
+  "query": "Basni, Nagaur, Rajasthan"
+ },
+ "Basoda|Vidisha|Madhya Pradesh|India": {
+  "lat": 23.85488,
+  "lon": 77.91014,
+  "matched": "Basoda, Basoda Tahsil, Vidisha, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Basoda, Vidisha, Madhya Pradesh"
+ },
+ "Basu-Bihar|Dinajpur|West Bengal|India": {
+  "lat": 25.87214,
+  "lon": 87.96199,
+  "matched": "Uttar Dinajpur, West Bengal, India",
+  "precision": "district",
+  "query": "Dinajpur, West Bengal"
+ },
+ "Batala|Gurdaspur|Punjab|India": {
+  "lat": 31.8193,
+  "lon": 75.19999,
+  "matched": "Batala, Batala Tahsil, Gurdaspur, Punjab, 143505, India",
+  "precision": "town",
+  "query": "Batala, Gurdaspur, Punjab"
+ },
+ "Bathinda|Bathinda|Punjab|India": {
+  "lat": 30.20679,
+  "lon": 74.94637,
+  "matched": "Bathinda, Bathinda Tahsil, Bathinda, Punjab, 151001, India",
+  "precision": "town",
+  "query": "Bathinda, Bathinda, Punjab"
+ },
+ "Bawal|Gurugram|Haryana|India": {
+  "lat": 28.05969,
+  "lon": 76.57662,
+  "matched": "Bawal, Rewari, Haryana, India",
+  "precision": "town",
+  "query": "Bawal, Haryana"
+ },
+ "Bawal|Patiala|Punjab|India": {
+  "lat": 30.20928,
+  "lon": 76.33972,
+  "matched": "Patiala, Punjab, India",
+  "precision": "district",
+  "query": "Patiala, Punjab"
+ },
+ "Bayana|Bharatpur|Rajasthan|India": {
+  "lat": 26.90594,
+  "lon": 77.29245,
+  "matched": "Bayana, Bayana Tehsil, Bharatpur, Rajasthan, 321401, India",
+  "precision": "town",
+  "query": "Bayana, Bharatpur, Rajasthan"
+ },
+ "Beed|Beed|Maharashtra|India": {
+  "lat": 18.99041,
+  "lon": 75.75423,
+  "matched": "Beed, Beed District, Maharashtra, 431122, India",
+  "precision": "town",
+  "query": "Beed, Beed, Maharashtra"
+ },
+ "Begamganj|Noakhali||Bangladesh": {
+  "lat": 25.7705,
+  "lon": 89.71378,
+  "matched": "Begamganj, Begamganj Union, Ulipur Upazila, Kurigram District, Rangpur Division, Bangladesh",
+  "precision": "town",
+  "query": "Begamganj, Bangladesh"
+ },
+ "Begampur|Solapur|Maharashtra|India": {
+  "lat": 17.56657,
+  "lon": 75.57223,
+  "matched": "Begampur, Mohol, Solapur District, Maharashtra, India",
+  "precision": "town",
+  "query": "Begampur, Solapur, Maharashtra"
+ },
+ "Begumpur|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Bekkunal|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Belagavi|Belagavi|Karnataka|India": {
+  "lat": 15.85727,
+  "lon": 74.50693,
+  "matched": "Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+  "precision": "town",
+  "query": "Belagavi, Belagavi, Karnataka"
+ },
+ "Berasia|Bhopal|Madhya Pradesh|India": {
+  "lat": 23.62992,
+  "lon": 77.42517,
+  "matched": "Berasia, Berasia Tahsil, Bhopal, Madhya Pradesh, 463106, India",
+  "precision": "town",
+  "query": "Berasia, Bhopal, Madhya Pradesh"
+ },
+ "Berchampa|24 Parganas|West Bengal|India": {
+  "lat": 22.69268,
+  "lon": 88.66258,
+  "matched": "North 24 Parganas, West Bengal, India",
+  "precision": "district",
+  "query": "24 Parganas, West Bengal"
+ },
+ "Bet Dwarka|Jamnagar|Gujarat|India": {
+  "lat": 22.44928,
+  "lon": 69.10092,
+  "matched": "Bet Dwarka, Beyt, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361330, India",
+  "precision": "town",
+  "query": "Bet Dwarka, Gujarat"
+ },
+ "Bhadgaon|Khandwa|Madhya Pradesh|India": {
+  "lat": 21.97698,
+  "lon": 76.56753,
+  "matched": "Khandwa, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Khandwa, Madhya Pradesh"
+ },
+ "Bhado Sarai|Barabanki|Uttar Pradesh|India": {
+  "lat": 26.94214,
+  "lon": 81.38561,
+  "matched": "Barabanki, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Barabanki, Uttar Pradesh"
+ },
+ "Bhadole|Kolhapur|Maharashtra|India": {
+  "lat": 16.70284,
+  "lon": 74.24053,
+  "matched": "Kolhapur, Karvir, Kolhapur District, Maharashtra, 416003, India",
+  "precision": "district",
+  "query": "Kolhapur, Maharashtra"
+ },
+ "Bhadreshwar|Kachchh|Gujarat|India": {
+  "lat": 22.91018,
+  "lon": 69.89942,
+  "matched": "Bhadresar, Mundra Taluka, Kachchh, Gujarat, India",
+  "precision": "town",
+  "query": "Bhadreshwar, Kachchh, Gujarat"
+ },
+ "Bhagalpur|Bhagalpur|Bihar|India": {
+  "lat": 25.24948,
+  "lon": 86.98281,
+  "matched": "Bhagalpur, Jagdishpur, Bhagalpur, Bihar, 812001, India",
+  "precision": "town",
+  "query": "Bhagalpur, Bhagalpur, Bihar"
+ },
+ "Bhaisa|Nanded|Maharashtra|India": {
+  "lat": 19.09427,
+  "lon": 77.48326,
+  "matched": "Nanded District, Maharashtra, India",
+  "precision": "district",
+  "query": "Nanded, Maharashtra"
+ },
+ "Bhamer|Dhule|Maharashtra|India": {
+  "lat": 21.06509,
+  "lon": 74.33433,
+  "matched": "Bhamer, Sakri Taluka, Dhule District, Maharashtra, 424305, India",
+  "precision": "town",
+  "query": "Bhamer, Dhule, Maharashtra"
+ },
+ "Bharuch|Bharuch|Gujarat|India": {
+  "lat": 21.70804,
+  "lon": 72.99569,
+  "matched": "Bharuch, Bharuch Taluka, Bharuch, Gujarat, India",
+  "precision": "town",
+  "query": "Bharuch, Bharuch, Gujarat"
+ },
+ "Bhatkal|Uttara Kannada|Karnataka|India": {
+  "lat": 13.98736,
+  "lon": 74.55441,
+  "matched": "Bhatkal, Bhatkal taluk, Uttara Kannada, Karnataka, 581320, India",
+  "precision": "town",
+  "query": "Bhatkal, Uttara Kannada, Karnataka"
+ },
+ "Bhaturia|Rajshahi||Bangladesh": {
+  "lat": 23.86202,
+  "lon": 91.05723,
+  "matched": "Bhaturia, Nabinagar Upazila, Brahmanbaria District, Chattogram Division, Bangladesh",
+  "precision": "town",
+  "query": "Bhaturia, Bangladesh"
+ },
+ "Bhikangaon|Khargone|Madhya Pradesh|India": {
+  "lat": 22.01899,
+  "lon": 76.11708,
+  "matched": "Bhikangaon, Bhikangaon Tahsil, Khargone, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Bhikangaon, Khargone, Madhya Pradesh"
+ },
+ "Bhingar|Ahilyanagar|Maharashtra|India": {
+  "lat": 19.09295,
+  "lon": 74.74935,
+  "matched": "Ahilyanagar, Nagar Subdistrict, Ahilyanagar District, Maharashtra, 414001, India",
+  "precision": "district",
+  "query": "Ahilyanagar, Maharashtra"
+ },
+ "Bhitri|Ghazipur|Uttar Pradesh|India": {
+  "lat": 25.60349,
+  "lon": 83.50759,
+  "matched": "Ghazipur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Ghazipur, Uttar Pradesh"
+ },
+ "Bhonrasa|Vidisha|Madhya Pradesh|India": {
+  "lat": 24.12944,
+  "lon": 78.02413,
+  "matched": "Bhonrasa, Kurwai Tahsil, Vidisha, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Bhonrasa, Vidisha, Madhya Pradesh"
+ },
+ "Bhopal||Madhya Pradesh|India": {
+  "lat": 23.25849,
+  "lon": 77.40199,
+  "matched": "Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India",
+  "precision": "town",
+  "query": "Bhopal, Madhya Pradesh"
+ },
+ "Bhuj|Kachchh|Gujarat|India": {
+  "lat": 23.24724,
+  "lon": 69.66834,
+  "matched": "Bhuj, Bhuj Taluka, Kachchh, Gujarat, 370015, India",
+  "precision": "town",
+  "query": "Bhuj, Kachchh, Gujarat"
+ },
+ "Bhuli|Mirzapur|Uttar Pradesh|India": {
+  "lat": 24.93169,
+  "lon": 82.62802,
+  "matched": "Mirzapur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Mirzapur, Uttar Pradesh"
+ },
+ "Bidar|Bidar|Karnataka|India": {
+  "lat": 17.91494,
+  "lon": 77.48805,
+  "matched": "Bidar, Bidar taluku, Bidar, Karnataka, 585401, India",
+  "precision": "town",
+  "query": "Bidar, Bidar, Karnataka"
+ },
+ "Biharsharif|Nalanda|Bihar|India": {
+  "lat": 25.2116,
+  "lon": 85.44846,
+  "matched": "Nalanda, Bihar, India",
+  "precision": "district",
+  "query": "Nalanda, Bihar"
+ },
+ "Bijbehra|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
  "Bikkavolu|East Godavari|Andhra Pradesh|India": {
   "lat": 16.96101,
   "lon": 82.04924,
@@ -6,12 +874,652 @@
   "precision": "town",
   "query": "Bikkavolu, East Godavari, Andhra Pradesh"
  },
+ "Bilgram|Hardoi|Uttar Pradesh|India": {
+  "lat": 27.17493,
+  "lon": 80.03273,
+  "matched": "Bilgram, Hardoi, Uttar Pradesh, 241301, India",
+  "precision": "town",
+  "query": "Bilgram, Hardoi, Uttar Pradesh"
+ },
+ "Bisauli|Agra|Uttar Pradesh|India": {
+  "lat": 28.31116,
+  "lon": 78.86935,
+  "matched": "Bisauli, Badaun, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Bisauli, Uttar Pradesh"
+ },
+ "Biswan|Sitapur|Uttar Pradesh|India": {
+  "lat": 27.54908,
+  "lon": 81.07945,
+  "matched": "Biswan, Sitapur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Biswan, Sitapur, Uttar Pradesh"
+ },
+ "Bodhan|Nizamabad|Telangana|India": {
+  "lat": 18.65369,
+  "lon": 77.89368,
+  "matched": "Bodhan, Bodhan mandal, Nizamabad, Telangana, 503185, India",
+  "precision": "town",
+  "query": "Bodhan, Nizamabad, Telangana"
+ },
+ "Bonduvarapetta|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Botad|Bhavnagar|Gujarat|India": {
+  "lat": 22.04671,
+  "lon": 71.66896,
+  "matched": "Botad, Gujarat, India",
+  "precision": "town",
+  "query": "Botad, Gujarat"
+ },
+ "Budaun|Budaun|Uttar Pradesh|India": {
+  "lat": 28.0367,
+  "lon": 79.1234,
+  "matched": "Budaun, Badaun, Uttar Pradesh, 243601, India",
+  "precision": "town",
+  "query": "Budaun, Budaun, Uttar Pradesh"
+ },
+ "Bulandshahr|Bulandshahr|Uttar Pradesh|India": {
+  "lat": 28.40565,
+  "lon": 77.85425,
+  "matched": "Bulandshahr, Uttar Pradesh, 203001, India",
+  "precision": "town",
+  "query": "Bulandshahr, Bulandshahr, Uttar Pradesh"
+ },
+ "Bumzu|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Bundi|Kota|Rajasthan|India": {
+  "lat": 25.43677,
+  "lon": 75.73615,
+  "matched": "Bundi, Rajasthan, India",
+  "precision": "town",
+  "query": "Bundi, Rajasthan"
+ },
+ "Burhanpur|Khargone|Madhya Pradesh|India": {
+  "lat": 21.33487,
+  "lon": 76.37088,
+  "matched": "Burhanpur, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Burhanpur, Madhya Pradesh"
+ },
+ "Chakan|Pune|Maharashtra|India": {
+  "lat": 18.76231,
+  "lon": 73.86254,
+  "matched": "Chakan, Khed, Pune District, Maharashtra, 410500, India",
+  "precision": "town",
+  "query": "Chakan, Pune, Maharashtra"
+ },
+ "Champanagar|Bhagalpur|Bihar|India": {
+  "lat": 25.28614,
+  "lon": 87.13042,
+  "matched": "Bhagalpur, Bihar, India",
+  "precision": "district",
+  "query": "Bhagalpur, Bihar"
+ },
+ "Champaner|Panchmahal|Gujarat|India": {
+  "lat": 22.48481,
+  "lon": 73.53437,
+  "matched": "Champaner, Halol Taluka, Panchmahal, Gujarat, India",
+  "precision": "town",
+  "query": "Champaner, Panchmahal, Gujarat"
+ },
+ "Chanderi|Guna|Madhya Pradesh|India": {
+  "lat": 24.71194,
+  "lon": 78.13727,
+  "matched": "Chanderi, Chanderi Tahsil, Ashoknagar, Madhya Pradesh, 473446, India",
+  "precision": "town",
+  "query": "Chanderi, Madhya Pradesh"
+ },
+ "Chandpur|Bidar|Karnataka|India": {
+  "lat": 18.02073,
+  "lon": 77.24872,
+  "matched": "Bidar, Karnataka, India",
+  "precision": "district",
+  "query": "Bidar, Karnataka"
+ },
+ "Charuanwan|Munger|Bihar|India": {
+  "lat": 25.22029,
+  "lon": 86.51615,
+  "matched": "Munger, Bihar, India",
+  "precision": "district",
+  "query": "Munger, Bihar"
+ },
+ "Chatsu|Jaipur|Rajasthan|India": {
+  "lat": 26.91546,
+  "lon": 75.81898,
+  "matched": "Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",
+  "precision": "district",
+  "query": "Jaipur, Rajasthan"
+ },
+ "Chattogram|Chattogram||Bangladesh": {
+  "lat": 22.33378,
+  "lon": 91.83443,
+  "matched": "Chattogram, Chittagong City, Chattogram District, Chattogram Division, 4000, Bangladesh",
+  "precision": "town",
+  "query": "Chattogram, Chattogram, Bangladesh"
+ },
+ "Chaul|Ratnagiri|Maharashtra|India": {
+  "lat": 18.5676,
+  "lon": 72.9331,
+  "matched": "Chaul, Alibag Taluka, Raigad, Maharashtra, 402203, India",
+  "precision": "town",
+  "query": "Chaul, Maharashtra"
+ },
+ "Chehar|Vaishali|Bihar|India": {
+  "lat": 25.74917,
+  "lon": 85.39722,
+  "matched": "Vaishali, Bihar, India",
+  "precision": "district",
+  "query": "Vaishali, Bihar"
+ },
+ "Chennai|Chennai|Tamil Nadu|India": {
+  "lat": 13.08009,
+  "lon": 80.2808,
+  "matched": "Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Chennai, Chennai, Tamil Nadu"
+ },
+ "Chhatrapati Sambhajinagar|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.87726,
+  "lon": 75.33902,
+  "matched": "Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India",
+  "precision": "town",
+  "query": "Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Chhoti Khatu|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Chidambaram|South Arcot|Tamil Nadu|India": {
+  "lat": 11.41018,
+  "lon": 79.67222,
+  "matched": "Chidambaram, Cuddalore, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Chidambaram, Tamil Nadu"
+ },
+ "Chikalgoda|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Chillergi|Bidar|Karnataka|India": {
+  "lat": 18.02073,
+  "lon": 77.24872,
+  "matched": "Bidar, Karnataka, India",
+  "precision": "district",
+  "query": "Bidar, Karnataka"
+ },
+ "Chincholi|Kalaburagi|Karnataka|India": {
+  "lat": 17.4652,
+  "lon": 77.41897,
+  "matched": "Chincholi, Chincholi taluku, Kalaburagi, Karnataka, 585307, India",
+  "precision": "town",
+  "query": "Chincholi, Kalaburagi, Karnataka"
+ },
+ "Chiragh-Delhi|Delhi|Delhi|India": {
+  "lat": 28.54687,
+  "lon": 77.24832,
+  "matched": "Chiragh Enclave, South, Delhi, South Delhi, Delhi, India",
+  "precision": "town",
+  "query": "Chiragh-Delhi, Delhi, Delhi"
+ },
+ "Chirand|Saran|Bihar|India": {
+  "lat": 25.73601,
+  "lon": 84.82461,
+  "matched": "Chirand, Chapra, Saran, Bihar, 841211, India",
+  "precision": "town",
+  "query": "Chirand, Saran, Bihar"
+ },
+ "Chittorgarh|Chittorgarh|Rajasthan|India": {
+  "lat": 24.88372,
+  "lon": 74.62442,
+  "matched": "Chittorgarh, Chittaurgarh Tehsil, Chittorgarh, Rajasthan, 312001, India",
+  "precision": "town",
+  "query": "Chittorgarh, Chittorgarh, Rajasthan"
+ },
+ "Chuna Khali|Murshidabad|West Bengal|India": {
+  "lat": 24.1746,
+  "lon": 88.27213,
+  "matched": "Murshidabad, Murshidabad Jiaganj, Murshidabad, West Bengal, 742149, India",
+  "precision": "district",
+  "query": "Murshidabad, West Bengal"
+ },
+ "Chunar|Mirzapur|Uttar Pradesh|India": {
+  "lat": 25.12819,
+  "lon": 82.88354,
+  "matched": "Chunar, Mirzapur, Uttar Pradesh, 231304, India",
+  "precision": "town",
+  "query": "Chunar, Mirzapur, Uttar Pradesh"
+ },
+ "Coimbatore|Coimbatore|Tamil Nadu|India": {
+  "lat": 11.00181,
+  "lon": 76.96284,
+  "matched": "Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",
+  "precision": "town",
+  "query": "Coimbatore, Coimbatore, Tamil Nadu"
+ },
+ "Cumbum|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.58621,
+  "lon": 79.11482,
+  "matched": "Cumbum, Markapuram, Andhra Pradesh, 523333, India",
+  "precision": "town",
+  "query": "Cumbum, Andhra Pradesh"
+ },
+ "Cuttack|Cuttack|Odisha|India": {
+  "lat": 20.4686,
+  "lon": 85.8792,
+  "matched": "Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",
+  "precision": "town",
+  "query": "Cuttack, Cuttack, Odisha"
+ },
+ "Dabhoi|Vadodara|Gujarat|India": {
+  "lat": 22.13362,
+  "lon": 73.4201,
+  "matched": "Dabhoi, Dabhoi Taluka, Vadodara, Gujarat, 391110, India",
+  "precision": "town",
+  "query": "Dabhoi, Vadodara, Gujarat"
+ },
+ "Dabhol|Ratnagiri|Maharashtra|India": {
+  "lat": 17.58899,
+  "lon": 73.1824,
+  "matched": "Dabhol, Dapoli Taluka, Ratnagiri, Maharashtra, 415706, India",
+  "precision": "town",
+  "query": "Dabhol, Ratnagiri, Maharashtra"
+ },
+ "Daira Din Panah|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.4497,
+  "lon": 77.74293,
+  "matched": "Muzaffarnagar, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Muzaffarnagar, Uttar Pradesh"
+ },
+ "Dambal|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Damoh|Damoh|Madhya Pradesh|India": {
+  "lat": 23.75,
+  "lon": 79.58333,
+  "matched": "Damoh, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Damoh, Damoh, Madhya Pradesh"
+ },
+ "Damoh||Madhya Pradesh|India": {
+  "lat": 23.7981,
+  "lon": 79.54194,
+  "matched": "Damoh, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Damoh, Madhya Pradesh"
+ },
+ "Dandapur|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Danteshwar|Vadodara|Gujarat|India": {
+  "lat": 22.29731,
+  "lon": 73.19426,
+  "matched": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+  "precision": "district",
+  "query": "Vadodara, Gujarat"
+ },
+ "Datmau|Raebareli|Uttar Pradesh|India": {
+  "lat": 26.20868,
+  "lon": 81.21863,
+  "matched": "Raebareli, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Raebareli, Uttar Pradesh"
+ },
+ "Daulatabad|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.93916,
+  "lon": 75.2196,
+  "matched": "Daulatabad, Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India",
+  "precision": "town",
+  "query": "Daulatabad, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Dausa|Jaipur|Rajasthan|India": {
+  "lat": 26.80487,
+  "lon": 76.44375,
+  "matched": "Dausa, Rajasthan, India",
+  "precision": "town",
+  "query": "Dausa, Rajasthan"
+ },
+ "Deglur|Nanded|Maharashtra|India": {
+  "lat": 18.46804,
+  "lon": 77.49993,
+  "matched": "Deglur, Nanded District, Maharashtra, India",
+  "precision": "town",
+  "query": "Deglur, Nanded, Maharashtra"
+ },
+ "Dekwara|Ahmedabad|Gujarat|India": {
+  "lat": 23.02154,
+  "lon": 72.58006,
+  "matched": "Ahmedabad, Gujarat, 380001, India",
+  "precision": "district",
+  "query": "Ahmedabad, Gujarat"
+ },
+ "Deoband|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.72267,
+  "lon": 77.67122,
+  "matched": "Deoband, Saharanpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Deoband, Saharanpur, Uttar Pradesh"
+ },
+ "Depalpur|Indore|Madhya Pradesh|India": {
+  "lat": 22.84942,
+  "lon": 75.54377,
+  "matched": "Depalpur, Depalpur Tahsil, Indore, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Depalpur, Indore, Madhya Pradesh"
+ },
+ "Devarkonda|Nalgonda|Telangana|India": {
+  "lat": 17.05044,
+  "lon": 79.26692,
+  "matched": "Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",
+  "precision": "district",
+  "query": "Nalgonda, Telangana"
+ },
+ "Devatala|Dinajpur|West Bengal|India": {
+  "lat": 25.87214,
+  "lon": 87.96199,
+  "matched": "Uttar Dinajpur, West Bengal, India",
+  "precision": "district",
+  "query": "Dinajpur, West Bengal"
+ },
+ "Devikot|Dinajpur|West Bengal|India": {
+  "lat": 25.87214,
+  "lon": 87.96199,
+  "matched": "Uttar Dinajpur, West Bengal, India",
+  "precision": "district",
+  "query": "Dinajpur, West Bengal"
+ },
+ "Devipatnam|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Dewas|Dewas|Madhya Pradesh|India": {
+  "lat": 22.96363,
+  "lon": 76.05487,
+  "matched": "Dewas, Dewas Nagar Tahsil, Dewas, Madhya Pradesh, 455001, India",
+  "precision": "town",
+  "query": "Dewas, Dewas, Madhya Pradesh"
+ },
+ "Dewa|Barabanki|Uttar Pradesh|India": {
+  "lat": 27.03559,
+  "lon": 81.16722,
+  "matched": "Dewa, Nawabganj, Barabanki, Uttar Pradesh, 225301, India",
+  "precision": "town",
+  "query": "Dewa, Barabanki, Uttar Pradesh"
+ },
+ "Dhaka|Dhaka||Bangladesh": {
+  "lat": 23.76439,
+  "lon": 90.38901,
+  "matched": "Dhaka, Dhaka Metropolitan, Dhaka District, Dhaka Division, 1215, Bangladesh",
+  "precision": "town",
+  "query": "Dhaka, Dhaka, Bangladesh"
+ },
+ "Dhamoni|Sagar|Madhya Pradesh|India": {
+  "lat": 23.80831,
+  "lon": 78.75825,
+  "matched": "Sagar, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Sagar, Madhya Pradesh"
+ },
+ "Dharmapuri|Hyderabad|Telangana|India": {
+  "lat": 17.40671,
+  "lon": 78.56326,
+  "matched": "Dharmapuri Colony, Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, 500039, India",
+  "precision": "town",
+  "query": "Dharmapuri, Hyderabad, Telangana"
+ },
+ "Dharwad|Dharwad|Karnataka|India": {
+  "lat": 15.45405,
+  "lon": 75.00665,
+  "matched": "Dharwad, Dharawada taluku, Dharwad, Karnataka, 580001, India",
+  "precision": "town",
+  "query": "Dharwad, Dharwad, Karnataka"
+ },
+ "Dhar|Dhar|Madhya Pradesh|India": {
+  "lat": 22.59724,
+  "lon": 75.30657,
+  "matched": "Dhar, Dhar Tahsil, Dhar, Madhya Pradesh, 454001, India",
+  "precision": "town",
+  "query": "Dhar, Dhar, Madhya Pradesh"
+ },
+ "Dholka|Ahmedabad|Gujarat|India": {
+  "lat": 22.72661,
+  "lon": 72.44119,
+  "matched": "Dholka, Dholka Taluka, Ahmedabad, Gujarat, 382225, India",
+  "precision": "town",
+  "query": "Dholka, Ahmedabad, Gujarat"
+ },
+ "Didwana|Nagaur|Rajasthan|India": {
+  "lat": 27.40299,
+  "lon": 74.57784,
+  "matched": "Didwana, Didwana Tehsil, Didwana-Kuchaman, Rajasthan, 341303, India",
+  "precision": "town",
+  "query": "Didwana, Rajasthan"
+ },
+ "Diu|Diu|Daman and Diu|India": {
+  "failed": "'Diu, Diu, Daman and Diu': not a populated place (amenity/blood_bank) -> Diu District Blood Bank, Bunder Road, Zampa Gate, Diu, Dadra and Nagar Haveli and Daman and Diu, 362520, India | 'Diu, Daman and Diu': not a populated place (amenity/blood_bank) -> Diu District Blood Bank, Bunder Road, Zampa Gate, Diu, Dadra and Nagar Haveli and Daman and Diu, 362520, India | 'Diu, Daman and Diu': not a populated place (amenity/blood_bank) -> Diu District Blood Bank, Bunder Road, Zampa Gate, Diu, Dadra and Nagar Haveli and Daman and Diu, 362520, India"
+ },
+ "Doddaballapura|Bengaluru|Karnataka|India": {
+  "lat": 13.29296,
+  "lon": 77.54315,
+  "matched": "Doddaballapura, Doddaballapura taluk, Bengaluru North, Karnataka, 561203, India",
+  "precision": "town",
+  "query": "Doddaballapura, Bengaluru, Karnataka"
+ },
+ "Dohrighat|Azamgarh|Uttar Pradesh|India": {
+  "lat": 26.27373,
+  "lon": 83.5098,
+  "matched": "Dohrighat, Ghosi, Mau, Uttar Pradesh, 275303, India",
+  "precision": "town",
+  "query": "Dohrighat, Uttar Pradesh"
+ },
+ "Dornhalli|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Dudki|Nizamabad|Telangana|India": {
+  "lat": 18.67319,
+  "lon": 78.09782,
+  "matched": "Nizamabad, Nizamabad South mandal, Nizamabad, Telangana, 503001, India",
+  "precision": "district",
+  "query": "Nizamabad, Telangana"
+ },
  "Duvvuru|Anantapur|Andhra Pradesh|India": {
   "lat": 14.55112,
   "lon": 79.83366,
   "matched": "Duvvuru, Sangam, Sri Potti Sriramulu Nellore, Andhra Pradesh, 524306, India",
   "precision": "town",
   "query": "Duvvuru, Andhra Pradesh"
+ },
+ "Dwarka|Jamnagar|Gujarat|India": {
+  "lat": 22.24247,
+  "lon": 68.96714,
+  "matched": "Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India",
+  "precision": "town",
+  "query": "Dwarka, Gujarat"
+ },
+ "Elangdal|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Eluru|West Godavari|Andhra Pradesh|India": {
+  "lat": 16.71043,
+  "lon": 81.11538,
+  "matched": "Eluru, Andhra Pradesh, 534001, India",
+  "precision": "town",
+  "query": "Eluru, Andhra Pradesh"
+ },
+ "Erandol|Dhule|Maharashtra|India": {
+  "lat": 20.86735,
+  "lon": 75.35202,
+  "matched": "Erandol, Jalgaon District, Maharashtra, India",
+  "precision": "town",
+  "query": "Erandol, Maharashtra"
+ },
+ "Eruvadi|Ramanathapuram|Tamil Nadu|India": {
+  "lat": 8.44401,
+  "lon": 77.60503,
+  "matched": "Eruvadi, Nanguneri, Tirunelveli, Tamil Nadu, 627103, India",
+  "precision": "town",
+  "query": "Eruvadi, Tamil Nadu"
+ },
+ "Etawah|Etawah|Uttar Pradesh|India": {
+  "lat": 26.81947,
+  "lon": 79.06012,
+  "matched": "Etawah, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Etawah, Etawah, Uttar Pradesh"
+ },
+ "Etmada|Bharatpur|Rajasthan|India": {
+  "lat": 27.0247,
+  "lon": 77.29201,
+  "matched": "Bharatpur, Rajasthan, India",
+  "precision": "district",
+  "query": "Bharatpur, Rajasthan"
+ },
+ "Faridabad|Faridabad|Haryana|India": {
+  "lat": 28.40315,
+  "lon": 77.31056,
+  "matched": "Faridabad, Haryana, 121001, India",
+  "precision": "town",
+  "query": "Faridabad, Faridabad, Haryana"
+ },
+ "Faridpur|Bareilly|Uttar Pradesh|India": {
+  "lat": 28.20833,
+  "lon": 79.5376,
+  "matched": "Faridpur, Bareilly, Uttar Pradesh, 243503, India",
+  "precision": "town",
+  "query": "Faridpur, Bareilly, Uttar Pradesh"
+ },
+ "Faridpur|Faridpur||Bangladesh": {
+  "lat": 23.60402,
+  "lon": 89.84155,
+  "matched": "Faridpur, Faridpur Sadar Upazila, Faridpur District, Dhaka Division, Bangladesh",
+  "precision": "town",
+  "query": "Faridpur, Faridpur, Bangladesh"
+ },
+ "Farrukhabad|Farrukhabad|Uttar Pradesh|India": {
+  "lat": 27.38953,
+  "lon": 79.5791,
+  "matched": "Farrukhabad, Uttar Pradesh, 209625, India",
+  "precision": "town",
+  "query": "Farrukhabad, Farrukhabad, Uttar Pradesh"
+ },
+ "Farrukhnagar|Gurugram|Haryana|India": {
+  "lat": 28.38775,
+  "lon": 76.80426,
+  "matched": "Farrukhnagar, Gurgaon, Haryana, India",
+  "precision": "town",
+  "query": "Farrukhnagar, Gurugram, Haryana"
+ },
+ "Fatehabad|Hisar|Haryana|India": {
+  "lat": 29.53592,
+  "lon": 75.57529,
+  "matched": "Fatehabad, Haryana, India",
+  "precision": "town",
+  "query": "Fatehabad, Haryana"
+ },
+ "Fatehpur Sikri|Agra|Uttar Pradesh|India": {
+  "lat": 27.09117,
+  "lon": 77.6624,
+  "matched": "Fatehpur Sikri, Kiraoli, Agra, Uttar Pradesh, 283110, India",
+  "precision": "town",
+  "query": "Fatehpur Sikri, Agra, Uttar Pradesh"
+ },
+ "Fatehpur|Barabanki|Uttar Pradesh|India": {
+  "lat": 27.17464,
+  "lon": 81.10574,
+  "matched": "Fatehpur, Barabanki, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Fatehpur, Barabanki, Uttar Pradesh"
+ },
+ "Fathkhelda|Buldana|Maharashtra|India": {
+  "lat": 20.56284,
+  "lon": 76.4087,
+  "matched": "Buldhana District, Maharashtra, India",
+  "precision": "district",
+  "query": "Buldana, Maharashtra"
+ },
+ "Fathullapur|Nizamabad|Telangana|India": {
+  "lat": 18.67319,
+  "lon": 78.09782,
+  "matched": "Nizamabad, Nizamabad South mandal, Nizamabad, Telangana, 503001, India",
+  "precision": "district",
+  "query": "Nizamabad, Telangana"
+ },
+ "Firozabad|Agra|Uttar Pradesh|India": {
+  "lat": 27.1942,
+  "lon": 78.4605,
+  "matched": "Firozabad, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Firozabad, Uttar Pradesh"
+ },
+ "Firozabad|Kalaburagi|Karnataka|India": {
+  "lat": 17.08382,
+  "lon": 76.78986,
+  "matched": "Firozabad, Kalaburagi taluku, Kalaburagi, Karnataka, 585308, India",
+  "precision": "town",
+  "query": "Firozabad, Kalaburagi, Karnataka"
+ },
+ "Gagneswar|Medinipur|West Bengal|India": {
+  "lat": 22.4207,
+  "lon": 87.327,
+  "matched": "Medinipur, Midnapore, Paschim Medinipur, West Bengal, 721101, India",
+  "precision": "district",
+  "query": "Medinipur, West Bengal"
+ },
+ "Gagraun|Kota|Rajasthan|India": {
+  "lat": 25.1737,
+  "lon": 75.85742,
+  "matched": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+  "precision": "district",
+  "query": "Kota, Rajasthan"
+ },
+ "Galna|Nashik|Maharashtra|India": {
+  "lat": 20.01125,
+  "lon": 73.79024,
+  "matched": "Nashik, Nashik Subdistrict, Nashik District, Maharashtra, 422001, India",
+  "precision": "district",
+  "query": "Nashik, Maharashtra"
+ },
+ "Gandhawal|Dewas|Madhya Pradesh|India": {
+  "lat": 22.80575,
+  "lon": 76.29404,
+  "matched": "Dewas, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Dewas, Madhya Pradesh"
  },
  "Gandikot|Anantapur|Andhra Pradesh|India": {
   "lat": 14.67832,
@@ -27,12 +1535,222 @@
   "precision": "district",
   "query": "Anantapur, Andhra Pradesh"
  },
+ "Gangapur|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.79541,
+  "lon": 75.06666,
+  "matched": "Gangapur, Chhatrapati Sambhajinagar District, Maharashtra, India",
+  "precision": "town",
+  "query": "Gangapur, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Gangarampur|Malda|West Bengal|India": {
+  "lat": 25.40709,
+  "lon": 88.51612,
+  "matched": "Gangarampur, Dakshin Dinajpur, West Bengal, 733124, India",
+  "precision": "town",
+  "query": "Gangarampur, West Bengal"
+ },
+ "Gangoh|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.78063,
+  "lon": 77.26294,
+  "matched": "Gangoh, Nakur, Saharanpur, Uttar Pradesh, 247341, India",
+  "precision": "town",
+  "query": "Gangoh, Saharanpur, Uttar Pradesh"
+ },
+ "Ganjahar|Azamgarh|Uttar Pradesh|India": {
+  "lat": 26.02364,
+  "lon": 83.02931,
+  "matched": "Azamgarh, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Azamgarh, Uttar Pradesh"
+ },
+ "Garhmuktesar|Meerut|Uttar Pradesh|India": {
+  "lat": 28.78839,
+  "lon": 78.09032,
+  "matched": "Garhmuktesar, Garhmukteshwar, Hapur, Uttar Pradesh, 245205, India",
+  "precision": "town",
+  "query": "Garhmuktesar, Uttar Pradesh"
+ },
+ "Garh|Sawai Madhopur|Rajasthan|India": {
+  "lat": 26.76102,
+  "lon": 76.12563,
+  "matched": "Garh, Bassi Tehsil, Jaipur, Rajasthan, 303302, India",
+  "precision": "town",
+  "query": "Garh, Rajasthan"
+ },
+ "Gaur|Malda|West Bengal|India": {
+  "lat": 22.3778,
+  "lon": 88.52994,
+  "matched": "Gaur Daha, Canning - II, South 24 Parganas, West Bengal, 743363, India",
+  "precision": "town",
+  "query": "Gaur, West Bengal"
+ },
+ "Gaya|Gaya|Bihar|India": {
+  "lat": 24.79644,
+  "lon": 85.00796,
+  "matched": "Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India",
+  "precision": "town",
+  "query": "Gaya, Gaya, Bihar"
+ },
+ "Ghausgah|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.4497,
+  "lon": 77.74293,
+  "matched": "Muzaffarnagar, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Muzaffarnagar, Uttar Pradesh"
+ },
+ "Ghazinagar|Nalgonda|Telangana|India": {
+  "lat": 17.05044,
+  "lon": 79.26692,
+  "matched": "Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",
+  "precision": "district",
+  "query": "Nalgonda, Telangana"
+ },
+ "Ghazipur|Ghazipur|Uttar Pradesh|India": {
+  "lat": 25.58742,
+  "lon": 83.5904,
+  "matched": "Ghazipur, Uttar Pradesh, 233001, India",
+  "precision": "town",
+  "query": "Ghazipur, Ghazipur, Uttar Pradesh"
+ },
+ "Ghoda|Bhavnagar|Gujarat|India": {
+  "lat": 21.77188,
+  "lon": 72.14164,
+  "matched": "Bhavnagar, Bhavnagar Taluka, Bhavnagar, Gujarat, 364001, India",
+  "precision": "district",
+  "query": "Bhavnagar, Gujarat"
+ },
+ "Ghoda|Pune|Maharashtra|India": {
+  "lat": 19.09313,
+  "lon": 73.75265,
+  "matched": "Mahalunge Tarfa Ghoda, Ambegaon, Pune District, Maharashtra, 410509, India",
+  "precision": "town",
+  "query": "Ghoda, Pune, Maharashtra"
+ },
+ "Gingee|South Arcot|Tamil Nadu|India": {
+  "lat": 12.25442,
+  "lon": 79.41578,
+  "matched": "Gingee, Viluppuram, Tamil Nadu, 604202, India",
+  "precision": "town",
+  "query": "Gingee, Tamil Nadu"
+ },
+ "Girad|Wardha|Maharashtra|India": {
+  "lat": 20.66003,
+  "lon": 79.11339,
+  "matched": "Girad, Samudrapur, Wardha, Maharashtra, India",
+  "precision": "town",
+  "query": "Girad, Wardha, Maharashtra"
+ },
+ "Gobur|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Godhra|Panchmahal|Gujarat|India": {
+  "lat": 22.7785,
+  "lon": 73.62452,
+  "matched": "Godhra, Godhra Taluka, Panchmahal, Gujarat, 389001, India",
+  "precision": "town",
+  "query": "Godhra, Panchmahal, Gujarat"
+ },
+ "Gogha|Ahilyanagar|Maharashtra|India": {
+  "lat": 19.09295,
+  "lon": 74.74935,
+  "matched": "Ahilyanagar, Nagar Subdistrict, Ahilyanagar District, Maharashtra, 414001, India",
+  "precision": "district",
+  "query": "Ahilyanagar, Maharashtra"
+ },
+ "Gogi|Kalaburagi|Karnataka|India": {
+  "lat": 17.52437,
+  "lon": 77.05566,
+  "matched": "Gogi, Kamalapura Taluku, Kalaburagi, Karnataka, India",
+  "precision": "town",
+  "query": "Gogi, Kalaburagi, Karnataka"
+ },
+ "Gohana|Sonipat|Haryana|India": {
+  "lat": 29.11894,
+  "lon": 76.67054,
+  "matched": "Gohana, Sonipat, Haryana, India",
+  "precision": "town",
+  "query": "Gohana, Sonipat, Haryana"
+ },
+ "Gokak|Belagavi|Karnataka|India": {
+  "lat": 16.1693,
+  "lon": 74.82243,
+  "matched": "Gokak, Gokak taluku, Belagavi, Karnataka, 591307, India",
+  "precision": "town",
+  "query": "Gokak, Belagavi, Karnataka"
+ },
+ "Golconda|Hyderabad|Telangana|India": {
+  "lat": 17.38733,
+  "lon": 78.40573,
+  "matched": "Golconda, Ward 67 Golconda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Golconda mandal, Hyderabad, Telangana, 500008, India",
+  "precision": "town",
+  "query": "Golconda, Hyderabad, Telangana"
+ },
+ "Gondengaon|Nashik|Maharashtra|India": {
+  "lat": 20.01125,
+  "lon": 73.79024,
+  "matched": "Nashik, Nashik Subdistrict, Nashik District, Maharashtra, 422001, India",
+  "precision": "district",
+  "query": "Nashik, Maharashtra"
+ },
  "Gooty|Anantapur|Andhra Pradesh|India": {
   "lat": 15.12279,
   "lon": 77.63601,
   "matched": "Gooty, Anantapuramu, Andhra Pradesh, 515401, India",
   "precision": "town",
   "query": "Gooty, Anantapur, Andhra Pradesh"
+ },
+ "Gopamau|Hardoi|Uttar Pradesh|India": {
+  "lat": 27.53341,
+  "lon": 80.28816,
+  "matched": "Gopamau, Hardoi, Uttar Pradesh, 241404, India",
+  "precision": "town",
+  "query": "Gopamau, Hardoi, Uttar Pradesh"
+ },
+ "Gorakhpur|Gorakhpur|Uttar Pradesh|India": {
+  "lat": 26.76002,
+  "lon": 83.36681,
+  "matched": "Gorakhpur, Uttar Pradesh, 273001, India",
+  "precision": "town",
+  "query": "Gorakhpur, Gorakhpur, Uttar Pradesh"
+ },
+ "Goripalaiyam|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Gudimetta|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Guduru|Krishna|Andhra Pradesh|India": {
+  "lat": 16.22374,
+  "lon": 81.06926,
+  "matched": "Guduru, Krishna district, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Guduru, Krishna, Andhra Pradesh"
+ },
+ "Gulmarg|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.04897,
+  "lon": 74.39212,
+  "matched": "Gulmarg, Tangmarg, Baramulla, Jammu and Kashmir, 193403, India",
+  "precision": "town",
+  "query": "Gulmarg, Kashmir, Jammu and Kashmir"
+ },
+ "Gulsharam|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
  },
  "Gundlakunta|Anantapur|Andhra Pradesh|India": {
   "lat": 14.95615,
@@ -41,12 +1759,418 @@
   "precision": "town",
   "query": "Gundlakunta, Andhra Pradesh"
  },
+ "Gundur|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Gupkar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
  "Gurrumkonda|Anantapur|Andhra Pradesh|India": {
   "lat": 14.67832,
   "lon": 77.6065,
   "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
   "precision": "district",
   "query": "Anantapur, Andhra Pradesh"
+ },
+ "Gwalior|Gwalior|Madhya Pradesh|India": {
+  "lat": 26.20372,
+  "lon": 78.15736,
+  "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",
+  "precision": "town",
+  "query": "Gwalior, Gwalior, Madhya Pradesh"
+ },
+ "Hadaf|Purnia|Bihar|India": {
+  "lat": 25.77587,
+  "lon": 87.40877,
+  "matched": "Purnia, Bihar, India",
+  "precision": "district",
+  "query": "Purnia, Bihar"
+ },
+ "Hadaginahalli|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Hajipur|Vaishali|Bihar|India": {
+  "lat": 25.69057,
+  "lon": 85.20904,
+  "matched": "Hajipur, Vaishali, Bihar, 844101, India",
+  "precision": "town",
+  "query": "Hajipur, Vaishali, Bihar"
+ },
+ "Hajo|Kamrup|Assam|India": {
+  "lat": 26.23598,
+  "lon": 91.54235,
+  "matched": "Hajo, Kamrup, Assam, India",
+  "precision": "town",
+  "query": "Hajo, Kamrup, Assam"
+ },
+ "Haldvar|Banaskantha|Gujarat|India": {
+  "lat": 24.26939,
+  "lon": 72.53675,
+  "matched": "Banaskantha, Gujarat, India",
+  "precision": "district",
+  "query": "Banaskantha, Gujarat"
+ },
+ "Haliyal|Uttara Kannada|Karnataka|India": {
+  "lat": 15.32997,
+  "lon": 74.76467,
+  "matched": "Haliyal, Haliyala taluku, Uttara Kannada, Karnataka, 581329, India",
+  "precision": "town",
+  "query": "Haliyal, Uttara Kannada, Karnataka"
+ },
+ "Halol|Banaskantha|Gujarat|India": {
+  "lat": 22.50585,
+  "lon": 73.47159,
+  "matched": "Halol, Halol Taluka, Panchmahal, Gujarat, 389350, India",
+  "precision": "town",
+  "query": "Halol, Gujarat"
+ },
+ "Hampi|Ballari|Karnataka|India": {
+  "lat": 15.3358,
+  "lon": 76.46102,
+  "matched": "Hampi, Hosapete taluk, Vijayanagara, Karnataka, 583239, India",
+  "precision": "town",
+  "query": "Hampi, Karnataka"
+ },
+ "Hangal|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Hansi|Hisar|Haryana|India": {
+  "lat": 29.14099,
+  "lon": 75.97871,
+  "matched": "Hansi, Hisar, Haryana, India",
+  "precision": "town",
+  "query": "Hansi, Hisar, Haryana"
+ },
+ "Hapur|Meerut|Uttar Pradesh|India": {
+  "lat": 28.71668,
+  "lon": 77.89043,
+  "matched": "Hapur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Hapur, Uttar Pradesh"
+ },
+ "Harihar|Davangere|Karnataka|India": {
+  "lat": 14.51169,
+  "lon": 75.80929,
+  "matched": "Harihara, Harihara taluku, Davanagere, Karnataka, 577601, India",
+  "precision": "town",
+  "query": "Harihar, Karnataka"
+ },
+ "Hasanpura||Bihar|India": {
+  "lat": 26.08244,
+  "lon": 84.36399,
+  "matched": "Hasanpura, Siwan, Bihar, India",
+  "precision": "town",
+  "query": "Hasanpura, Bihar"
+ },
+ "Haswa|Fatehpur|Uttar Pradesh|India": {
+  "lat": 25.9005,
+  "lon": 80.8915,
+  "matched": "Haswa, Fatehpur, Uttar Pradesh, 212645, India",
+  "precision": "town",
+  "query": "Haswa, Fatehpur, Uttar Pradesh"
+ },
+ "Hathgaon|Fatehpur|Uttar Pradesh|India": {
+  "lat": 25.8348,
+  "lon": 80.91545,
+  "matched": "Fatehpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Fatehpur, Uttar Pradesh"
+ },
+ "Hatila|Ayodhya|Uttar Pradesh|India": {
+  "lat": 26.79907,
+  "lon": 82.20523,
+  "matched": "Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",
+  "precision": "district",
+  "query": "Ayodhya, Uttar Pradesh"
+ },
+ "Hauz Khas|Delhi|Delhi|India": {
+  "lat": 28.54981,
+  "lon": 77.20776,
+  "matched": "Hauz Khas, South, Delhi, South Delhi, Delhi, India",
+  "precision": "town",
+  "query": "Hauz Khas, Delhi, Delhi"
+ },
+ "Havli|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Hersel|Sabarkantha|Gujarat|India": {
+  "lat": 23.86885,
+  "lon": 73.01378,
+  "matched": "Sabarkantha, Gujarat, India",
+  "precision": "district",
+  "query": "Sabarkantha, Gujarat"
+ },
+ "Hijli|Medinipur|West Bengal|India": {
+  "lat": 22.4207,
+  "lon": 87.327,
+  "matched": "Medinipur, Midnapore, Paschim Medinipur, West Bengal, 721101, India",
+  "precision": "district",
+  "query": "Medinipur, West Bengal"
+ },
+ "Hilsa|Patna|Bihar|India": {
+  "lat": 25.30068,
+  "lon": 85.24938,
+  "matched": "Hilsa, Nalanda, Bihar, 801302, India",
+  "precision": "town",
+  "query": "Hilsa, Bihar"
+ },
+ "Himmatnagar|Sabarkantha|Gujarat|India": {
+  "lat": 23.86885,
+  "lon": 73.01378,
+  "matched": "Sabarkantha, Gujarat, India",
+  "precision": "district",
+  "query": "Sabarkantha, Gujarat"
+ },
+ "Hinduan|Sawai Madhopur|Rajasthan|India": {
+  "lat": 26.22902,
+  "lon": 76.30436,
+  "matched": "Sawai Madhopur, Rajasthan, India",
+  "precision": "district",
+  "query": "Sawai Madhopur, Rajasthan"
+ },
+ "Hingtar|Ghazipur|Uttar Pradesh|India": {
+  "lat": 25.60349,
+  "lon": 83.50759,
+  "matched": "Ghazipur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Ghazipur, Uttar Pradesh"
+ },
+ "Hisar|Hisar|Haryana|India": {
+  "lat": 29.15627,
+  "lon": 75.72923,
+  "matched": "Hisar, Hisar I Block, Hisar, Haryana, 125001, India",
+  "precision": "town",
+  "query": "Hisar, Hisar, Haryana"
+ },
+ "Horti|Vijayapura|Karnataka|India": {
+  "lat": 17.11703,
+  "lon": 75.78686,
+  "matched": "Horti, Indi taluku, Vijayapura, Karnataka, 586117, India",
+  "precision": "town",
+  "query": "Horti, Vijayapura, Karnataka"
+ },
+ "Hosapete|Ballari|Karnataka|India": {
+  "lat": 15.26649,
+  "lon": 76.38723,
+  "matched": "Hosapete, Hosapete taluk, Vijayanagara, Karnataka, 583201, India",
+  "precision": "town",
+  "query": "Hosapete, Karnataka"
+ },
+ "Hoskote|Bengaluru|Karnataka|India": {
+  "lat": 13.07301,
+  "lon": 77.79214,
+  "matched": "Hoskote, Hosakote taluk, Bengaluru North, Karnataka, 562114, India",
+  "precision": "town",
+  "query": "Hoskote, Bengaluru, Karnataka"
+ },
+ "Hubballi|Dharwad|Karnataka|India": {
+  "lat": 15.35184,
+  "lon": 75.13798,
+  "matched": "Hubli, Hubballi Urban Taluku, Dharwad, Karnataka, 580020, India",
+  "precision": "town",
+  "query": "Hubballi, Dharwad, Karnataka"
+ },
+ "Hukkeri|Belagavi|Karnataka|India": {
+  "lat": 16.23086,
+  "lon": 74.60298,
+  "matched": "Hukkeri, Hukkeri taluk, Belagavi, Karnataka, 591309, India",
+  "precision": "town",
+  "query": "Hukkeri, Belagavi, Karnataka"
+ },
+ "Hulgur|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Hutmar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Huvinhadgalli|Ballari|Karnataka|India": {
+  "lat": 15.34832,
+  "lon": 76.80549,
+  "matched": "Ballari, Karnataka, India",
+  "precision": "district",
+  "query": "Ballari, Karnataka"
+ },
+ "Hyderabad|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "town",
+  "query": "Hyderabad, Hyderabad, Telangana"
+ },
+ "Icchapuram|Srikakulam|Andhra Pradesh|India": {
+  "lat": 18.29493,
+  "lon": 83.89388,
+  "matched": "Srikakulam, Andhra Pradesh, 532001, India",
+  "precision": "district",
+  "query": "Srikakulam, Andhra Pradesh"
+ },
+ "Ilyur|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Inchalabazar|Bardhaman|West Bengal|India": {
+  "lat": 23.24957,
+  "lon": 87.86818,
+  "matched": "Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713101, India",
+  "precision": "district",
+  "query": "Bardhaman, West Bengal"
+ },
+ "Inglesvara|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Irich|Jhansi|Uttar Pradesh|India": {
+  "lat": 25.52986,
+  "lon": 78.65278,
+  "matched": "Jhansi, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Jhansi, Uttar Pradesh"
+ },
+ "Isapur|Ahmedabad|Gujarat|India": {
+  "lat": 23.02154,
+  "lon": 72.58006,
+  "matched": "Ahmedabad, Gujarat, 380001, India",
+  "precision": "district",
+  "query": "Ahmedabad, Gujarat"
+ },
+ "Isuli|Sultanpur|Uttar Pradesh|India": {
+  "lat": 26.26047,
+  "lon": 82.23805,
+  "matched": "Sultanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Sultanpur, Uttar Pradesh"
+ },
+ "Jahanabad|Bijnor|Uttar Pradesh|India": {
+  "lat": 26.10362,
+  "lon": 80.35315,
+  "matched": "Jahanabad, Bindki, Fatehpur, Uttar Pradesh, 212659, India",
+  "precision": "town",
+  "query": "Jahanabad, Uttar Pradesh"
+ },
+ "Jaisalmer|Jaisalmer|Rajasthan|India": {
+  "lat": 26.91166,
+  "lon": 70.91249,
+  "matched": "Jaisalmer, Jaisalmer Tehsil, Jaisalmer, Rajasthan, 345001, India",
+  "precision": "town",
+  "query": "Jaisalmer, Jaisalmer, Rajasthan"
+ },
+ "Jais|Raebareli|Uttar Pradesh|India": {
+  "lat": 26.26508,
+  "lon": 81.54847,
+  "matched": "Jais, Tiloi, Amethi, Uttar Pradesh, 229305, India",
+  "precision": "town",
+  "query": "Jais, Uttar Pradesh"
+ },
+ "Jajao|Gwalior|Madhya Pradesh|India": {
+  "lat": 26.20372,
+  "lon": 78.15736,
+  "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",
+  "precision": "district",
+  "query": "Gwalior, Madhya Pradesh"
+ },
+ "Jajau|Agra|Uttar Pradesh|India": {
+  "lat": 26.94292,
+  "lon": 77.94203,
+  "matched": "Jajau, Kheragarh, Agra, Uttar Pradesh, 283124, India",
+  "precision": "town",
+  "query": "Jajau, Agra, Uttar Pradesh"
+ },
+ "Jajmau|Kanpur|Uttar Pradesh|India": {
+  "lat": 26.40088,
+  "lon": 80.4,
+  "matched": "Jajmau, Kanpur, Kanpur Nagar, Uttar Pradesh, 208015, India",
+  "precision": "town",
+  "query": "Jajmau, Kanpur, Uttar Pradesh"
+ },
+ "Jajpur|Cuttack|Odisha|India": {
+  "lat": 20.87468,
+  "lon": 86.12154,
+  "matched": "Jajpur, Odisha, India",
+  "precision": "town",
+  "query": "Jajpur, Odisha"
+ },
+ "Jaladurga|Raichur|Karnataka|India": {
+  "lat": 16.24991,
+  "lon": 76.42782,
+  "matched": "Julagudda, Lingasuguru taluku, Raichur, Karnataka, India",
+  "precision": "town",
+  "query": "Jaladurga, Raichur, Karnataka"
+ },
+ "Jalali|Meerut|Uttar Pradesh|India": {
+  "lat": 27.8667,
+  "lon": 78.25231,
+  "matched": "Jalali, Koil, Aligarh, Uttar Pradesh, 202128, India",
+  "precision": "town",
+  "query": "Jalali, Uttar Pradesh"
+ },
+ "Jalesar|Etah|Uttar Pradesh|India": {
+  "lat": 27.4662,
+  "lon": 78.35334,
+  "matched": "Jalesar, Etah, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Jalesar, Etah, Uttar Pradesh"
+ },
+ "Jalgaon|Jalgaon|Maharashtra|India": {
+  "lat": 21.01007,
+  "lon": 75.5696,
+  "matched": "Jalgaon, Jalgaon District, Maharashtra, 425001, India",
+  "precision": "town",
+  "query": "Jalgaon, Jalgaon, Maharashtra"
+ },
+ "Jalore|Jalore|Rajasthan|India": {
+  "lat": 25.3476,
+  "lon": 72.62609,
+  "matched": "Jalore, Jalor Tehsil, Jalore, Rajasthan, 343001, India",
+  "precision": "town",
+  "query": "Jalore, Jalore, Rajasthan"
+ },
+ "Jambukhed|Ahilyanagar|Maharashtra|India": {
+  "lat": 19.09295,
+  "lon": 74.74935,
+  "matched": "Ahilyanagar, Nagar Subdistrict, Ahilyanagar District, Maharashtra, 414001, India",
+  "precision": "district",
+  "query": "Ahilyanagar, Maharashtra"
+ },
+ "Jambusar|Bharuch|Gujarat|India": {
+  "lat": 22.05144,
+  "lon": 72.80698,
+  "matched": "Jambusar, Jambusar Taluka, Bharuch, Gujarat, 392150, India",
+  "precision": "town",
+  "query": "Jambusar, Bharuch, Gujarat"
  },
  "Jammalmaduguu|Anantapur|Andhra Pradesh|India": {
   "lat": 14.67832,
@@ -55,12 +2179,127 @@
   "precision": "district",
   "query": "Anantapur, Andhra Pradesh"
  },
+ "Jamod|Akola|Maharashtra|India": {
+  "lat": 21.12998,
+  "lon": 75.35576,
+  "matched": "Jamod, Amode Bk, Jalgaon, Jalgaon District, Maharashtra, India",
+  "precision": "town",
+  "query": "Jamod, Maharashtra"
+ },
+ "Jana|Patna|Bihar|India": {
+  "lat": 25.60932,
+  "lon": 85.12353,
+  "matched": "Patna, Patna Rural, Patna, Bihar, India",
+  "precision": "district",
+  "query": "Patna, Bihar"
+ },
  "Jangalapalle|Anantapur|Andhra Pradesh|India": {
   "lat": 14.58402,
   "lon": 77.63035,
   "matched": "Jangalapalle, Anantapur, Anantapuramu, Andhra Pradesh, India",
   "precision": "town",
   "query": "Jangalapalle, Anantapur, Andhra Pradesh"
+ },
+ "Jangalvilas|Howrah|West Bengal|India": {
+  "lat": 22.57363,
+  "lon": 88.3251,
+  "matched": "Howrah, Greater Kolkata, Howrah, West Bengal, India",
+  "precision": "district",
+  "query": "Howrah, West Bengal"
+ },
+ "Jangipura|Hooghly|West Bengal|India": {
+  "lat": 22.90994,
+  "lon": 88.01208,
+  "matched": "Hooghly, West Bengal, India",
+  "precision": "district",
+  "query": "Hooghly, West Bengal"
+ },
+ "Jasdan|Rajkot|Gujarat|India": {
+  "lat": 22.0399,
+  "lon": 71.2046,
+  "matched": "Jasdan, Jasdan Taluka, Rajkot, Gujarat, 360050, India",
+  "precision": "town",
+  "query": "Jasdan, Rajkot, Gujarat"
+ },
+ "Jatprole|Mahabubnagar|Telangana|India": {
+  "lat": 16.69657,
+  "lon": 77.95911,
+  "matched": "Mahabubnagar, Telangana, India",
+  "precision": "district",
+  "query": "Mahabubnagar, Telangana"
+ },
+ "Jaunpur|Jaunpur|Uttar Pradesh|India": {
+  "lat": 25.7472,
+  "lon": 82.689,
+  "matched": "Jaunpur, Uttar Pradesh, 222001, India",
+  "precision": "town",
+  "query": "Jaunpur, Jaunpur, Uttar Pradesh"
+ },
+ "Jaurasi|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "Jayanagaram|Visakhapatnam|Andhra Pradesh|India": {
+  "lat": 17.69355,
+  "lon": 83.29213,
+  "matched": "Visakhapatnam, Visakhapatnam Urban, Visakhapatnam, Andhra Pradesh, 530001, India",
+  "precision": "district",
+  "query": "Visakhapatnam, Andhra Pradesh"
+ },
+ "Jhajjar|Rohtak|Haryana|India": {
+  "lat": 28.59645,
+  "lon": 76.65054,
+  "matched": "Jhajjar, Haryana, India",
+  "precision": "town",
+  "query": "Jhajjar, Haryana"
+ },
+ "Jhangira||Bihar|India": {
+  "failed": "'Jhangira, Bihar': no results"
+ },
+ "Jhinjhana|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.51992,
+  "lon": 77.22324,
+  "matched": "Jhinjhana, Kairana, Shamli, Uttar Pradesh, 247773, India",
+  "precision": "town",
+  "query": "Jhinjhana, Uttar Pradesh"
+ },
+ "Jhiri|Khandwa|Madhya Pradesh|India": {
+  "lat": 21.39358,
+  "lon": 76.26277,
+  "matched": "Jhiri, Burhanpur Nagar Tahsil, Burhanpur, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Jhiri, Madhya Pradesh"
+ },
+ "Jirankalgi|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Jodhpur|Jodhpur|Rajasthan|India": {
+  "lat": 26.29677,
+  "lon": 73.03514,
+  "matched": "Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, India",
+  "precision": "town",
+  "query": "Jodhpur, Jodhpur, Rajasthan"
+ },
+ "Junagadh|Junagadh|Gujarat|India": {
+  "lat": 21.52204,
+  "lon": 70.45825,
+  "matched": "Junagadh, Junagadh City Taluka, Junagadh, Gujarat, 362015, India",
+  "precision": "town",
+  "query": "Junagadh, Junagadh, Gujarat"
+ },
+ "Junnar|Pune|Maharashtra|India": {
+  "lat": 19.20068,
+  "lon": 73.97682,
+  "matched": "Junnar, Pune District, Maharashtra, India",
+  "precision": "town",
+  "query": "Junnar, Pune, Maharashtra"
  },
  "Kadapa|Anantapur|Andhra Pradesh|India": {
   "lat": 14.47529,
@@ -76,12 +2315,876 @@
   "precision": "town",
   "query": "Kadiri, Andhra Pradesh"
  },
+ "Kadi|Mehsana|Gujarat|India": {
+  "lat": 23.29694,
+  "lon": 72.33064,
+  "matched": "Kadi, Kadi Taluka, Mahesana, Gujarat, 384440, India",
+  "precision": "town",
+  "query": "Kadi, Gujarat"
+ },
+ "Kagal|Kolhapur|Maharashtra|India": {
+  "lat": 16.57509,
+  "lon": 74.31526,
+  "matched": "Kagal, Kolhapur District, Maharashtra, 416216, India",
+  "precision": "town",
+  "query": "Kagal, Kolhapur, Maharashtra"
+ },
+ "Kaghzipura|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.87726,
+  "lon": 75.33902,
+  "matched": "Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India",
+  "precision": "district",
+  "query": "Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Kailvan|Patna|Bihar|India": {
+  "lat": 25.60932,
+  "lon": 85.12353,
+  "matched": "Patna, Patna Rural, Patna, Bihar, India",
+  "precision": "district",
+  "query": "Patna, Bihar"
+ },
+ "Kairana|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.39445,
+  "lon": 77.20528,
+  "matched": "Kairana, Shamli, Uttar Pradesh, 247774, India",
+  "precision": "town",
+  "query": "Kairana, Uttar Pradesh"
+ },
+ "Kaithal|Kurukshetra|Haryana|India": {
+  "lat": 29.79966,
+  "lon": 76.39899,
+  "matched": "Kaithal, Haryana, 136027, India",
+  "precision": "town",
+  "query": "Kaithal, Haryana"
+ },
+ "Kakori|Lucknow|Uttar Pradesh|India": {
+  "lat": 26.86901,
+  "lon": 80.78774,
+  "matched": "Kakori, Sarojani Nagar, Lucknow, Uttar Pradesh, 226101, India",
+  "precision": "town",
+  "query": "Kakori, Lucknow, Uttar Pradesh"
+ },
+ "Kako|Gaya|Bihar|India": {
+  "lat": 25.20707,
+  "lon": 85.04872,
+  "matched": "Kako, Jehanabad, Bihar, 804420, India",
+  "precision": "town",
+  "query": "Kako, Bihar"
+ },
+ "Kalaburagi|Kalaburagi|Karnataka|India": {
+  "lat": 17.331,
+  "lon": 76.83342,
+  "matched": "Kalaburagi, Kalaburagi taluku, Kalaburagi, Karnataka, 585101, India",
+  "precision": "town",
+  "query": "Kalaburagi, Kalaburagi, Karnataka"
+ },
+ "Kalesyaram|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Kalingapatnam|Srikakulam|Andhra Pradesh|India": {
+  "lat": 18.3415,
+  "lon": 84.12107,
+  "matched": "Kalingapatnam, Gara, Srikakulam, Andhra Pradesh, 532406, India",
+  "precision": "town",
+  "query": "Kalingapatnam, Srikakulam, Andhra Pradesh"
+ },
+ "Kalinjar|Banda|Uttar Pradesh|India": {
+  "lat": 25.01294,
+  "lon": 80.48267,
+  "matched": "Kalinjar, Naraini, Banda, Uttar Pradesh, 210129, India",
+  "precision": "town",
+  "query": "Kalinjar, Banda, Uttar Pradesh"
+ },
+ "Kaliyar|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "Kalleeri|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Kallur|Raichur|Karnataka|India": {
+  "lat": 15.27741,
+  "lon": 75.47292,
+  "matched": "Kallur, Gadag taluk, Gadag, Karnataka, India",
+  "precision": "town",
+  "query": "Kallur, Karnataka"
+ },
+ "Kalna|Bardhaman|West Bengal|India": {
+  "lat": 23.22112,
+  "lon": 88.35919,
+  "matched": "Kalna, Kalna - I, Purba Bardhaman, West Bengal, 713409, India",
+  "precision": "town",
+  "query": "Kalna, Bardhaman, West Bengal"
+ },
+ "Kalpeni||Lakshadweep|India": {
+  "lat": 10.07259,
+  "lon": 73.64363,
+  "matched": "Kalpeni, Lakshadweep, 682557, India",
+  "precision": "town",
+  "query": "Kalpeni, Lakshadweep"
+ },
+ "Kalpi|Jalaun|Uttar Pradesh|India": {
+  "lat": 26.12167,
+  "lon": 79.74582,
+  "matched": "Kalpi, Jalaun, Uttar Pradesh, 285204, India",
+  "precision": "town",
+  "query": "Kalpi, Jalaun, Uttar Pradesh"
+ },
+ "Kalyan|Thane|Maharashtra|India": {
+  "lat": 19.23967,
+  "lon": 73.13665,
+  "matched": "Kalyan, Ambivali, Kalyan-Dombivli, Kalyan Subdistrict, Thane, Maharashtra, 421102, India",
+  "precision": "town",
+  "query": "Kalyan, Thane, Maharashtra"
+ },
+ "Kaman|Bharatpur|Rajasthan|India": {
+  "lat": 27.6526,
+  "lon": 77.26964,
+  "matched": "Kaman, Kaman Tehsil, Deeg, Rajasthan, 321022, India",
+  "precision": "town",
+  "query": "Kaman, Rajasthan"
+ },
+ "Kamatpur|Rangpur||Bangladesh": {
+  "lat": 25.63761,
+  "lon": 89.08264,
+  "matched": "Rangpur Division, Bangladesh",
+  "precision": "district",
+  "query": "Rangpur, Bangladesh"
+ },
+ "Kanchagarabelgallu|Ballari|Karnataka|India": {
+  "lat": 15.34832,
+  "lon": 76.80549,
+  "matched": "Ballari, Karnataka, India",
+  "precision": "district",
+  "query": "Ballari, Karnataka"
+ },
+ "Kanchipuram|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.96472,
+  "lon": 79.98397,
+  "matched": "Kanchipuram, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Kanchipuram, Tamil Nadu"
+ },
+ "Kandhar|Nanded|Maharashtra|India": {
+  "lat": 18.84245,
+  "lon": 77.25107,
+  "matched": "Kandhar, Nanded District, Maharashtra, India",
+  "precision": "town",
+  "query": "Kandhar, Nanded, Maharashtra"
+ },
+ "Kandukuru|Nellore|Andhra Pradesh|India": {
+  "lat": 14.51681,
+  "lon": 79.80104,
+  "matched": "Golla Kandukur, Nellore, Sri Potti Sriramulu Nellore, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Kandukuru, Nellore, Andhra Pradesh"
+ },
+ "Kangra|Kangra|Himachal Pradesh|India": {
+  "lat": 32.10316,
+  "lon": 76.27236,
+  "matched": "Kangra, Himachal Pradesh, 176001, India",
+  "precision": "town",
+  "query": "Kangra, Kangra, Himachal Pradesh"
+ },
+ "Kanjia|Sagar|Madhya Pradesh|India": {
+  "lat": 24.37173,
+  "lon": 78.17756,
+  "matched": "Kanjia, Gonchi, Ramsagar WLS, Bina Tahsil, Sagar, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Kanjia, Sagar, Madhya Pradesh"
+ },
+ "Kannauj|Farrukhabad|Uttar Pradesh|India": {
+  "lat": 26.99867,
+  "lon": 79.69279,
+  "matched": "Kannauj, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Kannauj, Uttar Pradesh"
+ },
+ "Kapadwani|Kheda|Gujarat|India": {
+  "lat": 22.85325,
+  "lon": 72.99536,
+  "matched": "Kheda, Gujarat, India",
+  "precision": "district",
+  "query": "Kheda, Gujarat"
+ },
+ "Kapshi|Kolhapur|Maharashtra|India": {
+  "lat": 16.9364,
+  "lon": 74.01814,
+  "matched": "Kapshi, Shahuwadi, Kolhapur District, Maharashtra, India",
+  "precision": "town",
+  "query": "Kapshi, Kolhapur, Maharashtra"
+ },
+ "Karad|Satara|Maharashtra|India": {
+  "lat": 17.28521,
+  "lon": 74.18221,
+  "matched": "Karad, Satara, Maharashtra, 415100, India",
+  "precision": "town",
+  "query": "Karad, Satara, Maharashtra"
+ },
+ "Karambari|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Karanj|Akola|Maharashtra|India": {
+  "lat": 21.16152,
+  "lon": 75.44982,
+  "matched": "Karanj, Jalgaon, Jalgaon District, Maharashtra, India",
+  "precision": "town",
+  "query": "Karanj, Maharashtra"
+ },
+ "Kare|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Karimuddula|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Karkatpala|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Kasba|Bardhaman|West Bengal|India": {
+  "lat": 23.24957,
+  "lon": 87.86818,
+  "matched": "Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713101, India",
+  "precision": "district",
+  "query": "Bardhaman, West Bengal"
+ },
+ "Kasba|Barishal||Bangladesh": {
+  "lat": 23.74672,
+  "lon": 91.14589,
+  "matched": "Kasba, Kasba Upazila, Brahmanbaria District, Chattogram Division, Bangladesh",
+  "precision": "town",
+  "query": "Kasba, Bangladesh"
+ },
+ "Kasganj|Etah|Uttar Pradesh|India": {
+  "lat": 27.78885,
+  "lon": 78.82297,
+  "matched": "Kasganj, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Kasganj, Uttar Pradesh"
+ },
+ "Kathoti|Nagaur|Rajasthan|India": {
+  "lat": 27.24999,
+  "lon": 74.28861,
+  "matched": "Kathoti, Jayal Tehsil, Nagaur, Rajasthan, 341023, India",
+  "precision": "town",
+  "query": "Kathoti, Nagaur, Rajasthan"
+ },
+ "Katra|Jalaun|Uttar Pradesh|India": {
+  "lat": 25.46561,
+  "lon": 81.85201,
+  "matched": "Katra, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211002, India",
+  "precision": "town",
+  "query": "Katra, Uttar Pradesh"
+ },
+ "Kattakot|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Kavarati||Lakshadweep|India": {
+  "failed": "'Kavarati, Lakshadweep': no results"
+ },
+ "Kaveripak|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Kawripet|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Kayalpattanam|Tirunelveli|Tamil Nadu|India": {
+  "lat": 8.5495,
+  "lon": 77.58052,
+  "matched": "Tirunelveli, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Tirunelveli, Tamil Nadu"
+ },
+ "Kayampur|Mandsaur|Madhya Pradesh|India": {
+  "lat": 24.11439,
+  "lon": 75.31588,
+  "matched": "Kayampur, Sitamau Tahsil, Mandsaur, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Kayampur, Mandsaur, Madhya Pradesh"
+ },
+ "Kendrapara|Cuttack|Odisha|India": {
+  "lat": 20.54752,
+  "lon": 86.52962,
+  "matched": "Kendrapara, Odisha, India",
+  "precision": "town",
+  "query": "Kendrapara, Odisha"
+ },
+ "Kesiari|Medinipur|West Bengal|India": {
+  "lat": 22.4207,
+  "lon": 87.327,
+  "matched": "Medinipur, Midnapore, Paschim Medinipur, West Bengal, 721101, India",
+  "precision": "district",
+  "query": "Medinipur, West Bengal"
+ },
+ "Khagrol|Ghazipur|Uttar Pradesh|India": {
+  "lat": 25.60349,
+  "lon": 83.50759,
+  "matched": "Ghazipur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Ghazipur, Uttar Pradesh"
+ },
+ "Khairabad|Sitapur|Uttar Pradesh|India": {
+  "lat": 27.53014,
+  "lon": 80.75241,
+  "matched": "Khairabad, Sitapur, Uttar Pradesh, 261131, India",
+  "precision": "town",
+  "query": "Khairabad, Sitapur, Uttar Pradesh"
+ },
+ "Khakhrechi|Rajkot|Gujarat|India": {
+  "lat": 23.0828,
+  "lon": 70.91571,
+  "matched": "Khakhrechi, Maliya Taluka, Morbi, Gujarat, India",
+  "precision": "town",
+  "query": "Khakhrechi, Gujarat"
+ },
+ "Khambhat|Kheda|Gujarat|India": {
+  "lat": 22.31668,
+  "lon": 72.62431,
+  "matched": "Khambhat, Khambhat Taluka, Anand, Gujarat, 388620, India",
+  "precision": "town",
+  "query": "Khambhat, Gujarat"
+ },
+ "Khandwa|Khandwa|Madhya Pradesh|India": {
+  "lat": 21.82038,
+  "lon": 76.35554,
+  "matched": "Khandwa, Khandwa Nagar Tahsil, Khandwa, Madhya Pradesh, 450001, India",
+  "precision": "town",
+  "query": "Khandwa, Khandwa, Madhya Pradesh"
+ },
+ "Khanpur|Satara|Maharashtra|India": {
+  "lat": 20.99268,
+  "lon": 77.42734,
+  "matched": "Khanpur, Daryapur, Amravati, Maharashtra, India",
+  "precision": "town",
+  "query": "Khanpur, Maharashtra"
+ },
+ "Kharagpur|Medinipur|West Bengal|India": {
+  "lat": 22.34309,
+  "lon": 87.30129,
+  "matched": "Kharagpur, Kharagpur-I, Paschim Medinipur, West Bengal, 721301, India",
+  "precision": "town",
+  "query": "Kharagpur, Medinipur, West Bengal"
+ },
+ "Kharagpur|Munger|Bihar|India": {
+  "lat": 25.13298,
+  "lon": 86.52485,
+  "matched": "Kharagpur, Munger, Bihar, India",
+  "precision": "town",
+  "query": "Kharagpur, Munger, Bihar"
+ },
+ "Kharid|Ballia|Uttar Pradesh|India": {
+  "lat": 25.87496,
+  "lon": 84.12103,
+  "matched": "Ballia, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Ballia, Uttar Pradesh"
+ },
+ "Khari|Parbhani|Maharashtra|India": {
+  "lat": 21.73043,
+  "lon": 77.4607,
+  "matched": "Khari, Chikhaldara, Amravati, Maharashtra, India",
+  "precision": "town",
+  "query": "Khari, Maharashtra"
+ },
+ "Khed|Pune|Maharashtra|India": {
+  "lat": 18.85011,
+  "lon": 73.83803,
+  "matched": "Khed, Pune District, Maharashtra, India",
+  "precision": "town",
+  "query": "Khed, Pune, Maharashtra"
+ },
+ "Kheralu|Mehsana|Gujarat|India": {
+  "lat": 23.88515,
+  "lon": 72.61723,
+  "matched": "Kheralu, Kheralu Taluka, Mahesana, Gujarat, 384325, India",
+  "precision": "town",
+  "query": "Kheralu, Gujarat"
+ },
+ "Khimlasa|Bilaspur|Madhya Pradesh|India": {
+  "lat": 24.20845,
+  "lon": 78.3616,
+  "matched": "Khimlasa, Khurai Tahsil, Sagar, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Khimlasa, Madhya Pradesh"
+ },
+ "Khimlasa|Sagar|Madhya Pradesh|India": {
+  "lat": 24.20845,
+  "lon": 78.3616,
+  "matched": "Khimlasa, Khurai Tahsil, Sagar, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Khimlasa, Sagar, Madhya Pradesh"
+ },
+ "Khonmuh|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Khujner|Rajgarh|Madhya Pradesh|India": {
+  "lat": 23.79744,
+  "lon": 76.61105,
+  "matched": "Khujner, Khujner Tahsil, Rajgarh, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Khujner, Rajgarh, Madhya Pradesh"
+ },
+ "Khuldabad|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 20.09016,
+  "lon": 75.21584,
+  "matched": "Khuldabad, Chhatrapati Sambhajinagar District, Maharashtra, India",
+  "precision": "town",
+  "query": "Khuldabad, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Khurja|Bulandshahr|Uttar Pradesh|India": {
+  "lat": 28.25327,
+  "lon": 77.85392,
+  "matched": "Khurja, Bulandshahr, Uttar Pradesh, 203131, India",
+  "precision": "town",
+  "query": "Khurja, Bulandshahr, Uttar Pradesh"
+ },
+ "Kichauchha|Ayodhya|Uttar Pradesh|India": {
+  "lat": 26.79907,
+  "lon": 82.20523,
+  "matched": "Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",
+  "precision": "district",
+  "query": "Ayodhya, Uttar Pradesh"
+ },
+ "Kilakari|Ramanathapuram|Tamil Nadu|India": {
+  "lat": 9.52056,
+  "lon": 78.51846,
+  "matched": "Ramanathapuram, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Ramanathapuram, Tamil Nadu"
+ },
+ "Kiratpur|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.50445,
+  "lon": 78.20275,
+  "matched": "Kiratpur, Najibabad, Bijnor, Uttar Pradesh, 246731, India",
+  "precision": "town",
+  "query": "Kiratpur, Bijnor, Uttar Pradesh"
+ },
+ "Kitshom|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Kodangal|Mahabubnagar|Telangana|India": {
+  "lat": 17.10599,
+  "lon": 77.62869,
+  "matched": "Kodangal, Kodangal mandal, Vikarabad, Telangana, 509338, India",
+  "precision": "town",
+  "query": "Kodangal, Telangana"
+ },
+ "Koh Inam|Prayagraj|Uttar Pradesh|India": {
+  "lat": 25.43813,
+  "lon": 81.8338,
+  "matched": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+  "precision": "district",
+  "query": "Prayagraj, Uttar Pradesh"
+ },
+ "Kohir|Bidar|Karnataka|India": {
+  "lat": 18.02073,
+  "lon": 77.24872,
+  "matched": "Bidar, Karnataka, India",
+  "precision": "district",
+  "query": "Bidar, Karnataka"
+ },
+ "Kollam|Kollam|Kerala|India": {
+  "lat": 8.88705,
+  "lon": 76.59067,
+  "matched": "Kollam, Kerala, 691001, India",
+  "precision": "town",
+  "query": "Kollam, Kollam, Kerala"
+ },
+ "Komatur|Medak|Telangana|India": {
+  "lat": 17.93751,
+  "lon": 78.21174,
+  "matched": "Medak, Telangana, India",
+  "precision": "district",
+  "query": "Medak, Telangana"
+ },
  "Konakondla|Anantapur|Andhra Pradesh|India": {
   "lat": 15.10729,
   "lon": 77.36429,
   "matched": "Konakondla, Vajrakarur, Anantapuramu, Andhra Pradesh, India",
   "precision": "town",
   "query": "Konakondla, Anantapur, Andhra Pradesh"
+ },
+ "Kondapalli|Krishna|Andhra Pradesh|India": {
+  "lat": 16.6207,
+  "lon": 80.54285,
+  "matched": "Kondapalli, Ibrahimpatnam, NTR, Andhra Pradesh, 521228, India",
+  "precision": "town",
+  "query": "Kondapalli, Andhra Pradesh"
+ },
+ "Kondavidu|Krishna|Andhra Pradesh|India": {
+  "lat": 16.26303,
+  "lon": 80.26328,
+  "matched": "Kondavidu, Edlapadu, Palnadu, Andhra Pradesh, 522529, India",
+  "precision": "town",
+  "query": "Kondavidu, Andhra Pradesh"
+ },
+ "Koppal|Raichur|Karnataka|India": {
+  "lat": 15.57482,
+  "lon": 76.31185,
+  "matched": "Koppal, Karnataka, India",
+  "precision": "town",
+  "query": "Koppal, Karnataka"
+ },
+ "Kora Jahanabad|Fatehpur|Uttar Pradesh|India": {
+  "lat": 25.8348,
+  "lon": 80.91545,
+  "matched": "Fatehpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Fatehpur, Uttar Pradesh"
+ },
+ "Kot|Fatehpur|Uttar Pradesh|India": {
+  "lat": 28.50997,
+  "lon": 77.61599,
+  "matched": "Kot, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201314, India",
+  "precision": "town",
+  "query": "Kot, Uttar Pradesh"
+ },
+ "Kovalam|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.78774,
+  "lon": 80.25093,
+  "matched": "Kovalam, Chennai Metropolitan Area, Thiruporur, Chengalpattu, Tamil Nadu, 603112, India",
+  "precision": "town",
+  "query": "Kovalam, Chengalpattu, Tamil Nadu"
+ },
+ "Kudachi|Belagavi|Karnataka|India": {
+  "lat": 16.62802,
+  "lon": 74.85326,
+  "matched": "Kudachi, Raybag taluk, Belagavi, Karnataka, 591311, India",
+  "precision": "town",
+  "query": "Kudachi, Belagavi, Karnataka"
+ },
+ "Kudtani|Ballari|Karnataka|India": {
+  "lat": 15.34832,
+  "lon": 76.80549,
+  "matched": "Ballari, Karnataka, India",
+  "precision": "district",
+  "query": "Ballari, Karnataka"
+ },
+ "Kumarpura|Rajshahi||Bangladesh": {
+  "lat": 24.62854,
+  "lon": 89.03769,
+  "matched": "Rajshahi Division, Bangladesh",
+  "precision": "district",
+  "query": "Rajshahi, Bangladesh"
+ },
+ "Kumhari|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Kundurg|Mahabubnagar|Telangana|India": {
+  "lat": 16.69657,
+  "lon": 77.95911,
+  "matched": "Mahabubnagar, Telangana, India",
+  "precision": "district",
+  "query": "Mahabubnagar, Telangana"
+ },
+ "Kurikyalpalayam|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Kurkuti|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Kurnool|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "town",
+  "query": "Kurnool, Kurnool, Andhra Pradesh"
+ },
+ "Kursi|Shahjahanpur|Uttar Pradesh|India": {
+  "lat": 28.74507,
+  "lon": 77.51224,
+  "matched": "Kursi, Modinagar, Ghaziabad, Uttar Pradesh, 201206, India",
+  "precision": "town",
+  "query": "Kursi, Uttar Pradesh"
+ },
+ "Kurukshetra|Kurukshetra|Haryana|India": {
+  "lat": 29.96937,
+  "lon": 76.84828,
+  "matched": "Kurukshetra, Thanesar, Kurukshetra, Haryana, 136118, India",
+  "precision": "town",
+  "query": "Kurukshetra, Kurukshetra, Haryana"
+ },
+ "Kushalpalayam|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Kusumbha|Rajshahi||Bangladesh": {
+  "lat": 24.62854,
+  "lon": 89.03769,
+  "matched": "Rajshahi Division, Bangladesh",
+  "precision": "district",
+  "query": "Rajshahi, Bangladesh"
+ },
+ "Kutiana|Junagadh|Gujarat|India": {
+  "lat": 21.52204,
+  "lon": 70.45825,
+  "matched": "Junagadh, Junagadh City Taluka, Junagadh, Gujarat, 362015, India",
+  "precision": "district",
+  "query": "Junagadh, Gujarat"
+ },
+ "Ladnun|Nagaur|Rajasthan|India": {
+  "lat": 26.98734,
+  "lon": 73.7389,
+  "matched": "Nagaur, Rajasthan, India",
+  "precision": "district",
+  "query": "Nagaur, Rajasthan"
+ },
+ "Laharpur|Sitapur|Uttar Pradesh|India": {
+  "lat": 27.72563,
+  "lon": 80.98692,
+  "matched": "Laharpur, Sitapur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Laharpur, Sitapur, Uttar Pradesh"
+ },
+ "Lakshmeshwar|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Lalapet|Ganjam|Odisha|India": {
+  "lat": 19.60901,
+  "lon": 84.70806,
+  "matched": "Ganjam, Odisha, India",
+  "precision": "district",
+  "query": "Ganjam, Odisha"
+ },
+ "Lalitpur|Jhansi|Uttar Pradesh|India": {
+  "lat": 24.69997,
+  "lon": 78.51862,
+  "matched": "Lalitpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Lalitpur, Uttar Pradesh"
+ },
+ "Lar|Gorakhpur|Uttar Pradesh|India": {
+  "lat": 26.6678,
+  "lon": 83.36423,
+  "matched": "Gorakhpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Gorakhpur, Uttar Pradesh"
+ },
+ "Latur|Parbhani|Maharashtra|India": {
+  "lat": 18.35533,
+  "lon": 76.7549,
+  "matched": "Latur District, Maharashtra, India",
+  "precision": "town",
+  "query": "Latur, Maharashtra"
+ },
+ "Lodi Gardens|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Loduv|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Loharpura|Nagaur|Rajasthan|India": {
+  "lat": 25.54552,
+  "lon": 75.91784,
+  "matched": "Loharpura, Nainwa Tehsil, Bundi, Rajasthan, 323803, India",
+  "precision": "town",
+  "query": "Loharpura, Rajasthan"
+ },
+ "Lohar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.09342,
+  "lon": 74.63817,
+  "matched": "Bandnor (Lohar Chak), Beerwah Tehsil, Budgam, Jammu and Kashmir, 193401, India",
+  "precision": "town",
+  "query": "Lohar, Kashmir, Jammu and Kashmir"
+ },
+ "Lokbavan|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Lokpura|Bankura|West Bengal|India": {
+  "lat": 23.13238,
+  "lon": 87.20819,
+  "matched": "Bankura, West Bengal, India",
+  "precision": "district",
+  "query": "Bankura, West Bengal"
+ },
+ "Loliyana|Junagadh|Gujarat|India": {
+  "lat": 21.52204,
+  "lon": 70.45825,
+  "matched": "Junagadh, Junagadh City Taluka, Junagadh, Gujarat, 362015, India",
+  "precision": "district",
+  "query": "Junagadh, Gujarat"
+ },
+ "Lucknow|Lucknow|Uttar Pradesh|India": {
+  "lat": 26.8381,
+  "lon": 80.9346,
+  "matched": "Lucknow, Uttar Pradesh, 226027, India",
+  "precision": "town",
+  "query": "Lucknow, Lucknow, Uttar Pradesh"
+ },
+ "Ludhiana|Ludhiana|Punjab|India": {
+  "lat": 30.90902,
+  "lon": 75.8516,
+  "matched": "Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",
+  "precision": "town",
+  "query": "Ludhiana, Ludhiana, Punjab"
+ },
+ "Machhlishahar|Jaunpur|Uttar Pradesh|India": {
+  "lat": 25.79671,
+  "lon": 82.4889,
+  "matched": "Jaunpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Jaunpur, Uttar Pradesh"
+ },
+ "Machilipatnam|Krishna|Andhra Pradesh|India": {
+  "lat": 16.18174,
+  "lon": 81.13482,
+  "matched": "Machilipatnam, Krishna district, Andhra Pradesh, 521001, India",
+  "precision": "town",
+  "query": "Machilipatnam, Krishna, Andhra Pradesh"
+ },
+ "Madbhavi|Belagavi|Karnataka|India": {
+  "lat": 16.15878,
+  "lon": 74.88886,
+  "matched": "Belagavi, Karnataka, India",
+  "precision": "district",
+  "query": "Belagavi, Karnataka"
+ },
+ "Madhi|Ahilyanagar|Maharashtra|India": {
+  "lat": 19.15448,
+  "lon": 75.10581,
+  "matched": "Madhi, Pathardi, Ahilyanagar District, Maharashtra, 414502, India",
+  "precision": "town",
+  "query": "Madhi, Ahilyanagar, Maharashtra"
+ },
+ "Madurai|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Madurai, Madurai, Tamil Nadu"
+ },
+ "Mahaban|Mathura|Uttar Pradesh|India": {
+  "lat": 27.43302,
+  "lon": 77.74219,
+  "matched": "Mahaban, Mahavan, Mathura, Uttar Pradesh, 281305, India",
+  "precision": "town",
+  "query": "Mahaban, Mathura, Uttar Pradesh"
+ },
+ "Maham|Rohtak|Haryana|India": {
+  "lat": 28.96991,
+  "lon": 76.35074,
+  "matched": "Maham, Rohtak, Haryana, India",
+  "precision": "town",
+  "query": "Maham, Rohtak, Haryana"
+ },
+ "Mahasthan|Bogura||Bangladesh": {
+  "lat": 24.95057,
+  "lon": 89.34524,
+  "matched": "Mahasthan, Bogura, Bogura District, Rajshahi Division, Bangladesh",
+  "precision": "town",
+  "query": "Mahasthan, Bogura, Bangladesh"
+ },
+ "Maheshwar|Indore|Madhya Pradesh|India": {
+  "lat": 22.17743,
+  "lon": 75.58735,
+  "matched": "Maheshwar, Maheshwar Tahsil, Khargone, Madhya Pradesh, 451224, India",
+  "precision": "town",
+  "query": "Maheshwar, Madhya Pradesh"
+ },
+ "Maheshwar|Ranga Reddy|Telangana|India": {
+  "lat": 17.1334,
+  "lon": 78.3971,
+  "matched": "Ranga Reddy, Telangana, India",
+  "precision": "district",
+  "query": "Ranga Reddy, Telangana"
+ },
+ "Mahisantosh|Dinajpur|West Bengal|India": {
+  "lat": 25.87214,
+  "lon": 87.96199,
+  "matched": "Uttar Dinajpur, West Bengal, India",
+  "precision": "district",
+  "query": "Dinajpur, West Bengal"
+ },
+ "Mahoba|Hamirpur|Uttar Pradesh|India": {
+  "lat": 25.36159,
+  "lon": 79.70601,
+  "matched": "Mahoba, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Mahoba, Uttar Pradesh"
+ },
+ "Mahuda|Kheda|Gujarat|India": {
+  "lat": 22.85325,
+  "lon": 72.99536,
+  "matched": "Kheda, Gujarat, India",
+  "precision": "district",
+  "query": "Kheda, Gujarat"
  },
  "Mahur|Adilabad|Telangana|India": {
   "lat": 19.67595,
@@ -90,12 +3193,936 @@
   "precision": "district",
   "query": "Adilabad, Telangana"
  },
+ "Mahuva|Rajkot|Gujarat|India": {
+  "lat": 21.09144,
+  "lon": 71.7622,
+  "matched": "Mahuva, Mahuva Taluka, Bhavnagar, Gujarat, 364290, India",
+  "precision": "town",
+  "query": "Mahuva, Gujarat"
+ },
+ "Maisaram|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Majhera|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.4497,
+  "lon": 77.74293,
+  "matched": "Muzaffarnagar, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Muzaffarnagar, Uttar Pradesh"
+ },
+ "Makanpur|Kanpur|Uttar Pradesh|India": {
+  "lat": 26.90214,
+  "lon": 79.97913,
+  "matched": "Makanpur, Bilhaur, Kanpur Nagar, Uttar Pradesh, 209202, India",
+  "precision": "town",
+  "query": "Makanpur, Kanpur, Uttar Pradesh"
+ },
+ "Makrana|Nagaur|Rajasthan|India": {
+  "lat": 27.03881,
+  "lon": 74.72712,
+  "matched": "Makrana, Makrana Tehsil, Didwana-Kuchaman, Rajasthan, 341505, India",
+  "precision": "town",
+  "query": "Makrana, Rajasthan"
+ },
+ "Malanggadh|Thane|Maharashtra|India": {
+  "lat": 19.36536,
+  "lon": 73.36854,
+  "matched": "Thane, Maharashtra, India",
+  "precision": "district",
+  "query": "Thane, Maharashtra"
+ },
+ "Malan|Banaskantha|Gujarat|India": {
+  "lat": 24.22358,
+  "lon": 72.52739,
+  "matched": "Malan, Palanpur Taluka, Banaskantha, Gujarat, India",
+  "precision": "town",
+  "query": "Malan, Banaskantha, Gujarat"
+ },
+ "Malda|Malda|West Bengal|India": {
+  "lat": 25.00574,
+  "lon": 88.13985,
+  "matched": "Malda, English Bazar, Maldah, West Bengal, 732101, India",
+  "precision": "town",
+  "query": "Malda, West Bengal"
+ },
+ "Malegaon|Nashik|Maharashtra|India": {
+  "lat": 20.55761,
+  "lon": 74.52465,
+  "matched": "Malegaon, Malegaon Taluka, Nashik District, Maharashtra, 423200, India",
+  "precision": "town",
+  "query": "Malegaon, Nashik, Maharashtra"
+ },
+ "Malevir|Parbhani|Maharashtra|India": {
+  "lat": 19.2902,
+  "lon": 76.60264,
+  "matched": "Parbhani District, Maharashtra, India",
+  "precision": "district",
+  "query": "Parbhani, Maharashtra"
+ },
+ "Malia|Rajkot|Gujarat|India": {
+  "lat": 21.11397,
+  "lon": 70.37367,
+  "matched": "Malia Taluka, Junagadh, Gujarat, India",
+  "precision": "town",
+  "query": "Malia, Gujarat"
+ },
+ "Malkapur|Buldana|Maharashtra|India": {
+  "lat": 20.89314,
+  "lon": 76.20574,
+  "matched": "Malkapur, Buldhana District, Maharashtra, India",
+  "precision": "town",
+  "query": "Malkapur, Buldana, Maharashtra"
+ },
+ "Malkhed|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Malviyanagar|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Mamdapur|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Mancher|Pune|Maharashtra|India": {
+  "lat": 18.52137,
+  "lon": 73.85451,
+  "matched": "Pune, Pune City Subdistrict, Pune District, Maharashtra, 411001, India",
+  "precision": "district",
+  "query": "Pune, Maharashtra"
+ },
+ "Mandalgarh|Udaipur|Rajasthan|India": {
+  "lat": 25.20421,
+  "lon": 75.09332,
+  "matched": "Mandalgarh, Mandalgarh Tehsil, Bhilwara, Rajasthan, 311604, India",
+  "precision": "town",
+  "query": "Mandalgarh, Rajasthan"
+ },
+ "Mandal|Ahmedabad|Gujarat|India": {
+  "lat": 23.28838,
+  "lon": 71.91789,
+  "matched": "Mandal, Mandal Taluka, Ahmedabad, Gujarat, 382130, India",
+  "precision": "town",
+  "query": "Mandal, Ahmedabad, Gujarat"
+ },
+ "Mandawar|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.48697,
+  "lon": 78.12695,
+  "matched": "Mandawar, Bijnor, Uttar Pradesh, 246721, India",
+  "precision": "town",
+  "query": "Mandawar, Bijnor, Uttar Pradesh"
+ },
+ "Mandor|Jodhpur|Rajasthan|India": {
+  "lat": 26.70329,
+  "lon": 75.53195,
+  "matched": "Mandor, Phagi Tehsil, Jaipur, Rajasthan, India",
+  "precision": "town",
+  "query": "Mandor, Rajasthan"
+ },
+ "Mandsaur|Mandsaur|Madhya Pradesh|India": {
+  "lat": 24.06829,
+  "lon": 75.07424,
+  "matched": "Mandsaur, Mandsaur Nagar Tahsil, Mandsaur, Madhya Pradesh, 458001, India",
+  "precision": "town",
+  "query": "Mandsaur, Mandsaur, Madhya Pradesh"
+ },
+ "Mandu|Dhar|Madhya Pradesh|India": {
+  "lat": 22.33975,
+  "lon": 75.40545,
+  "matched": "Mandu, Pithampur Tahsil, Dhar, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Mandu, Dhar, Madhya Pradesh"
+ },
+ "Maner|Patna|Bihar|India": {
+  "lat": 25.6596,
+  "lon": 84.91047,
+  "matched": "Maner, Patna, Bihar, India",
+  "precision": "town",
+  "query": "Maner, Patna, Bihar"
+ },
+ "Mangalkot|Bardhaman|West Bengal|India": {
+  "lat": 23.24957,
+  "lon": 87.86818,
+  "matched": "Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713101, India",
+  "precision": "district",
+  "query": "Bardhaman, West Bengal"
+ },
+ "Mangalvedh|Sangli|Maharashtra|India": {
+  "lat": 17.17269,
+  "lon": 74.58677,
+  "matched": "Sangli District, Maharashtra, India",
+  "precision": "district",
+  "query": "Sangli, Maharashtra"
+ },
+ "Manglaur|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "Manglurpir|Akola|Maharashtra|India": {
+  "lat": 20.76181,
+  "lon": 77.19212,
+  "matched": "Akola District, Maharashtra, India",
+  "precision": "district",
+  "query": "Akola, Maharashtra"
+ },
+ "Mangrol|Junagadh|Gujarat|India": {
+  "lat": 21.12415,
+  "lon": 70.11992,
+  "matched": "Mangrol, Mangrol Taluka, Junagadh, Gujarat, 362225, India",
+  "precision": "town",
+  "query": "Mangrol, Junagadh, Gujarat"
+ },
+ "Manikpur|Pratapgarh|Uttar Pradesh|India": {
+  "lat": 25.76379,
+  "lon": 81.4118,
+  "matched": "Garhi Manikpur, Kunda, Pratapgarh, Uttar Pradesh, 230202, India",
+  "precision": "town",
+  "query": "Manikpur, Pratapgarh, Uttar Pradesh"
+ },
+ "Manjakupham|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Mansurpeta|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Manvi|Raichur|Karnataka|India": {
+  "lat": 15.99675,
+  "lon": 77.04812,
+  "matched": "Manvi, Manvi taluku, Raichur, Karnataka, 584123, India",
+  "precision": "town",
+  "query": "Manvi, Raichur, Karnataka"
+ },
+ "Marahra|Etah|Uttar Pradesh|India": {
+  "lat": 27.55504,
+  "lon": 78.59922,
+  "matched": "Etah, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Etah, Uttar Pradesh"
+ },
+ "Marsus|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Masjidkur|Khulna||Bangladesh": {
+  "lat": 22.93721,
+  "lon": 89.28527,
+  "matched": "Khulna Division, Bangladesh",
+  "precision": "district",
+  "query": "Khulna, Bangladesh"
+ },
+ "Mathura|Mathura|Uttar Pradesh|India": {
+  "lat": 27.49555,
+  "lon": 77.68556,
+  "matched": "Mathura, Uttar Pradesh, 281001, India",
+  "precision": "town",
+  "query": "Mathura, Mathura, Uttar Pradesh"
+ },
+ "Mauima|Prayagraj|Uttar Pradesh|India": {
+  "lat": 25.43813,
+  "lon": 81.8338,
+  "matched": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+  "precision": "district",
+  "query": "Prayagraj, Uttar Pradesh"
+ },
+ "Medak|Medak|Telangana|India": {
+  "lat": 18.04588,
+  "lon": 78.2652,
+  "matched": "Medak, Medak mandal, Medak, Telangana, 502110, India",
+  "precision": "town",
+  "query": "Medak, Medak, Telangana"
+ },
+ "Meerut|Meerut|Uttar Pradesh|India": {
+  "lat": 28.99633,
+  "lon": 77.70619,
+  "matched": "Meerut, Uttar Pradesh, 250001, India",
+  "precision": "town",
+  "query": "Meerut, Meerut, Uttar Pradesh"
+ },
+ "Mehdipur|Indore|Madhya Pradesh|India": {
+  "lat": 22.72036,
+  "lon": 75.8682,
+  "matched": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+  "precision": "district",
+  "query": "Indore, Madhya Pradesh"
+ },
+ "Mehnagar|Azamgarh|Uttar Pradesh|India": {
+  "lat": 25.86241,
+  "lon": 83.14103,
+  "matched": "Mehnagar, Azamgarh, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Mehnagar, Azamgarh, Uttar Pradesh"
+ },
+ "Mehrauli|Delhi|Delhi|India": {
+  "lat": 28.52183,
+  "lon": 77.17832,
+  "matched": "Mehrauli, South, Delhi, South Delhi, Delhi, 110030, India",
+  "precision": "town",
+  "query": "Mehrauli, Delhi, Delhi"
+ },
+ "Merta|Nagaur|Rajasthan|India": {
+  "lat": 26.65023,
+  "lon": 73.8922,
+  "matched": "Merta Tehsil, Nagaur, Rajasthan, India",
+  "precision": "town",
+  "query": "Merta, Nagaur, Rajasthan"
+ },
+ "Miraj|Sangli|Maharashtra|India": {
+  "lat": 16.85852,
+  "lon": 74.71089,
+  "matched": "Miraj, Sangli District, Maharashtra, India",
+  "precision": "town",
+  "query": "Miraj, Sangli, Maharashtra"
+ },
+ "Mirzapur|Mirzapur|Uttar Pradesh|India": {
+  "lat": 25.1016,
+  "lon": 82.62576,
+  "matched": "Mirzapur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Mirzapur, Mirzapur, Uttar Pradesh"
+ },
+ "Misrikot|Dharwad|Karnataka|India": {
+  "lat": 15.37073,
+  "lon": 75.13329,
+  "matched": "Dharwad, Karnataka, India",
+  "precision": "district",
+  "query": "Dharwad, Karnataka"
+ },
+ "Modhera|Mehsana|Gujarat|India": {
+  "lat": 23.59764,
+  "lon": 72.37574,
+  "matched": "Modhera Circle, Rajivbrigade Nagar, Mahesana, Mahesana Taluka, Mahesana, Gujarat, 384001, India",
+  "precision": "town",
+  "query": "Modhera, Mehsana, Gujarat"
+ },
+ "Mogha|Dharwad|Karnataka|India": {
+  "lat": 17.51736,
+  "lon": 76.44801,
+  "matched": "Mogha, Alanda taluku, Kalaburagi, Karnataka, 585302, India",
+  "precision": "town",
+  "query": "Mogha, Karnataka"
+ },
+ "Moradabad|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.8335,
+  "lon": 78.77329,
+  "matched": "Moradabad, Uttar Pradesh, 244001, India",
+  "precision": "town",
+  "query": "Moradabad, Moradabad, Uttar Pradesh"
+ },
+ "Morbi|Rajkot|Gujarat|India": {
+  "lat": 22.8004,
+  "lon": 70.88623,
+  "matched": "Morbi, Gujarat, India",
+  "precision": "town",
+  "query": "Morbi, Gujarat"
+ },
+ "Moregram|Birbhum|West Bengal|India": {
+  "lat": 24.06215,
+  "lon": 87.69828,
+  "matched": "Birbhum, West Bengal, India",
+  "precision": "district",
+  "query": "Birbhum, West Bengal"
+ },
+ "Mudgal|Raichur|Karnataka|India": {
+  "lat": 16.05472,
+  "lon": 76.90036,
+  "matched": "Raichur, Karnataka, India",
+  "precision": "district",
+  "query": "Raichur, Karnataka"
+ },
+ "Mughalpura-Agwanpur|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.87966,
+  "lon": 78.80953,
+  "matched": "Moradabad, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Moradabad, Uttar Pradesh"
+ },
+ "Mulbagal|Kolar|Karnataka|India": {
+  "lat": 13.16605,
+  "lon": 78.39272,
+  "matched": "Mulabagilu, Mulubagilu taluk, Kolar, Karnataka, 563131, India",
+  "precision": "town",
+  "query": "Mulbagal, Kolar, Karnataka"
+ },
+ "Mumbai|Mumbai|Maharashtra|India": {
+  "lat": 19.055,
+  "lon": 72.8692,
+  "matched": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "precision": "town",
+  "query": "Mumbai, Mumbai, Maharashtra"
+ },
+ "Mundrail|Gwalior|Madhya Pradesh|India": {
+  "lat": 26.20372,
+  "lon": 78.15736,
+  "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",
+  "precision": "district",
+  "query": "Gwalior, Madhya Pradesh"
+ },
+ "Mundra|Kachchh|Gujarat|India": {
+  "lat": 22.83932,
+  "lon": 69.72495,
+  "matched": "Mundra, Mundra Taluka, Kachchh, Gujarat, 370421, India",
+  "precision": "town",
+  "query": "Mundra, Kachchh, Gujarat"
+ },
+ "Munger|Munger|Bihar|India": {
+  "lat": 25.37735,
+  "lon": 86.4731,
+  "matched": "Munger, Bihar, India",
+  "precision": "town",
+  "query": "Munger, Munger, Bihar"
+ },
+ "Munjpur|Mehsana|Gujarat|India": {
+  "lat": 23.60602,
+  "lon": 72.40448,
+  "matched": "Mehsana Lakhvad, Mahesana, Mahesana Taluka, Mahesana, Gujarat, 384001, India",
+  "precision": "district",
+  "query": "Mehsana, Gujarat"
+ },
+ "Munropet|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Murshidabad|Murshidabad|West Bengal|India": {
+  "lat": 24.1746,
+  "lon": 88.27213,
+  "matched": "Murshidabad, Murshidabad Jiaganj, Murshidabad, West Bengal, 742149, India",
+  "precision": "town",
+  "query": "Murshidabad, Murshidabad, West Bengal"
+ },
+ "Musanagar|Lucknow|Uttar Pradesh|India": {
+  "lat": 26.8381,
+  "lon": 80.9346,
+  "matched": "Lucknow, Uttar Pradesh, 226027, India",
+  "precision": "district",
+  "query": "Lucknow, Uttar Pradesh"
+ },
+ "Muzaffarpur|Muzaffarpur|Bihar|India": {
+  "lat": 26.11829,
+  "lon": 85.38579,
+  "matched": "Muzaffarpur, Musahri, Muzaffarpur, Bihar, 842001, India",
+  "precision": "town",
+  "query": "Muzaffarpur, Muzaffarpur, Bihar"
+ },
+ "Nachna|Panna|Madhya Pradesh|India": {
+  "lat": 24.40001,
+  "lon": 80.44932,
+  "matched": "Nachna, Gunnor Tahsil, Panna, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Nachna, Panna, Madhya Pradesh"
+ },
+ "Nagar|Shivamogga|Karnataka|India": {
+  "lat": 13.93559,
+  "lon": 75.58926,
+  "matched": "Malleshwara Nagar, Shivamogga taluk, Shimoga, Karnataka, 577201, India",
+  "precision": "town",
+  "query": "Nagar, Shivamogga, Karnataka"
+ },
+ "Nagar|Tonk|Rajasthan|India": {
+  "lat": 26.53832,
+  "lon": 75.78777,
+  "matched": "Nagar, Niwai Tehsil, Tonk, Rajasthan, India",
+  "precision": "town",
+  "query": "Nagar, Tonk, Rajasthan"
+ },
+ "Nagaur|Nagaur|Rajasthan|India": {
+  "lat": 27.20008,
+  "lon": 73.73775,
+  "matched": "Nagaur, Nagaur Tehsil, Nagaur, Rajasthan, 341001, India",
+  "precision": "town",
+  "query": "Nagaur, Nagaur, Rajasthan"
+ },
+ "Nagur|Thanjavur|Tamil Nadu|India": {
+  "lat": 11.28667,
+  "lon": 78.72927,
+  "matched": "Nagur, Thuraiyur, Tiruchirappalli, Tamil Nadu, 621110, India",
+  "precision": "town",
+  "query": "Nagur, Tamil Nadu"
+ },
+ "Najibabad|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.61313,
+  "lon": 78.34301,
+  "matched": "Najibabad, Bijnor, Uttar Pradesh, 246763, India",
+  "precision": "town",
+  "query": "Najibabad, Bijnor, Uttar Pradesh"
+ },
+ "Naldurg|Dharashiv|Maharashtra|India": {
+  "lat": 17.81499,
+  "lon": 76.27896,
+  "matched": "Naldurg, Tuljapur, Dharashiv District, Maharashtra, 413602, India",
+  "precision": "town",
+  "query": "Naldurg, Dharashiv, Maharashtra"
+ },
+ "Nalgonda|Nalgonda|Telangana|India": {
+  "lat": 17.05044,
+  "lon": 79.26692,
+  "matched": "Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",
+  "precision": "town",
+  "query": "Nalgonda, Nalgonda, Telangana"
+ },
+ "Nallikuppam|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Naltvad|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Nandigram|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Nandi|Kolar|Karnataka|India": {
+  "lat": 13.64341,
+  "lon": 75.85563,
+  "matched": "Nandi, Tarikere taluku, Chikkamagaluru, Karnataka, 577228, India",
+  "precision": "town",
+  "query": "Nandi, Karnataka"
+ },
+ "Nandurbar|Dhule|Maharashtra|India": {
+  "lat": 21.31185,
+  "lon": 74.69257,
+  "matched": "Dalwade Pr. Nandurbar, Shindkheda Taluka, Dhule District, Maharashtra, India",
+  "precision": "town",
+  "query": "Nandurbar, Dhule, Maharashtra"
+ },
+ "Naraina|Jaipur|Rajasthan|India": {
+  "lat": 26.79061,
+  "lon": 75.20587,
+  "matched": "Narayana, Phulera Tehsil, Jaipur, Rajasthan, 303348, India",
+  "precision": "town",
+  "query": "Naraina, Jaipur, Rajasthan"
+ },
+ "Narayanganj|Dhaka||Bangladesh": {
+  "lat": 23.62367,
+  "lon": 90.49881,
+  "matched": "Narayanganj, Narayanganj Sadar Upazila, Narayanganj District, Dhaka Division, 1400, Bangladesh",
+  "precision": "town",
+  "query": "Narayanganj, Dhaka, Bangladesh"
+ },
+ "Narhad|Jhunjhunu|Rajasthan|India": {
+  "lat": 28.07989,
+  "lon": 75.54242,
+  "matched": "Jhunjhunu, Rajasthan, India",
+  "precision": "district",
+  "query": "Jhunjhunu, Rajasthan"
+ },
+ "Narhan|Saran|Bihar|India": {
+  "lat": 25.92145,
+  "lon": 84.77597,
+  "matched": "Saran, Bihar, India",
+  "precision": "district",
+  "query": "Saran, Bihar"
+ },
+ "Narnala|Akola|Maharashtra|India": {
+  "lat": 20.76181,
+  "lon": 77.19212,
+  "matched": "Akola District, Maharashtra, India",
+  "precision": "district",
+  "query": "Akola, Maharashtra"
+ },
+ "Narnaul|Mahendragarh|Haryana|India": {
+  "lat": 28.04385,
+  "lon": 76.1062,
+  "matched": "Narnaul, Mahendragarh, Haryana, 123001, India",
+  "precision": "town",
+  "query": "Narnaul, Mahendragarh, Haryana"
+ },
+ "Narod|Shivpuri|Madhya Pradesh|India": {
+  "lat": 25.37412,
+  "lon": 77.82789,
+  "matched": "Shivpuri, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Shivpuri, Madhya Pradesh"
+ },
+ "Narwar|Shivpuri|Madhya Pradesh|India": {
+  "lat": 25.65152,
+  "lon": 77.93083,
+  "matched": "Narwar, Narwar Tahsil, Shivpuri, Madhya Pradesh, 473880, India",
+  "precision": "town",
+  "query": "Narwar, Shivpuri, Madhya Pradesh"
+ },
+ "Nashik|Nashik|Maharashtra|India": {
+  "lat": 20.01125,
+  "lon": 73.79024,
+  "matched": "Nashik, Nashik Subdistrict, Nashik District, Maharashtra, 422001, India",
+  "precision": "town",
+  "query": "Nashik, Nashik, Maharashtra"
+ },
+ "Nasirabad|Dhule|Maharashtra|India": {
+  "lat": 21.13052,
+  "lon": 74.49006,
+  "matched": "Dhule District, Maharashtra, India",
+  "precision": "district",
+  "query": "Dhule, Maharashtra"
+ },
+ "Navsari|Surat|Gujarat|India": {
+  "lat": 20.95241,
+  "lon": 72.93238,
+  "matched": "Navsari, Navsari Taluka, Navsari, Gujarat, 396445, India",
+  "precision": "town",
+  "query": "Navsari, Gujarat"
+ },
+ "Nekmard|Dinajpur|West Bengal|India": {
+  "lat": 25.87214,
+  "lon": 87.96199,
+  "matched": "Uttar Dinajpur, West Bengal, India",
+  "precision": "district",
+  "query": "Dinajpur, West Bengal"
+ },
+ "Nellore|Nellore|Andhra Pradesh|India": {
+  "lat": 14.44937,
+  "lon": 79.98738,
+  "matched": "Nellore, Sri Potti Sriramulu Nellore, Andhra Pradesh, 524001, India",
+  "precision": "town",
+  "query": "Nellore, Nellore, Andhra Pradesh"
+ },
+ "Nidavolu|West Godavari|Andhra Pradesh|India": {
+  "lat": 16.6443,
+  "lon": 81.58852,
+  "matched": "West Godavari, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "West Godavari, Andhra Pradesh"
+ },
+ "Nihtaur|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.40742,
+  "lon": 78.48214,
+  "matched": "Bijnor, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Bijnor, Uttar Pradesh"
+ },
+ "Nimarpalli|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Nimsar|Lucknow|Uttar Pradesh|India": {
+  "lat": 26.8381,
+  "lon": 80.9346,
+  "matched": "Lucknow, Uttar Pradesh, 226027, India",
+  "precision": "district",
+  "query": "Lucknow, Uttar Pradesh"
+ },
+ "Nizamabad|Dhule|Maharashtra|India": {
+  "lat": 21.13052,
+  "lon": 74.49006,
+  "matched": "Dhule District, Maharashtra, India",
+  "precision": "district",
+  "query": "Dhule, Maharashtra"
+ },
+ "Nizambad|Azamgarh|Uttar Pradesh|India": {
+  "lat": 26.02364,
+  "lon": 83.02931,
+  "matched": "Azamgarh, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Azamgarh, Uttar Pradesh"
+ },
  "Nizampatnam|Guntur|Andhra Pradesh|India": {
   "lat": 15.90459,
   "lon": 80.66684,
   "matched": "Nizampatnam, Bapatla, Andhra Pradesh, 522314, India",
   "precision": "town",
   "query": "Nizampatnam, Andhra Pradesh"
+ },
+ "Nizamuddin|Delhi|Delhi|India": {
+  "lat": 28.59094,
+  "lon": 77.24233,
+  "matched": "Nizamuddin, Central, Delhi, South East Delhi, Delhi, India",
+  "precision": "town",
+  "query": "Nizamuddin, Delhi, Delhi"
+ },
+ "Nuh|Faridabad|Haryana|India": {
+  "lat": 27.99352,
+  "lon": 77.04196,
+  "matched": "Nuh, Haryana, India",
+  "precision": "town",
+  "query": "Nuh, Haryana"
+ },
+ "Nusratgarh|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Paithan|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.58356,
+  "lon": 75.43026,
+  "matched": "Paithan, Chhatrapati Sambhajinagar District, Maharashtra, India",
+  "precision": "town",
+  "query": "Paithan, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Palakkad|Palakkad|Kerala|India": {
+  "lat": 10.76819,
+  "lon": 76.65213,
+  "matched": "Palakkad, Kerala, 678001, India",
+  "precision": "town",
+  "query": "Palakkad, Palakkad, Kerala"
+ },
+ "Palam|Delhi|Delhi|India": {
+  "lat": 28.59189,
+  "lon": 77.08282,
+  "matched": "Palam, Najafgarh, Delhi, South West Delhi, Delhi, 110045, India",
+  "precision": "town",
+  "query": "Palam, Delhi, Delhi"
+ },
+ "Palat|Medak|Telangana|India": {
+  "lat": 17.79114,
+  "lon": 78.4573,
+  "matched": "Palat, Manoharabad mandal, Medak, Telangana, 502334, India",
+  "precision": "town",
+  "query": "Palat, Medak, Telangana"
+ },
+ "Paldi|Ahmedabad|Gujarat|India": {
+  "lat": 23.01455,
+  "lon": 72.56354,
+  "matched": "Paldi, SabarmatiTaluka, Ahmedabad, Gujarat, 380007, India",
+  "precision": "town",
+  "query": "Paldi, Ahmedabad, Gujarat"
+ },
+ "Pallavaram|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.96547,
+  "lon": 80.14512,
+  "matched": "Pallavaram, Chennai Metropolitan Area, Pallavaram, Chengalpattu, Tamil Nadu, 600043, India",
+  "precision": "town",
+  "query": "Pallavaram, Chengalpattu, Tamil Nadu"
+ },
+ "Palmyka|Raisen|Madhya Pradesh|India": {
+  "lat": 23.26759,
+  "lon": 78.17271,
+  "matched": "Raisen, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Raisen, Madhya Pradesh"
+ },
+ "Palwal|Faridabad|Haryana|India": {
+  "lat": 28.05994,
+  "lon": 77.32234,
+  "matched": "Palwal, Haryana, India",
+  "precision": "town",
+  "query": "Palwal, Haryana"
+ },
+ "Pampor|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Pandavapur|Mandya|Karnataka|India": {
+  "lat": 12.63689,
+  "lon": 76.72755,
+  "matched": "Mandya, Karnataka, India",
+  "precision": "district",
+  "query": "Mandya, Karnataka"
+ },
+ "Pandrethan|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Pandua|Hooghly|West Bengal|India": {
+  "lat": 23.07027,
+  "lon": 88.25834,
+  "matched": "Pandua, Hooghly, West Bengal, India",
+  "precision": "town",
+  "query": "Pandua, Hooghly, West Bengal"
+ },
+ "Pandua|Malda|West Bengal|India": {
+  "lat": 23.07027,
+  "lon": 88.25834,
+  "matched": "Pandua, Hooghly, West Bengal, India",
+  "precision": "town",
+  "query": "Pandua, West Bengal"
+ },
+ "Pangal|Nalgonda|Telangana|India": {
+  "lat": 16.2524,
+  "lon": 78.12496,
+  "matched": "Pangal, Pangal mandal, Wanaparthy, Telangana, 509120, India",
+  "precision": "town",
+  "query": "Pangal, Telangana"
+ },
+ "Panhala|Kolhapur|Maharashtra|India": {
+  "lat": 16.80668,
+  "lon": 74.1126,
+  "matched": "Panhala, Kolhapur District, Maharashtra, 416201, India",
+  "precision": "town",
+  "query": "Panhala, Kolhapur, Maharashtra"
+ },
+ "Panipat|Karnal|Haryana|India": {
+  "lat": 29.39127,
+  "lon": 76.97717,
+  "matched": "Panipat, Haryana, 132103, India",
+  "precision": "town",
+  "query": "Panipat, Haryana"
+ },
+ "Pannuti|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Parasari|Vidisha|Madhya Pradesh|India": {
+  "lat": 24.14854,
+  "lon": 77.97642,
+  "matched": "Parasari, Kurwai Tahsil, Vidisha, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Parasari, Vidisha, Madhya Pradesh"
+ },
+ "Parbati|Nalanda|Bihar|India": {
+  "lat": 25.2116,
+  "lon": 85.44846,
+  "matched": "Nalanda, Bihar, India",
+  "precision": "district",
+  "query": "Nalanda, Bihar"
+ },
+ "Parbatsar|Nagaur|Rajasthan|India": {
+  "lat": 26.8871,
+  "lon": 74.76531,
+  "matched": "Parbatsar, Parbatsar Tehsil, Didwana-Kuchaman, Rajasthan, 341512, India",
+  "precision": "town",
+  "query": "Parbatsar, Rajasthan"
+ },
+ "Parenda|Dharashiv|Maharashtra|India": {
+  "lat": 18.16984,
+  "lon": 76.11796,
+  "matched": "Dharashiv District, Maharashtra, India",
+  "precision": "district",
+  "query": "Dharashiv, Maharashtra"
+ },
+ "Pargi|Mahabubnagar|Telangana|India": {
+  "lat": 17.16852,
+  "lon": 77.87979,
+  "matched": "Pargi mandal, Vikarabad, Telangana, India",
+  "precision": "town",
+  "query": "Pargi, Telangana"
+ },
+ "Pasupala|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.77546,
+  "lon": 78.07632,
+  "matched": "Pasupala, Kurnool, Andhra Pradesh, 518007, India",
+  "precision": "town",
+  "query": "Pasupala, Kurnool, Andhra Pradesh"
+ },
+ "Patancheru|Medak|Telangana|India": {
+  "lat": 17.52861,
+  "lon": 78.26743,
+  "matched": "Patancheru, Ward 113 Patancheruvu, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Patancheruvu mandal, Sangareddy, Telangana, 502319, India",
+  "precision": "town",
+  "query": "Patancheru, Telangana"
+ },
+ "Patan|Mehsana|Gujarat|India": {
+  "lat": 23.77375,
+  "lon": 71.67986,
+  "matched": "Patan, Gujarat, India",
+  "precision": "town",
+  "query": "Patan, Gujarat"
+ },
+ "Patharchapuri|Birbhum|West Bengal|India": {
+  "lat": 24.06215,
+  "lon": 87.69828,
+  "matched": "Birbhum, West Bengal, India",
+  "precision": "district",
+  "query": "Birbhum, West Bengal"
+ },
+ "Patna|Patna|Bihar|India": {
+  "lat": 25.60932,
+  "lon": 85.12353,
+  "matched": "Patna, Patna Rural, Patna, Bihar, India",
+  "precision": "town",
+  "query": "Patna, Patna, Bihar"
+ },
+ "Pattan|Betul|Madhya Pradesh|India": {
+  "lat": 21.64351,
+  "lon": 78.257,
+  "matched": "Prabhat Pattan, Prabhatpattan Tahsil, Betul, Madhya Pradesh, 460665, India",
+  "precision": "town",
+  "query": "Pattan, Betul, Madhya Pradesh"
+ },
+ "Patur|Akola|Maharashtra|India": {
+  "lat": 20.42295,
+  "lon": 76.86325,
+  "matched": "Patur, Akola District, Maharashtra, India",
+  "precision": "town",
+  "query": "Patur, Akola, Maharashtra"
+ },
+ "Paunar|Wardha|Maharashtra|India": {
+  "lat": 20.78166,
+  "lon": 78.6704,
+  "matched": "Paunar, Wardha, Maharashtra, 442111, India",
+  "precision": "town",
+  "query": "Paunar, Wardha, Maharashtra"
+ },
+ "Pavagadh|Panchmahal|Gujarat|India": {
+  "lat": 22.69781,
+  "lon": 73.59807,
+  "matched": "Panchmahal, Gujarat, India",
+  "precision": "district",
+  "query": "Panchmahal, Gujarat"
+ },
+ "Pava|Gorakhpur|Uttar Pradesh|India": {
+  "lat": 26.6678,
+  "lon": 83.36423,
+  "matched": "Gorakhpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Gorakhpur, Uttar Pradesh"
+ },
+ "Pawaya|Shivpuri|Madhya Pradesh|India": {
+  "lat": 25.74276,
+  "lon": 77.91558,
+  "matched": "Pawaya(deserted), Narwar Tahsil, Shivpuri, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Pawaya, Shivpuri, Madhya Pradesh"
+ },
+ "Pedana|Krishna|Andhra Pradesh|India": {
+  "lat": 16.26084,
+  "lon": 81.15223,
+  "matched": "Pedana, Krishna district, Andhra Pradesh, 521366, India",
+  "precision": "town",
+  "query": "Pedana, Krishna, Andhra Pradesh"
  },
  "Penukonda|Anantapur|Andhra Pradesh|India": {
   "lat": 14.08468,
@@ -104,12 +4131,1237 @@
   "precision": "town",
   "query": "Penukonda, Andhra Pradesh"
  },
+ "Periyapattanam|Ramanathapuram|Tamil Nadu|India": {
+  "lat": 9.52056,
+  "lon": 78.51846,
+  "matched": "Ramanathapuram, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Ramanathapuram, Tamil Nadu"
+ },
+ "Phalauda|Meerut|Uttar Pradesh|India": {
+  "lat": 29.18729,
+  "lon": 77.82806,
+  "matched": "Phalauda, Mawana, Meerut, Uttar Pradesh, 250401, India",
+  "precision": "town",
+  "query": "Phalauda, Meerut, Uttar Pradesh"
+ },
+ "Phaphund|Etawah|Uttar Pradesh|India": {
+  "lat": 26.71556,
+  "lon": 79.09171,
+  "matched": "Etawah, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Etawah, Uttar Pradesh"
+ },
+ "Phaskhanda|Jalgaon|Maharashtra|India": {
+  "lat": 20.84288,
+  "lon": 75.52612,
+  "matched": "Jalgaon District, Maharashtra, India",
+  "precision": "district",
+  "query": "Jalgaon, Maharashtra"
+ },
+ "Phulwarisharif|Patna|Bihar|India": {
+  "lat": 25.60932,
+  "lon": 85.12353,
+  "matched": "Patna, Patna Rural, Patna, Bihar, India",
+  "precision": "district",
+  "query": "Patna, Bihar"
+ },
+ "Pihani|Hardoi|Uttar Pradesh|India": {
+  "lat": 27.62431,
+  "lon": 80.20081,
+  "matched": "Pihani, Shahabad, Hardoi, Uttar Pradesh, 241406, India",
+  "precision": "town",
+  "query": "Pihani, Hardoi, Uttar Pradesh"
+ },
+ "Pilibhit|Pilibhit|Uttar Pradesh|India": {
+  "lat": 28.6295,
+  "lon": 79.80541,
+  "matched": "Pilibhit, Uttar Pradesh, 262001, India",
+  "precision": "town",
+  "query": "Pilibhit, Pilibhit, Uttar Pradesh"
+ },
+ "Pilkhana|Aligarh|Uttar Pradesh|India": {
+  "lat": 27.83925,
+  "lon": 78.27089,
+  "matched": "Pilkhana, Koil, Aligarh, Uttar Pradesh, 202121, India",
+  "precision": "town",
+  "query": "Pilkhana, Aligarh, Uttar Pradesh"
+ },
+ "Pimpri|Nashik|Maharashtra|India": {
+  "lat": 19.90566,
+  "lon": 74.05672,
+  "matched": "Baragaon Pimpri, Sinnar Taluka, Nashik District, Maharashtra, India",
+  "precision": "town",
+  "query": "Pimpri, Nashik, Maharashtra"
+ },
+ "Pinjor|Ambala|Haryana|India": {
+  "lat": 30.38437,
+  "lon": 76.77042,
+  "matched": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+  "precision": "district",
+  "query": "Ambala, Haryana"
+ },
+ "Pipar City|Jodhpur|Rajasthan|India": {
+  "lat": 26.3852,
+  "lon": 73.53825,
+  "matched": "Pipar City, Pipar City Tehsil, Jodhpur, Rajasthan, 342601, India",
+  "precision": "town",
+  "query": "Pipar City, Jodhpur, Rajasthan"
+ },
+ "Pipari|Guna|Madhya Pradesh|India": {
+  "lat": 23.86711,
+  "lon": 81.52182,
+  "matched": "Pipari, Jaisinghnagar Tahsil, Shahdol, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Pipari, Madhya Pradesh"
+ },
+ "Pirapur|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Pirmalipak|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Podile|Nellore|Andhra Pradesh|India": {
+  "lat": 14.44937,
+  "lon": 79.98738,
+  "matched": "Nellore, Sri Potti Sriramulu Nellore, Andhra Pradesh, 524001, India",
+  "precision": "district",
+  "query": "Nellore, Andhra Pradesh"
+ },
+ "Prantij|Sabarkantha|Gujarat|India": {
+  "lat": 23.43721,
+  "lon": 72.85181,
+  "matched": "Prantij, Prantij Taluka, Sabarkantha, Gujarat, 383205, India",
+  "precision": "town",
+  "query": "Prantij, Sabarkantha, Gujarat"
+ },
+ "Prantij|Surat|Gujarat|India": {
+  "lat": 23.43721,
+  "lon": 72.85181,
+  "matched": "Prantij, Prantij Taluka, Sabarkantha, Gujarat, 383205, India",
+  "precision": "town",
+  "query": "Prantij, Gujarat"
+ },
+ "Prayagraj|Prayagraj|Uttar Pradesh|India": {
+  "lat": 25.43813,
+  "lon": 81.8338,
+  "matched": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+  "precision": "town",
+  "query": "Prayagraj, Prayagraj, Uttar Pradesh"
+ },
+ "Puliygulam|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Purana Qila|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Purnia|Purnia|Bihar|India": {
+  "lat": 25.77733,
+  "lon": 87.47312,
+  "matched": "Purnia, Purnia East, Purnia, Bihar, 854301, India",
+  "precision": "town",
+  "query": "Purnia, Purnia, Bihar"
+ },
+ "Puttur|Tiruchirappalli|Tamil Nadu|India": {
+  "lat": 11.28843,
+  "lon": 78.7032,
+  "matched": "Puttur, Thuraiyur, Tiruchirappalli, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Puttur, Tiruchirappalli, Tamil Nadu"
+ },
+ "Qasba|Azamgarh|Uttar Pradesh|India": {
+  "lat": 26.02364,
+  "lon": 83.02931,
+  "matched": "Azamgarh, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Azamgarh, Uttar Pradesh"
+ },
+ "Radauli|Barabanki|Uttar Pradesh|India": {
+  "lat": 26.72665,
+  "lon": 81.71139,
+  "matched": "Rudauli, Ayodhya, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Radauli, Uttar Pradesh"
+ },
+ "Raebareli|Raebareli|Uttar Pradesh|India": {
+  "lat": 26.25347,
+  "lon": 81.17537,
+  "matched": "Raebareli, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Raebareli, Raebareli, Uttar Pradesh"
+ },
+ "Rahimatpur|Satara|Maharashtra|India": {
+  "lat": 17.59098,
+  "lon": 74.19906,
+  "matched": "Rahimatpur, Koregaon, Satara, Maharashtra, 415511, India",
+  "precision": "town",
+  "query": "Rahimatpur, Satara, Maharashtra"
+ },
+ "Raibag|Belagavi|Karnataka|India": {
+  "lat": 16.49162,
+  "lon": 74.77413,
+  "matched": "Raibag, Raybag taluk, Belagavi, Karnataka, 591317, India",
+  "precision": "town",
+  "query": "Raibag, Belagavi, Karnataka"
+ },
+ "Raichur|Raichur|Karnataka|India": {
+  "lat": 16.19832,
+  "lon": 77.35274,
+  "matched": "Raichur, Rayachuru taluku, Raichur, Karnataka, 584101, India",
+  "precision": "town",
+  "query": "Raichur, Raichur, Karnataka"
+ },
+ "Raikha|Bardhaman|West Bengal|India": {
+  "lat": 23.24957,
+  "lon": 87.86818,
+  "matched": "Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713101, India",
+  "precision": "district",
+  "query": "Bardhaman, West Bengal"
+ },
+ "Rajahmundry|West Godavari|Andhra Pradesh|India": {
+  "lat": 17.00505,
+  "lon": 81.78047,
+  "matched": "Rajamahendravaram, Rajamahendravaram Urban, East Godavari, Andhra Pradesh, 533101, India",
+  "precision": "town",
+  "query": "Rajahmundry, Andhra Pradesh"
+ },
+ "Rajapur|Nashik|Maharashtra|India": {
+  "lat": 16.65332,
+  "lon": 73.51485,
+  "matched": "Rajapur, Rajapur Taluka, Ratnagiri, Maharashtra, 416702, India",
+  "precision": "town",
+  "query": "Rajapur, Maharashtra"
+ },
+ "Rajgirhar|Farrukhabad|Uttar Pradesh|India": {
+  "lat": 27.4362,
+  "lon": 79.48948,
+  "matched": "Farrukhabad, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Farrukhabad, Uttar Pradesh"
+ },
+ "Rajkoilpetta|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Rajkonda|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Rajnagar|Birbhum|West Bengal|India": {
+  "lat": 23.95973,
+  "lon": 87.34756,
+  "matched": "Rajnagar, Birbhum, West Bengal, India",
+  "precision": "town",
+  "query": "Rajnagar, Birbhum, West Bengal"
+ },
+ "Rajpuri|Ratnagiri|Maharashtra|India": {
+  "lat": 17.28261,
+  "lon": 73.45698,
+  "matched": "Ratnagiri, Maharashtra, India",
+  "precision": "district",
+  "query": "Ratnagiri, Maharashtra"
+ },
+ "Ramakrishnapuram|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Ramanathapuram|Ramanathapuram|Tamil Nadu|India": {
+  "lat": 9.5,
+  "lon": 78.5,
+  "matched": "Ramnathapuram, Ramanathapuram, Tamil Nadu, 623608, India",
+  "precision": "town",
+  "query": "Ramanathapuram, Ramanathapuram, Tamil Nadu"
+ },
+ "Ramna|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Rampal|Dhaka||Bangladesh": {
+  "lat": 22.58127,
+  "lon": 89.6723,
+  "matched": "Rampal, Rampal Upazila, Bagerhat District, Khulna Division, Bangladesh",
+  "precision": "town",
+  "query": "Rampal, Bangladesh"
+ },
+ "Rampura|Mandsaur|Madhya Pradesh|India": {
+  "lat": 24.51674,
+  "lon": 75.52802,
+  "matched": "Rampura Pathar Reserved Forest, Rampura Tehsil, Neemuch, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Rampura, Mandsaur, Madhya Pradesh"
+ },
+ "Rampur|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Rampur|Rampur|Uttar Pradesh|India": {
+  "lat": 28.8014,
+  "lon": 79.02843,
+  "matched": "Rampur, Uttar Pradesh, 244901, India",
+  "precision": "town",
+  "query": "Rampur, Rampur, Uttar Pradesh"
+ },
+ "Rampur|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.75243,
+  "lon": 77.46539,
+  "matched": "Rampur Maniharan, Saharanpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Rampur, Saharanpur, Uttar Pradesh"
+ },
+ "Ramtek|Nagpur|Maharashtra|India": {
+  "lat": 21.39575,
+  "lon": 79.32575,
+  "matched": "Ramtek Town, Ramtek Taluka, Nagpur, Maharashtra, 441401, India",
+  "precision": "town",
+  "query": "Ramtek, Nagpur, Maharashtra"
+ },
+ "Rander|Surat|Gujarat|India": {
+  "lat": 21.20949,
+  "lon": 72.83171,
+  "matched": "Surat, Katargam Taluka, Surat, Gujarat, 395008, India",
+  "precision": "district",
+  "query": "Surat, Gujarat"
+ },
+ "Ranebennur|Dharwad|Karnataka|India": {
+  "lat": 14.61658,
+  "lon": 75.63415,
+  "matched": "Ranebennur, Ranebennuru taluk, Haveri, Karnataka, 581115, India",
+  "precision": "town",
+  "query": "Ranebennur, Karnataka"
+ },
+ "Rangamati|Murshidabad|West Bengal|India": {
+  "lat": 26.89052,
+  "lon": 88.70001,
+  "matched": "Rangamati Tea Garden, Mal, Jalpaiguri District, West Bengal, 735229, India",
+  "precision": "town",
+  "query": "Rangamati, West Bengal"
+ },
+ "Ranod|Shivpuri|Madhya Pradesh|India": {
+  "lat": 25.07678,
+  "lon": 77.8802,
+  "matched": "Ranod, Rannod Tahsil, Shivpuri, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Ranod, Shivpuri, Madhya Pradesh"
+ },
+ "Ranpur|Ahmedabad|Gujarat|India": {
+  "lat": 22.35152,
+  "lon": 71.71181,
+  "matched": "Ranpur, Ranpur Taluka, Botad, Gujarat, 382245, India",
+  "precision": "town",
+  "query": "Ranpur, Gujarat"
+ },
+ "Ranthambore|Sawai Madhopur|Rajasthan|India": {
+  "lat": 26.22902,
+  "lon": 76.30436,
+  "matched": "Sawai Madhopur, Rajasthan, India",
+  "precision": "district",
+  "query": "Sawai Madhopur, Rajasthan"
+ },
+ "Rapri|Mainpuri|Uttar Pradesh|India": {
+  "lat": 27.20931,
+  "lon": 79.06254,
+  "matched": "Mainpuri, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Mainpuri, Uttar Pradesh"
+ },
+ "Rasulabad|Unao|Uttar Pradesh|India": {
+  "lat": 26.68187,
+  "lon": 79.85811,
+  "matched": "Rasulabad, Kanpur Dehat, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Rasulabad, Uttar Pradesh"
+ },
+ "Rasulpur|Agra|Uttar Pradesh|India": {
+  "lat": 26.94124,
+  "lon": 77.76162,
+  "matched": "Rasulpur, Kheragarh, Agra, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Rasulpur, Agra, Uttar Pradesh"
+ },
+ "Rasulpur|Lucknow|Uttar Pradesh|India": {
+  "lat": 27.34066,
+  "lon": 77.56839,
+  "matched": "Rasulpur, Mathura, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Rasulpur, Uttar Pradesh"
+ },
+ "Rath|Hamirpur|Uttar Pradesh|India": {
+  "lat": 25.63432,
+  "lon": 79.52609,
+  "matched": "Rath, Hamirpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Rath, Hamirpur, Uttar Pradesh"
+ },
+ "Rauza Gaon|Barabanki|Uttar Pradesh|India": {
+  "lat": 26.94214,
+  "lon": 81.38561,
+  "matched": "Barabanki, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Barabanki, Uttar Pradesh"
+ },
+ "Rayania|Panchmahal|Gujarat|India": {
+  "lat": 22.69781,
+  "lon": 73.59807,
+  "matched": "Panchmahal, Gujarat, India",
+  "precision": "district",
+  "query": "Panchmahal, Gujarat"
+ },
+ "Rayapeta|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Renkla|Vidisha|Madhya Pradesh|India": {
+  "lat": 23.8463,
+  "lon": 77.83702,
+  "matched": "Vidisha, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Vidisha, Madhya Pradesh"
+ },
+ "Ren|Nagaur|Rajasthan|India": {
+  "lat": 26.78146,
+  "lon": 74.08622,
+  "matched": "Ren, Merta Tehsil, Nagaur, Rajasthan, 341514, India",
+  "precision": "town",
+  "query": "Ren, Nagaur, Rajasthan"
+ },
+ "Ritpur|Amravati|Maharashtra|India": {
+  "lat": 21.15454,
+  "lon": 77.6443,
+  "matched": "Amravati, Maharashtra, India",
+  "precision": "district",
+  "query": "Amravati, Maharashtra"
+ },
+ "Rohal|Nagaur|Rajasthan|India": {
+  "lat": 28.04392,
+  "lon": 74.8653,
+  "matched": "Rohal, Ramgarh Shekhawati Tehsil, Sikar, Rajasthan, 332304, India",
+  "precision": "town",
+  "query": "Rohal, Rajasthan"
+ },
+ "Rohtak|Rohtak|Haryana|India": {
+  "lat": 28.90109,
+  "lon": 76.58019,
+  "matched": "Rohtak, Haryana, 124001, India",
+  "precision": "town",
+  "query": "Rohtak, Rohtak, Haryana"
+ },
+ "Rohtasgarh|Shahabad|Bihar|India": {
+  "lat": 24.62841,
+  "lon": 83.91645,
+  "matched": "Rohtasgarh, Rohtas, Bihar, 821311, India",
+  "precision": "town",
+  "query": "Rohtasgarh, Bihar"
+ },
+ "Rupnagar|Rupnagar|Punjab|India": {
+  "lat": 30.96884,
+  "lon": 76.52609,
+  "matched": "Rupnagar, Rupnagar Tahsil, Rupnagar, Punjab, 140001, India",
+  "precision": "town",
+  "query": "Rupnagar, Rupnagar, Punjab"
+ },
+ "Sadhaura|Ambala|Haryana|India": {
+  "lat": 30.41617,
+  "lon": 77.22498,
+  "matched": "Sadhaura, Yamunanagar, Haryana, 133204, India",
+  "precision": "town",
+  "query": "Sadhaura, Haryana"
+ },
+ "Safipur|Unao|Uttar Pradesh|India": {
+  "lat": 26.83852,
+  "lon": 80.28113,
+  "matched": "Safipur, Unnao, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Safipur, Uttar Pradesh"
+ },
+ "Sagar|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Saharanpur|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.96374,
+  "lon": 77.54275,
+  "matched": "Saharanpur, Uttar Pradesh, 247001, India",
+  "precision": "town",
+  "query": "Saharanpur, Saharanpur, Uttar Pradesh"
+ },
+ "Sahiswan|Budaun|Uttar Pradesh|India": {
+  "lat": 28.0367,
+  "lon": 79.1234,
+  "matched": "Budaun, Badaun, Uttar Pradesh, 243601, India",
+  "precision": "district",
+  "query": "Budaun, Uttar Pradesh"
+ },
+ "Saidpur|Ghazipur|Uttar Pradesh|India": {
+  "lat": 25.58379,
+  "lon": 83.26377,
+  "matched": "Saidpur, Ghazipur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Saidpur, Ghazipur, Uttar Pradesh"
+ },
+ "Sakit|Etah|Uttar Pradesh|India": {
+  "lat": 27.43444,
+  "lon": 78.77897,
+  "matched": "Sakit, Etah, Uttar Pradesh, 207121, India",
+  "precision": "town",
+  "query": "Sakit, Etah, Uttar Pradesh"
+ },
+ "Sakrauda|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "Sakulipur|Birbhum|West Bengal|India": {
+  "lat": 24.06215,
+  "lon": 87.69828,
+  "matched": "Birbhum, West Bengal, India",
+  "precision": "district",
+  "query": "Birbhum, West Bengal"
+ },
+ "Salepur|Cuttack|Odisha|India": {
+  "lat": 20.51821,
+  "lon": 86.11625,
+  "matched": "Salepur, Cuttack, Odisha, India",
+  "precision": "town",
+  "query": "Salepur, Cuttack, Odisha"
+ },
+ "Salkhira|Khulna||Bangladesh": {
+  "lat": 22.93721,
+  "lon": 89.28527,
+  "matched": "Khulna Division, Bangladesh",
+  "precision": "district",
+  "query": "Khulna, Bangladesh"
+ },
+ "Salvadigi|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Samana|Patiala|Punjab|India": {
+  "lat": 30.14635,
+  "lon": 76.13506,
+  "matched": "Samana Tahsil, Patiala, Punjab, India",
+  "precision": "town",
+  "query": "Samana, Patiala, Punjab"
+ },
+ "Sambhalhera|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.4497,
+  "lon": 77.74293,
+  "matched": "Muzaffarnagar, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Muzaffarnagar, Uttar Pradesh"
+ },
+ "Sambhal|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.42719,
+  "lon": 78.55645,
+  "matched": "Sambhal, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Sambhal, Uttar Pradesh"
+ },
+ "Sambhar|Jaipur|Rajasthan|India": {
+  "lat": 26.911,
+  "lon": 75.18484,
+  "matched": "Sambhar, Phulera Tehsil, Jaipur, Rajasthan, 303604, India",
+  "precision": "town",
+  "query": "Sambhar, Jaipur, Rajasthan"
+ },
+ "Sami|Mehsana|Gujarat|India": {
+  "lat": 23.68415,
+  "lon": 71.77817,
+  "matched": "Sami, Sami Taluka, Patan, Gujarat, 384245, India",
+  "precision": "town",
+  "query": "Sami, Gujarat"
+ },
+ "Sampgaon|Belagavi|Karnataka|India": {
+  "lat": 16.15878,
+  "lon": 74.88886,
+  "matched": "Belagavi, Karnataka, India",
+  "precision": "district",
+  "query": "Belagavi, Karnataka"
+ },
+ "Sanchor|Jalore|Rajasthan|India": {
+  "lat": 24.75024,
+  "lon": 71.75338,
+  "matched": "Sanchor Ka Goliya, Sanchore, Sanchore Tehsil, Jalore, Rajasthan, 343041, India",
+  "precision": "town",
+  "query": "Sanchor, Jalore, Rajasthan"
+ },
+ "Sandila|Hardoi|Uttar Pradesh|India": {
+  "lat": 27.12544,
+  "lon": 80.54149,
+  "matched": "Sandila, Hardoi, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Sandila, Hardoi, Uttar Pradesh"
+ },
+ "Sandur|Ballari|Karnataka|India": {
+  "lat": 15.08328,
+  "lon": 76.54341,
+  "matched": "Sanduru, Sanduru taluk, Ballari, Karnataka, 583119, India",
+  "precision": "town",
+  "query": "Sandur, Ballari, Karnataka"
+ },
+ "Sangar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 33.2635,
+  "lon": 74.76545,
+  "matched": "Sangar, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, India",
+  "precision": "town",
+  "query": "Sangar, Kashmir, Jammu and Kashmir"
+ },
+ "Sanjanmala|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Sankaridurg|Salem|Tamil Nadu|India": {
+  "lat": 11.47609,
+  "lon": 77.8704,
+  "matched": "Sankagiri, Sankari, Salem, Tamil Nadu, 637301, India",
+  "precision": "town",
+  "query": "Sankaridurg, Salem, Tamil Nadu"
+ },
+ "Sankheda|Vadodara|Gujarat|India": {
+  "lat": 22.17163,
+  "lon": 73.5798,
+  "matched": "Sankheda, Sankheda Taluka, Chhota Udaipur, Gujarat, 391145, India",
+  "precision": "town",
+  "query": "Sankheda, Gujarat"
+ },
+ "Sante Bennur|Shivamogga|Karnataka|India": {
+  "lat": 13.93261,
+  "lon": 75.57498,
+  "matched": "Shivamogga, Shivamogga taluk, Shimoga, Karnataka, 577201, India",
+  "precision": "district",
+  "query": "Shivamogga, Karnataka"
+ },
+ "Santoshpur|Hooghly|West Bengal|India": {
+  "lat": 22.52693,
+  "lon": 88.25515,
+  "matched": "Santoshpur, Maheshtala, Greater Kolkata, Thakurpukur Maheshtala, South 24 Parganas, West Bengal, 700066, India",
+  "precision": "town",
+  "query": "Santoshpur, West Bengal"
+ },
+ "Santrampur|Rajkot|Gujarat|India": {
+  "lat": 23.19277,
+  "lon": 73.89593,
+  "matched": "Santrampur, Santrampur Taluka, Mahisagar, Gujarat, 389260, India",
+  "precision": "town",
+  "query": "Santrampur, Gujarat"
+ },
+ "Sanwar|Indore|Madhya Pradesh|India": {
+  "lat": 22.72036,
+  "lon": 75.8682,
+  "matched": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+  "precision": "district",
+  "query": "Indore, Madhya Pradesh"
+ },
+ "Sarai-Akbarabad|Barabanki|Uttar Pradesh|India": {
+  "lat": 26.94214,
+  "lon": 81.38561,
+  "matched": "Barabanki, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Barabanki, Uttar Pradesh"
+ },
+ "Sarangpur|Dewas|Madhya Pradesh|India": {
+  "lat": 23.11663,
+  "lon": 81.45855,
+  "matched": "Sarangpur, Budar Tahsil, Shahdol, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Sarangpur, Madhya Pradesh"
+ },
+ "Sara|Surendranagar|Gujarat|India": {
+  "lat": 22.82514,
+  "lon": 71.62097,
+  "matched": "Surendranagar, Gujarat, India",
+  "precision": "district",
+  "query": "Surendranagar, Gujarat"
+ },
+ "Sarkhej|Ahmedabad|Gujarat|India": {
+  "lat": 22.98348,
+  "lon": 72.50072,
+  "matched": "Sarkhej, Vejalpur Taluka, Ahmedabad, Gujarat, 382210, India",
+  "precision": "town",
+  "query": "Sarkhej, Ahmedabad, Gujarat"
+ },
+ "Sarur|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Sar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 33.4945,
+  "lon": 75.55219,
+  "matched": "Sar, Chhatroo, Kishtwar, Jammu and Kashmir, India",
+  "precision": "town",
+  "query": "Sar, Kashmir, Jammu and Kashmir"
+ },
+ "Sasaram|Shahabad|Bihar|India": {
+  "lat": 24.95097,
+  "lon": 84.01487,
+  "matched": "Sasaram, Rohtas, Bihar, 821115, India",
+  "precision": "town",
+  "query": "Sasaram, Bihar"
+ },
+ "Sasvad|Pune|Maharashtra|India": {
+  "lat": 18.52137,
+  "lon": 73.85451,
+  "matched": "Pune, Pune City Subdistrict, Pune District, Maharashtra, 411001, India",
+  "precision": "district",
+  "query": "Pune, Maharashtra"
+ },
+ "Satgaon|Hooghly|West Bengal|India": {
+  "lat": 22.90994,
+  "lon": 88.01208,
+  "matched": "Hooghly, West Bengal, India",
+  "precision": "district",
+  "query": "Hooghly, West Bengal"
+ },
+ "Satrikh|Barabanki|Uttar Pradesh|India": {
+  "lat": 26.94214,
+  "lon": 81.38561,
+  "matched": "Barabanki, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Barabanki, Uttar Pradesh"
+ },
+ "Savanur|Dharwad|Karnataka|India": {
+  "lat": 14.97424,
+  "lon": 75.33608,
+  "matched": "Savanur, Savanura taluk, Haveri, Karnataka, 581118, India",
+  "precision": "town",
+  "query": "Savanur, Karnataka"
+ },
+ "Secunderabad|Hyderabad|Telangana|India": {
+  "lat": 17.43372,
+  "lon": 78.50068,
+  "matched": "Secunderabad, Hyderabad, Telangana, 500003, India",
+  "precision": "town",
+  "query": "Secunderabad, Hyderabad, Telangana"
+ },
+ "Segaon|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Seohara|Bijnor|Uttar Pradesh|India": {
+  "lat": 29.20716,
+  "lon": 78.58422,
+  "matched": "Seohara, Dhampur, Bijnor, Uttar Pradesh, 246746, India",
+  "precision": "town",
+  "query": "Seohara, Bijnor, Uttar Pradesh"
+ },
+ "Seram|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Shadoragaon|Guna|Madhya Pradesh|India": {
+  "lat": 24.50018,
+  "lon": 77.2601,
+  "matched": "Guna, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Guna, Madhya Pradesh"
+ },
+ "Shah Bazar|Kalaburagi|Karnataka|India": {
+  "lat": 17.2409,
+  "lon": 76.76974,
+  "matched": "Kalaburagi, Karnataka, India",
+  "precision": "district",
+  "query": "Kalaburagi, Karnataka"
+ },
+ "Shahabad|Kota|Rajasthan|India": {
+  "lat": 25.1737,
+  "lon": 75.85742,
+  "matched": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+  "precision": "district",
+  "query": "Kota, Rajasthan"
+ },
+ "Shahbazpur|Prayagraj|Uttar Pradesh|India": {
+  "lat": 28.7293,
+  "lon": 77.32608,
+  "matched": "Tila Shahbazpur, Ghaziabad, Uttar Pradesh, 201102, India",
+  "precision": "town",
+  "query": "Shahbazpur, Uttar Pradesh"
+ },
+ "Shahganj|Jaunpur|Uttar Pradesh|India": {
+  "lat": 26.01864,
+  "lon": 82.6172,
+  "matched": "Shahganj, Jaunpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Shahganj, Jaunpur, Uttar Pradesh"
+ },
+ "Shahjahanabad|Delhi|Delhi|India": {
+  "lat": 28.65905,
+  "lon": 77.22759,
+  "matched": "Old Delhi, City & Sadar, Delhi, Old Delhi, Delhi, 110006, India",
+  "precision": "town",
+  "query": "Shahjahanabad, Delhi, Delhi"
+ },
+ "Shahjahanpur|Shahjahanpur|Uttar Pradesh|India": {
+  "lat": 27.82829,
+  "lon": 79.82715,
+  "matched": "Shahjahanpur, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Shahjahanpur, Shahjahanpur, Uttar Pradesh"
+ },
+ "Shahpur|Bidar|Karnataka|India": {
+  "lat": 16.85134,
+  "lon": 77.20042,
+  "matched": "Katagi Shahpur, Yadagiri taluku, Yadgir, Karnataka, 585202, India",
+  "precision": "town",
+  "query": "Shahpur, Karnataka"
+ },
+ "Shahpur|Kalaburagi|Karnataka|India": {
+  "lat": 16.85134,
+  "lon": 77.20042,
+  "matched": "Katagi Shahpur, Yadagiri taluku, Yadgir, Karnataka, 585202, India",
+  "precision": "town",
+  "query": "Shahpur, Karnataka"
+ },
+ "Shaikhupura|Nalanda|Bihar|India": {
+  "lat": 25.2116,
+  "lon": 85.44846,
+  "matched": "Nalanda, Bihar, India",
+  "precision": "district",
+  "query": "Nalanda, Bihar"
+ },
+ "Shalmar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 33.299,
+  "lon": 75.77783,
+  "matched": "Shalmar, Kishtwar, Jammu and Kashmir, India",
+  "precision": "town",
+  "query": "Shalmar, Kashmir, Jammu and Kashmir"
+ },
+ "Shamsabad|Farrukhabad|Uttar Pradesh|India": {
+  "lat": 27.01707,
+  "lon": 78.12346,
+  "matched": "Shamsabad, Fatehabad, Agra, Uttar Pradesh, 283125, India",
+  "precision": "town",
+  "query": "Shamsabad, Uttar Pradesh"
+ },
+ "Shamsabad|Vidisha|Madhya Pradesh|India": {
+  "lat": 23.81401,
+  "lon": 77.49599,
+  "matched": "Shamsabad, Shamshabad Tahsil, Vidisha, Madhya Pradesh, 464111, India",
+  "precision": "town",
+  "query": "Shamsabad, Vidisha, Madhya Pradesh"
+ },
+ "Sheikhpet|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Shendurni|Jalgaon|Maharashtra|India": {
+  "lat": 20.65078,
+  "lon": 75.5934,
+  "matched": "Shendurni, Jamner, Jalgaon District, Maharashtra, 424204, India",
+  "precision": "town",
+  "query": "Shendurni, Jalgaon, Maharashtra"
+ },
+ "Shergarh|Kota|Rajasthan|India": {
+  "lat": 25.72087,
+  "lon": 76.3688,
+  "matched": "Shergarh, Gotra, Pipalda Tehsil, Kota, Rajasthan, 325009, India",
+  "precision": "town",
+  "query": "Shergarh, Kota, Rajasthan"
+ },
+ "Shikarpur|Bulandshahr|Uttar Pradesh|India": {
+  "lat": 28.23255,
+  "lon": 78.0637,
+  "matched": "Shikarpur, Bulandshahr, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Shikarpur, Bulandshahr, Uttar Pradesh"
+ },
+ "Shirol|Kolhapur|Maharashtra|India": {
+  "lat": 16.7104,
+  "lon": 74.58122,
+  "matched": "Shirol, Kolhapur District, Maharashtra, India",
+  "precision": "town",
+  "query": "Shirol, Kolhapur, Maharashtra"
+ },
+ "Shivpuri|Shivpuri|Madhya Pradesh|India": {
+  "lat": 25.42353,
+  "lon": 77.65514,
+  "matched": "Shivpuri, Shivpuri NagarTahsil, Shivpuri, Madhya Pradesh, 473500, India",
+  "precision": "town",
+  "query": "Shivpuri, Shivpuri, Madhya Pradesh"
+ },
+ "Shravasti|Gonda|Uttar Pradesh|India": {
+  "lat": 27.50834,
+  "lon": 82.02636,
+  "matched": "Sravasti, Ikauna, Sharavasti, Uttar Pradesh, India",
+  "precision": "town",
+  "query": "Shravasti, Uttar Pradesh"
+ },
  "Siddhavatam|Anantapur|Andhra Pradesh|India": {
   "lat": 14.67832,
   "lon": 77.6065,
   "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
   "precision": "district",
   "query": "Anantapur, Andhra Pradesh"
+ },
+ "Siddheswaram|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Sidhpur|Mehsana|Gujarat|India": {
+  "lat": 22.1039,
+  "lon": 69.46479,
+  "matched": "Sidhpur, Khambhalia Taluka, Devbhumi Dwaraka, Gujarat, India",
+  "precision": "town",
+  "query": "Sidhpur, Gujarat"
+ },
+ "Sikandara Rao|Aligarh|Uttar Pradesh|India": {
+  "lat": 27.87611,
+  "lon": 78.13582,
+  "matched": "Aligarh, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Aligarh, Uttar Pradesh"
+ },
+ "Sikandarabad|Bulandshahr|Uttar Pradesh|India": {
+  "lat": 28.45202,
+  "lon": 77.69898,
+  "matched": "Sikandarabad, Sikandrabad, Bulandshahr, Uttar Pradesh, 203202, India",
+  "precision": "town",
+  "query": "Sikandarabad, Bulandshahr, Uttar Pradesh"
+ },
+ "Sikandra|Agra|Uttar Pradesh|India": {
+  "lat": 27.21273,
+  "lon": 77.95015,
+  "matched": "Sikandra, Agra, Uttar Pradesh, 282007, India",
+  "precision": "town",
+  "query": "Sikandra, Agra, Uttar Pradesh"
+ },
+ "Sikar|Sikar|Rajasthan|India": {
+  "lat": 27.60919,
+  "lon": 75.13955,
+  "matched": "Sikar, Sikar Tehsil, Sikar, Rajasthan, 332001, India",
+  "precision": "town",
+  "query": "Sikar, Sikar, Rajasthan"
+ },
+ "Sindhanur|Raichur|Karnataka|India": {
+  "lat": 15.76856,
+  "lon": 76.75499,
+  "matched": "Sindhanur, Sindhanuru taluku, Raichur, Karnataka, 584128, India",
+  "precision": "town",
+  "query": "Sindhanur, Raichur, Karnataka"
+ },
+ "Sipri|Gwalior|Madhya Pradesh|India": {
+  "lat": 26.20372,
+  "lon": 78.15736,
+  "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",
+  "precision": "district",
+  "query": "Gwalior, Madhya Pradesh"
+ },
+ "Sirajpur|Shivamogga|Karnataka|India": {
+  "lat": 13.93261,
+  "lon": 75.57498,
+  "matched": "Shivamogga, Shivamogga taluk, Shimoga, Karnataka, 577201, India",
+  "precision": "district",
+  "query": "Shivamogga, Karnataka"
+ },
+ "Sira|Tumakuru|Karnataka|India": {
+  "lat": 13.74095,
+  "lon": 76.90574,
+  "matched": "Sira, Sira taluk, Tumakuru, Karnataka, 572137, India",
+  "precision": "town",
+  "query": "Sira, Tumakuru, Karnataka"
+ },
+ "Sirol|Tumakuru|Karnataka|India": {
+  "lat": 13.41925,
+  "lon": 76.881,
+  "matched": "Tumakuru, Karnataka, India",
+  "precision": "district",
+  "query": "Tumakuru, Karnataka"
+ },
+ "Sironj|Vidisha|Madhya Pradesh|India": {
+  "lat": 24.11069,
+  "lon": 77.703,
+  "matched": "Sironj, Sironj Tahsil, Vidisha, Madhya Pradesh, 464228, India",
+  "precision": "town",
+  "query": "Sironj, Vidisha, Madhya Pradesh"
+ },
+ "Sirsawa|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "Sirsa|Hisar|Haryana|India": {
+  "lat": 29.6063,
+  "lon": 74.90366,
+  "matched": "Sirsa, Haryana, India",
+  "precision": "town",
+  "query": "Sirsa, Haryana"
+ },
+ "Sirsi|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.66506,
+  "lon": 78.78073,
+  "matched": "Imratpur Sirsi, Bilari, Moradabad, Uttar Pradesh, 244415, India",
+  "precision": "town",
+  "query": "Sirsi, Moradabad, Uttar Pradesh"
+ },
+ "Siruguppa|Ballari|Karnataka|India": {
+  "lat": 15.63456,
+  "lon": 76.89374,
+  "matched": "Siruguppa, Siruguppa taluku, Ballari, Karnataka, 583121, India",
+  "precision": "town",
+  "query": "Siruguppa, Ballari, Karnataka"
+ },
+ "Sivasamudram|Coimbatore|Tamil Nadu|India": {
+  "lat": 11.00181,
+  "lon": 76.96284,
+  "matched": "Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",
+  "precision": "district",
+  "query": "Coimbatore, Tamil Nadu"
+ },
+ "Siyan|Birbhum|West Bengal|India": {
+  "lat": 24.06215,
+  "lon": 87.69828,
+  "matched": "Birbhum, West Bengal, India",
+  "precision": "district",
+  "query": "Birbhum, West Bengal"
+ },
+ "Sohna|Gurugram|Haryana|India": {
+  "lat": 28.32416,
+  "lon": 77.08486,
+  "matched": "Sohna, Gurgaon, Haryana, 122102, India",
+  "precision": "town",
+  "query": "Sohna, Gurugram, Haryana"
+ },
+ "Sojali|Kheda|Gujarat|India": {
+  "lat": 22.85325,
+  "lon": 72.99536,
+  "matched": "Kheda, Gujarat, India",
+  "precision": "district",
+  "query": "Kheda, Gujarat"
+ },
+ "Sojat|Nagaur|Rajasthan|India": {
+  "lat": 25.92459,
+  "lon": 73.66524,
+  "matched": "Sojat, Sojat Tehsil, Pali, Rajasthan, 306104, India",
+  "precision": "town",
+  "query": "Sojat, Rajasthan"
+ },
+ "Solapur|Solapur|Maharashtra|India": {
+  "lat": 17.66997,
+  "lon": 75.90081,
+  "matched": "Solapur, Solapur North, Solapur District, Maharashtra, 413001, India",
+  "precision": "town",
+  "query": "Solapur, Solapur, Maharashtra"
+ },
+ "Somasila|Mahabubnagar|Telangana|India": {
+  "lat": 16.69657,
+  "lon": 77.95911,
+  "matched": "Mahabubnagar, Telangana, India",
+  "precision": "district",
+  "query": "Mahabubnagar, Telangana"
+ },
+ "Somnath Patan|Junagadh|Gujarat|India": {
+  "lat": 20.8907,
+  "lon": 70.40253,
+  "matched": "Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362265, India",
+  "precision": "town",
+  "query": "Somnath Patan, Gujarat"
+ },
+ "Sonargaon|Dhaka||Bangladesh": {
+  "lat": 23.63825,
+  "lon": 90.59923,
+  "matched": "Sonargaon, Sonargaon Upazila, Narayanganj District, Dhaka Division, 1440, Bangladesh",
+  "precision": "town",
+  "query": "Sonargaon, Dhaka, Bangladesh"
+ },
+ "Sonipat|Sonipat|Haryana|India": {
+  "lat": 28.99538,
+  "lon": 77.02336,
+  "matched": "Sonipat, Haryana, 131001, India",
+  "precision": "town",
+  "query": "Sonipat, Sonipat, Haryana"
+ },
+ "Sonipet|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Soravandam|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Soron|Banda|Uttar Pradesh|India": {
+  "lat": 27.88979,
+  "lon": 78.74638,
+  "matched": "Soron, Kasganj, Uttar Pradesh, 207403, India",
+  "precision": "town",
+  "query": "Soron, Uttar Pradesh"
+ },
+ "South Extension|Delhi|Delhi|India": {
+  "lat": 28.56811,
+  "lon": 77.22219,
+  "matched": "South Extension, Central, Delhi, South East Delhi, Delhi, 110049, India",
+  "precision": "town",
+  "query": "South Extension, Delhi, Delhi"
+ },
+ "Srikakulam|Srikakulam|Andhra Pradesh|India": {
+  "lat": 18.29493,
+  "lon": 83.89388,
+  "matched": "Srikakulam, Andhra Pradesh, 532001, India",
+  "precision": "town",
+  "query": "Srikakulam, Srikakulam, Andhra Pradesh"
+ },
+ "Srinagar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07474,
+  "lon": 74.82044,
+  "matched": "Srinagar, Srinagar (South), Srinagar, Jammu and Kashmir, 190008, India",
+  "precision": "town",
+  "query": "Srinagar, Kashmir, Jammu and Kashmir"
+ },
+ "Srirangapatna|Mandya|Karnataka|India": {
+  "lat": 12.42264,
+  "lon": 76.68493,
+  "matched": "Srirangapatna, Srirangapattana taluk, Mandya, Karnataka, 571438, India",
+  "precision": "town",
+  "query": "Srirangapatna, Mandya, Karnataka"
+ },
+ "Suata|Bardhaman|West Bengal|India": {
+  "lat": 23.24957,
+  "lon": 87.86818,
+  "matched": "Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713101, India",
+  "precision": "district",
+  "query": "Bardhaman, West Bengal"
+ },
+ "Sudarbal|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Sultan Ghari|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Sultanganj|Bhagalpur|Bihar|India": {
+  "lat": 25.19992,
+  "lon": 86.7411,
+  "matched": "Sultanganj, Bhagalpur, Bihar, 813223, India",
+  "precision": "town",
+  "query": "Sultanganj, Bhagalpur, Bihar"
+ },
+ "Sultanpuram|Ballari|Karnataka|India": {
+  "lat": 15.34832,
+  "lon": 76.80549,
+  "matched": "Ballari, Karnataka, India",
+  "precision": "district",
+  "query": "Ballari, Karnataka"
+ },
+ "Sultanpur|Jalandhar|Punjab|India": {
+  "lat": 31.02685,
+  "lon": 76.16158,
+  "matched": "Sultanpur, Nawanshahr Tahsil, Shaheed Bhagat Singh Nagar, Punjab, 144517, India",
+  "precision": "town",
+  "query": "Sultanpur, Punjab"
+ },
+ "Sunam|Sangrur|Punjab|India": {
+  "lat": 30.134,
+  "lon": 75.80628,
+  "matched": "Sunam, Sunam Tahsil, Sangrur, Punjab, 148028, India",
+  "precision": "town",
+  "query": "Sunam, Sangrur, Punjab"
+ },
+ "Sunel|Jhalawar|Rajasthan|India": {
+  "lat": 24.37192,
+  "lon": 75.95812,
+  "matched": "Sunel, Sunel Tehsil, Jhalawar, Rajasthan, India",
+  "precision": "town",
+  "query": "Sunel, Jhalawar, Rajasthan"
+ },
+ "Surat|Surat|Gujarat|India": {
+  "lat": 21.20949,
+  "lon": 72.83171,
+  "matched": "Surat, Katargam Taluka, Surat, Gujarat, 395008, India",
+  "precision": "town",
+  "query": "Surat, Surat, Gujarat"
+ },
+ "Swamiwaram|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Sylhet|Sylhet||Bangladesh": {
+  "lat": 24.89922,
+  "lon": 91.86853,
+  "matched": "Sylhet, Sylhet Sadar Upazila, Sylhet District, Sylhet Division, 3100, Bangladesh",
+  "precision": "town",
+  "query": "Sylhet, Sylhet, Bangladesh"
+ },
+ "Tadkeshwar|Surat|Gujarat|India": {
+  "lat": 21.20949,
+  "lon": 72.83171,
+  "matched": "Surat, Katargam Taluka, Surat, Gujarat, 395008, India",
+  "precision": "district",
+  "query": "Surat, Gujarat"
  },
  "Tadpatri|Anantapur|Andhra Pradesh|India": {
   "lat": 14.89153,
@@ -118,12 +5370,397 @@
   "precision": "town",
   "query": "Tadpatri, Anantapur, Andhra Pradesh"
  },
+ "Tajpur-Basahi|Saran|Bihar|India": {
+  "lat": 25.92145,
+  "lon": 84.77597,
+  "matched": "Saran, Bihar, India",
+  "precision": "district",
+  "query": "Saran, Bihar"
+ },
+ "Takli|Vijayapura|Karnataka|India": {
+  "lat": 17.12111,
+  "lon": 76.53361,
+  "matched": "Takli, Afzalpura taluku, Kalaburagi, Karnataka, India",
+  "precision": "town",
+  "query": "Takli, Karnataka"
+ },
+ "Talbhat|Jhansi|Uttar Pradesh|India": {
+  "lat": 25.52986,
+  "lon": 78.65278,
+  "matched": "Jhansi, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Jhansi, Uttar Pradesh"
+ },
+ "Talikota|Vijayapura|Karnataka|India": {
+  "lat": 16.47447,
+  "lon": 76.31171,
+  "matched": "Talikoti, Talakoti Taluku, Vijayapura, Karnataka, 586214, India",
+  "precision": "town",
+  "query": "Talikota, Vijayapura, Karnataka"
+ },
+ "Taltam Fort|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.87726,
+  "lon": 75.33902,
+  "matched": "Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India",
+  "precision": "district",
+  "query": "Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Tal|Vidisha|Madhya Pradesh|India": {
+  "lat": 24.18477,
+  "lon": 77.87337,
+  "matched": "Boda Tal, Sironj Tahsil, Vidisha, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Tal, Vidisha, Madhya Pradesh"
+ },
+ "Tankaria|Bharuch|Gujarat|India": {
+  "lat": 21.88193,
+  "lon": 73.0109,
+  "matched": "Tankaria, Bharuch Taluka, Bharuch, Gujarat, 392240, India",
+  "precision": "town",
+  "query": "Tankaria, Bharuch, Gujarat"
+ },
+ "Tapar|Kashmir|Jammu and Kashmir|India": {
+  "lat": 32.92962,
+  "lon": 75.69973,
+  "matched": "Chamar Tapar, Bhaderwah, Doda, Jammu and Kashmir, India",
+  "precision": "town",
+  "query": "Tapar, Kashmir, Jammu and Kashmir"
+ },
+ "Tarakambari|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Tawagera|Raichur|Karnataka|India": {
+  "lat": 16.05472,
+  "lon": 76.90036,
+  "matched": "Raichur, Karnataka, India",
+  "precision": "district",
+  "query": "Raichur, Karnataka"
+ },
+ "Tengda|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Thana Bhawan|Muzaffarnagar|Uttar Pradesh|India": {
+  "lat": 29.58693,
+  "lon": 77.41692,
+  "matched": "Thana Bhawan, Shamli, Uttar Pradesh, 247777, India",
+  "precision": "town",
+  "query": "Thana Bhawan, Uttar Pradesh"
+ },
+ "Thanesar|Kurukshetra|Haryana|India": {
+  "lat": 29.99304,
+  "lon": 76.82922,
+  "matched": "Thanesar, Kurukshetra, Haryana, India",
+  "precision": "town",
+  "query": "Thanesar, Kurukshetra, Haryana"
+ },
+ "The Ridge|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Theda|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
  "Thummala|Anantapur|Andhra Pradesh|India": {
   "lat": 14.44289,
   "lon": 77.77676,
   "matched": "Thummala, Dharmavaram, Sri Sathya Sai, Andhra Pradesh, India",
   "precision": "town",
   "query": "Thummala, Andhra Pradesh"
+ },
+ "Tijara|Alwar|Rajasthan|India": {
+  "lat": 27.93509,
+  "lon": 76.85223,
+  "matched": "Tijara, Tijara Tehsil, Khairthal-Tijara, Rajasthan, 301411, India",
+  "precision": "town",
+  "query": "Tijara, Rajasthan"
+ },
+ "Tiruchirappalli|Tiruchirappalli|Tamil Nadu|India": {
+  "lat": 10.80711,
+  "lon": 78.68809,
+  "matched": "Tiruchirappalli, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Tiruchirappalli, Tiruchirappalli, Tamil Nadu"
+ },
+ "Tirumalarayanapatnam|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Tirunelveli|Tirunelveli|Tamil Nadu|India": {
+  "lat": 8.73317,
+  "lon": 77.71026,
+  "matched": "Tirunelveli, Tamil Nadu, 627001, India",
+  "precision": "town",
+  "query": "Tirunelveli, Tirunelveli, Tamil Nadu"
+ },
+ "Tiruparankunram|Madurai|Tamil Nadu|India": {
+  "lat": 9.92612,
+  "lon": 78.1141,
+  "matched": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Madurai, Tamil Nadu"
+ },
+ "Tolaja|Bhavnagar|Gujarat|India": {
+  "lat": 21.77188,
+  "lon": 72.14164,
+  "matched": "Bhavnagar, Bhavnagar Taluka, Bhavnagar, Gujarat, 364001, India",
+  "precision": "district",
+  "query": "Bhavnagar, Gujarat"
+ },
+ "Tonnur|Mysuru|Karnataka|India": {
+  "lat": 16.51092,
+  "lon": 76.93369,
+  "matched": "Tonnuru, Shahapura taluku, Yadgir, Karnataka, India",
+  "precision": "town",
+  "query": "Tonnur, Karnataka"
+ },
+ "Tribeni|Hooghly|West Bengal|India": {
+  "lat": 22.90994,
+  "lon": 88.01208,
+  "matched": "Hooghly, West Bengal, India",
+  "precision": "district",
+  "query": "Hooghly, West Bengal"
+ },
+ "Tughlaqabad|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "Turkpalem|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Udayagiri|Nellore|Andhra Pradesh|India": {
+  "lat": 14.9383,
+  "lon": 79.31136,
+  "matched": "Udayagiri, Sri Potti Sriramulu Nellore, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Udayagiri, Nellore, Andhra Pradesh"
+ },
+ "Udaypur|Vidisha|Madhya Pradesh|India": {
+  "lat": 23.86325,
+  "lon": 78.07341,
+  "matched": "Udaypur, Basoda Tahsil, Vidisha, Madhya Pradesh, 464340, India",
+  "precision": "town",
+  "query": "Udaypur, Vidisha, Madhya Pradesh"
+ },
+ "Udbal|Bidar|Karnataka|India": {
+  "lat": 15.97358,
+  "lon": 76.81512,
+  "matched": "Udbal, Manvi taluku, Raichur, Karnataka, India",
+  "precision": "town",
+  "query": "Udbal, Karnataka"
+ },
+ "Ujhani|Budaun|Uttar Pradesh|India": {
+  "lat": 28.00185,
+  "lon": 79.00874,
+  "matched": "Ujhani, Budaun, Badaun, Uttar Pradesh, 243639, India",
+  "precision": "town",
+  "query": "Ujhani, Budaun, Uttar Pradesh"
+ },
+ "Ujhari|Moradabad|Uttar Pradesh|India": {
+  "lat": 28.65861,
+  "lon": 78.35608,
+  "matched": "Ujhari, Hasanpur, Amroha, Uttar Pradesh, 244242, India",
+  "precision": "town",
+  "query": "Ujhari, Uttar Pradesh"
+ },
+ "Ujjain|Ujjain|Madhya Pradesh|India": {
+  "lat": 23.18851,
+  "lon": 75.77166,
+  "matched": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+  "precision": "town",
+  "query": "Ujjain, Ujjain, Madhya Pradesh"
+ },
+ "Umri||Madhya Pradesh|India": {
+  "lat": 24.51635,
+  "lon": 81.38241,
+  "matched": "Umri, Gurh Tahsil, Rewa, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Umri, Madhya Pradesh"
+ },
+ "Una|Mehsana|Gujarat|India": {
+  "lat": 20.81989,
+  "lon": 71.03916,
+  "matched": "Una, Una Taluka, Gir Somnath, Gujarat, 362560, India",
+  "precision": "town",
+  "query": "Una, Gujarat"
+ },
+ "Unchod|Dewas|Madhya Pradesh|India": {
+  "lat": 23.34104,
+  "lon": 76.63928,
+  "matched": "Unchod, Shujalpur Tahsil, Shajapur, Madhya Pradesh, India",
+  "precision": "town",
+  "query": "Unchod, Madhya Pradesh"
+ },
+ "Uprai|Akola|Maharashtra|India": {
+  "lat": 20.76181,
+  "lon": 77.19212,
+  "matched": "Akola District, Maharashtra, India",
+  "precision": "district",
+  "query": "Akola, Maharashtra"
+ },
+ "Urancheri|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Usmanpur|Ahmedabad|Gujarat|India": {
+  "lat": 23.02154,
+  "lon": 72.58006,
+  "matched": "Ahmedabad, Gujarat, 380001, India",
+  "precision": "district",
+  "query": "Ahmedabad, Gujarat"
+ },
+ "Utagi|Vijayapura|Karnataka|India": {
+  "lat": 16.81442,
+  "lon": 75.89339,
+  "matched": "Vijayapura, Karnataka, India",
+  "precision": "district",
+  "query": "Vijayapura, Karnataka"
+ },
+ "Vad Nagar|Surendranagar|Gujarat|India": {
+  "lat": 22.82514,
+  "lon": 71.62097,
+  "matched": "Surendranagar, Gujarat, India",
+  "precision": "district",
+  "query": "Surendranagar, Gujarat"
+ },
+ "Vadodara|Vadodara|Gujarat|India": {
+  "lat": 22.29731,
+  "lon": 73.19426,
+  "matched": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+  "precision": "town",
+  "query": "Vadodara, Vadodara, Gujarat"
+ },
+ "Vadpalli|Krishna|Andhra Pradesh|India": {
+  "lat": 16.21355,
+  "lon": 81.02778,
+  "matched": "Krishna district, Andhra Pradesh, India",
+  "precision": "district",
+  "query": "Krishna, Andhra Pradesh"
+ },
+ "Vaijapur|Chhatrapati Sambhajinagar|Maharashtra|India": {
+  "lat": 19.9489,
+  "lon": 74.83325,
+  "matched": "Vaijapur, Chhatrapati Sambhajinagar District, Maharashtra, India",
+  "precision": "town",
+  "query": "Vaijapur, Chhatrapati Sambhajinagar, Maharashtra"
+ },
+ "Valikondapuram|Tiruchirappalli|Tamil Nadu|India": {
+  "lat": 10.80711,
+  "lon": 78.68809,
+  "matched": "Tiruchirappalli, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Tiruchirappalli, Tamil Nadu"
+ },
+ "Valinokkam|Ramanathapuram|Tamil Nadu|India": {
+  "lat": 9.16463,
+  "lon": 78.64516,
+  "matched": "Valinokkam, Kadaladi, Ramanathapuram, Tamil Nadu, 623528, India",
+  "precision": "town",
+  "query": "Valinokkam, Ramanathapuram, Tamil Nadu"
+ },
+ "Vanasthali|Junagadh|Gujarat|India": {
+  "lat": 21.52204,
+  "lon": 70.45825,
+  "matched": "Junagadh, Junagadh City Taluka, Junagadh, Gujarat, 362015, India",
+  "precision": "district",
+  "query": "Junagadh, Gujarat"
+ },
+ "Varanasi|Varanasi|Uttar Pradesh|India": {
+  "lat": 25.33565,
+  "lon": 83.00763,
+  "matched": "Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+  "precision": "town",
+  "query": "Varanasi, Varanasi, Uttar Pradesh"
+ },
+ "Vellore|North Arcot|Tamil Nadu|India": {
+  "lat": 12.90218,
+  "lon": 79.0611,
+  "matched": "Vellore, Tamil Nadu, India",
+  "precision": "town",
+  "query": "Vellore, Tamil Nadu"
+ },
+ "Vemalvada|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "Veraval|Junagadh|Gujarat|India": {
+  "lat": 20.91011,
+  "lon": 70.36528,
+  "matched": "Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362265, India",
+  "precision": "town",
+  "query": "Veraval, Gujarat"
+ },
+ "Vernag|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Vidisha|Vidisha|Madhya Pradesh|India": {
+  "lat": 23.52081,
+  "lon": 77.80632,
+  "matched": "Vidisha, Vidisha NagarTahsil, Vidisha, Madhya Pradesh, 464001, India",
+  "precision": "town",
+  "query": "Vidisha, Vidisha, Madhya Pradesh"
+ },
+ "Vijapur|Mehsana|Gujarat|India": {
+  "lat": 23.56155,
+  "lon": 72.7534,
+  "matched": "Vijapur, Vijapur Taluka, Mahesana, Gujarat, India",
+  "precision": "town",
+  "query": "Vijapur, Gujarat"
+ },
+ "Vijayapuram|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.83735,
+  "lon": 78.08324,
+  "matched": "Vijayapuram, Karur, Tamil Nadu, 639118, India",
+  "precision": "town",
+  "query": "Vijayapuram, Tamil Nadu"
+ },
+ "Vijayapura|Vijayapura|Karnataka|India": {
+  "lat": 16.82699,
+  "lon": 75.71754,
+  "matched": "Vijayapura, Bijapur Taluk, Vijayapura, Karnataka, 586101, India",
+  "precision": "town",
+  "query": "Vijayapura, Vijayapura, Karnataka"
+ },
+ "Vijayawada|Krishna|Andhra Pradesh|India": {
+  "lat": 16.531,
+  "lon": 80.63313,
+  "matched": "Vijayawada, Vijayawada Urban, NTR, Andhra Pradesh, 520001, India",
+  "precision": "town",
+  "query": "Vijayawada, Krishna, Andhra Pradesh"
  },
  "Vinukonda|Guntur|Andhra Pradesh|India": {
   "lat": 16.05223,
@@ -132,11 +5769,165 @@
   "precision": "town",
   "query": "Vinukonda, Andhra Pradesh"
  },
+ "Visakhapatnam|Visakhapatnam|Andhra Pradesh|India": {
+  "lat": 17.69355,
+  "lon": 83.29213,
+  "matched": "Visakhapatnam, Visakhapatnam Urban, Visakhapatnam, Andhra Pradesh, 530001, India",
+  "precision": "town",
+  "query": "Visakhapatnam, Visakhapatnam, Andhra Pradesh"
+ },
+ "Vishalgarh|Kolhapur|Maharashtra|India": {
+  "lat": 16.70284,
+  "lon": 74.24053,
+  "matched": "Kolhapur, Karvir, Kolhapur District, Maharashtra, 416003, India",
+  "precision": "district",
+  "query": "Kolhapur, Maharashtra"
+ },
  "Vutukuru|Anantapur|Andhra Pradesh|India": {
   "lat": 14.67832,
   "lon": 77.6065,
   "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
   "precision": "district",
   "query": "Anantapur, Andhra Pradesh"
+ },
+ "Wadayarkari|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
+ },
+ "Wadhwan|Surendranagar|Gujarat|India": {
+  "lat": 22.67406,
+  "lon": 71.69372,
+  "matched": "Wadhwan Taluka, Surendranagar, Gujarat, India",
+  "precision": "town",
+  "query": "Wadhwan, Surendranagar, Gujarat"
+ },
+ "Walajahbad|Chengalpattu|Tamil Nadu|India": {
+  "lat": 12.68409,
+  "lon": 79.98364,
+  "matched": "Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",
+  "precision": "district",
+  "query": "Chengalpattu, Tamil Nadu"
+ },
+ "Walajahnagar|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Wali-Muhammad-Petta|North Arcot|Tamil Nadu|India": {
+  "lat": 12.5,
+  "lon": 79.0,
+  "matched": "North Arcot, Tiruvannamalai, Tamil Nadu, India",
+  "precision": "district",
+  "query": "North Arcot, Tamil Nadu"
+ },
+ "Warachkuri|South Arcot|Tamil Nadu|India": {
+  "lat": 11.5,
+  "lon": 79.41667,
+  "matched": "South Arcot, Cuddalore, Tamil Nadu, 607804, India",
+  "precision": "district",
+  "query": "South Arcot, Tamil Nadu"
+ },
+ "Wazirabad|Delhi|Delhi|India": {
+  "lat": 28.72976,
+  "lon": 77.22128,
+  "matched": "Wazirabad, Civil Lines, Delhi, North Delhi, Delhi, 110084, India",
+  "precision": "town",
+  "query": "Wazirabad, Delhi, Delhi"
+ },
+ "Wular Lake|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "Yadavalli|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.47383,
+  "lon": 79.53803,
+  "matched": "Yadavalli, Kanigiri, Markapuram, Andhra Pradesh, 523245, India",
+  "precision": "town",
+  "query": "Yadavalli, Andhra Pradesh"
+ },
+ "Yadgir|Kalaburagi|Karnataka|India": {
+  "lat": 16.57441,
+  "lon": 76.92544,
+  "matched": "Yadgir, Karnataka, India",
+  "precision": "town",
+  "query": "Yadgir, Karnataka"
+ },
+ "Yeshir|Ratnagiri|Maharashtra|India": {
+  "lat": 17.28261,
+  "lon": 73.45698,
+  "matched": "Ratnagiri, Maharashtra, India",
+  "precision": "district",
+  "query": "Ratnagiri, Maharashtra"
+ },
+ "Zafarabad|Jaunpur|Uttar Pradesh|India": {
+  "lat": 25.79671,
+  "lon": 82.4889,
+  "matched": "Jaunpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Jaunpur, Uttar Pradesh"
+ },
+ "Zafargarh|Warangal|Telangana|India": {
+  "lat": 17.98206,
+  "lon": 79.5971,
+  "matched": "Warangal, Warangal mandal, Warangal, Telangana, 506002, India",
+  "precision": "district",
+  "query": "Warangal, Telangana"
+ },
+ "Zuhrapur|Kurnool|Andhra Pradesh|India": {
+  "lat": 15.83093,
+  "lon": 78.04254,
+  "matched": "Kurnool, Andhra Pradesh, 518001, India",
+  "precision": "district",
+  "query": "Kurnool, Andhra Pradesh"
+ },
+ "Zukur|Kashmir|Jammu and Kashmir|India": {
+  "lat": 34.07556,
+  "lon": 74.71824,
+  "matched": "Kashmir Division, Jammu and Kashmir, India",
+  "precision": "district",
+  "query": "Kashmir, Jammu and Kashmir"
+ },
+ "|Delhi|Delhi|India": {
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "matched": "Delhi, Old Delhi, Delhi, India",
+  "precision": "district",
+  "query": "Delhi, Delhi"
+ },
+ "|Hyderabad|Telangana|India": {
+  "lat": 17.36059,
+  "lon": 78.47406,
+  "matched": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "precision": "district",
+  "query": "Hyderabad, Telangana"
+ },
+ "|Saharanpur|Uttar Pradesh|India": {
+  "lat": 29.98568,
+  "lon": 77.50406,
+  "matched": "Saharanpur, Uttar Pradesh, India",
+  "precision": "district",
+  "query": "Saharanpur, Uttar Pradesh"
+ },
+ "|Sehore|Madhya Pradesh|India": {
+  "lat": 23.115,
+  "lon": 77.06654,
+  "matched": "Sehore, Madhya Pradesh, India",
+  "precision": "district",
+  "query": "Sehore, Madhya Pradesh"
+ },
+ "|Thanjavur|Tamil Nadu|India": {
+  "lat": 10.65904,
+  "lon": 79.20143,
+  "matched": "Thanjavur, Tamil Nadu, India",
+  "precision": "district",
+  "query": "Thanjavur, Tamil Nadu"
  }
 }
