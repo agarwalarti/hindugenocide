@@ -1,0 +1,46 @@
+name: Geocode temples
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Number of places to look up this run (0 = all)"
+        default: "0"
+        required: true
+      retry_failed:
+        description: "Look up places that failed earlier"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run geocoder
+        env:
+          LIMIT: ${{ inputs.limit }}
+          RETRY: ${{ inputs.retry_failed }}
+        run: |
+          case "$LIMIT" in ''|*[!0-9]*) echo "limit must be a number"; exit 1;; esac
+          ARGS="--limit $LIMIT"
+          if [ "$RETRY" = "true" ]; then ARGS="$ARGS --retry-failed"; fi
+          python scripts/geocode_temples.py $ARGS
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/temples-under-masjids.csv data/temples-geocode-cache.json data/temples-geocode-review.csv
+          git diff --cached --quiet || git commit -m "Update temple coordinates"
+          git push
