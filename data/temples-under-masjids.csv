@@ -1,38 +1,38 @@
 ﻿id,mosque,temple_evidence,town,district,state,country,place_as_listed,lat,lon,precision
-1,Masjid in the Fort on the hill,Temple Site,Mahur,Adilabad,Telangana,India,"Mahur, Adilabad, Andhra Pradesh",,,
-2,Gateway to Hill Fort,Temple materials,Gooty,Anantapur,Andhra Pradesh,India,"Gooty, Anantpur, Andhra Pradesh",,,
-3,Jami Masjid,Temple materials,Kadiri,Anantapur,Andhra Pradesh,India,"Kadiri, Anantpur, Andhra Pradesh",,,
-4,Masjid in the bazar,Temple materials,Konakondla,Anantapur,Andhra Pradesh,India,"Konakondla, Anantpur, Andhra Pradesh",,,
-5,Fort,Temple materials,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-6,Masjid in the Fort,Converted Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-7,Sher Khans Masjid (1546),Converted Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-8,Dargah of Babayya,Converted Azvara Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-9,Jami Masjid (1664-65),Temple site,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-10,Dargah of Shah Fakbrud-din (1293-94),Temple site,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",,,
-11,Jami Masjid (1695-96),Temple site,Tadpatri,Anantapur,Andhra Pradesh,India,"Tadpatri, Anantpur, Andhra Pradesh",,,
-12,Idgah completed in 1725-26,Temple site,Tadpatri,Anantapur,Andhra Pradesh,India,"Tadpatri, Anantpur, Andhra Pradesh",,,
-13,Masjid (1674-75),Temple site,Thummala,Anantapur,Andhra Pradesh,India,"Thummala, Anantpur, Andhra Pradesh",,,
-14,Bhap Sahib-ki-Masjid (1692),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",,,
-15,Idgah (1717-18),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",,,
-16,Bahadur Khan-ki-Masjid (1722-23),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",,,
-17,Dargah of Shah Aminud-Din Gesu Daraz (1736-37),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",,,
-18,Masjid Temple site,Temple site,Duvvuru,Anantapur,Andhra Pradesh,India,"Duvvuru, Anantpur, Andhra Pradesh",,,
-19,Jami Masjid (1690-91) Temple site,Temple site,Gandikot,Anantapur,Andhra Pradesh,India,"Gandikot, Anantpur, Andhra Pradesh",,,
-20,Masjid,Temple site,Gangapuru,Anantapur,Andhra Pradesh,India,"Gangapuru, Anantpur, Andhra Pradesh",,,
-21,Dastgiri Dargah,Temple site,Gundlakunta,Anantapur,Andhra Pradesh,India,"Gundlakunta, Anantpur, Andhra Pradesh",,,
-22,Fort and several other Muslim buildings,Temple Materials used,Gurrumkonda,Anantapur,Andhra Pradesh,India,"Gurrumkonda, Anantpur, Andhra Pradesh",,,
-23,Jami Masjid (1794-95),Temple site,Jammalmaduguu,Anantapur,Andhra Pradesh,India,"Jammalmaduguu, Anantpur, Andhra Pradesh",,,
-24,Dargah of Dastgir Swami,Converted Jangam temple,Jangalapalle,Anantapur,Andhra Pradesh,India,"Jangalapalle, Anantpur, Andhra Pradesh",,,
-25,Qutb Shahi Masjid (restored in 1808),Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",,,
-26,Jami Masjid (1701),Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",,,
-27,Dargah of Bismillah Khan Qadiri,Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",,,
-28,Fort and Gateways,Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",,,
-29,Chowk-ki-Masjid,Temple site,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",,,
-30,Masjid at Naligoto,Temple site,Vutukuru,Anantapur,Andhra Pradesh,India,"Vutukuru, Anantpur, Andhra Pradesh",,,
-31,Masjid at Puttumiyyapeta,Temple site,Vutukuru,Anantapur,Andhra Pradesh,India,"Vutukuru, Anantpur, Andhra Pradesh",,,
-32,Masjid,Temple materials used,Bikkavolu,East Godavari,Andhra Pradesh,India,"Bikkavolu, EAST GODAVARI, Andhra Pradesh",,,
-33,Dargah of Shah Haidri (1609),Temple site,Nizampatnam,Guntur,Andhra Pradesh,India,"Nizampatnam, Guntur, Andhra Pradesh",,,
-34,Jami Masjid (1640-41),Temple site,Vinukonda,Guntur,Andhra Pradesh,India,"Vinukonda, Guntur, Andhra Pradesh",,,
+1,Masjid in the Fort on the hill,Temple Site,Mahur,Adilabad,Telangana,India,"Mahur, Adilabad, Andhra Pradesh",19.67595,78.53399,district
+2,Gateway to Hill Fort,Temple materials,Gooty,Anantapur,Andhra Pradesh,India,"Gooty, Anantpur, Andhra Pradesh",15.12279,77.63601,town
+3,Jami Masjid,Temple materials,Kadiri,Anantapur,Andhra Pradesh,India,"Kadiri, Anantpur, Andhra Pradesh",14.10823,78.16107,town
+4,Masjid in the bazar,Temple materials,Konakondla,Anantapur,Andhra Pradesh,India,"Konakondla, Anantpur, Andhra Pradesh",15.10729,77.36429,town
+5,Fort,Temple materials,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+6,Masjid in the Fort,Converted Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+7,Sher Khans Masjid (1546),Converted Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+8,Dargah of Babayya,Converted Azvara Temple,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+9,Jami Masjid (1664-65),Temple site,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+10,Dargah of Shah Fakbrud-din (1293-94),Temple site,Penukonda,Anantapur,Andhra Pradesh,India,"Penukonda, Anantpur, Andhra Pradesh",14.08468,77.59665,town
+11,Jami Masjid (1695-96),Temple site,Tadpatri,Anantapur,Andhra Pradesh,India,"Tadpatri, Anantpur, Andhra Pradesh",14.89153,78.02084,town
+12,Idgah completed in 1725-26,Temple site,Tadpatri,Anantapur,Andhra Pradesh,India,"Tadpatri, Anantpur, Andhra Pradesh",14.89153,78.02084,town
+13,Masjid (1674-75),Temple site,Thummala,Anantapur,Andhra Pradesh,India,"Thummala, Anantpur, Andhra Pradesh",14.44289,77.77676,town
+14,Bhap Sahib-ki-Masjid (1692),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",14.47529,78.82169,town
+15,Idgah (1717-18),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",14.47529,78.82169,town
+16,Bahadur Khan-ki-Masjid (1722-23),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",14.47529,78.82169,town
+17,Dargah of Shah Aminud-Din Gesu Daraz (1736-37),Temple site,Kadapa,Anantapur,Andhra Pradesh,India,"Cuddapah, Anantpur, Andhra Pradesh",14.47529,78.82169,town
+18,Masjid Temple site,Temple site,Duvvuru,Anantapur,Andhra Pradesh,India,"Duvvuru, Anantpur, Andhra Pradesh",14.55112,79.83366,town
+19,Jami Masjid (1690-91) Temple site,Temple site,Gandikot,Anantapur,Andhra Pradesh,India,"Gandikot, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+20,Masjid,Temple site,Gangapuru,Anantapur,Andhra Pradesh,India,"Gangapuru, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+21,Dastgiri Dargah,Temple site,Gundlakunta,Anantapur,Andhra Pradesh,India,"Gundlakunta, Anantpur, Andhra Pradesh",14.95615,78.41157,town
+22,Fort and several other Muslim buildings,Temple Materials used,Gurrumkonda,Anantapur,Andhra Pradesh,India,"Gurrumkonda, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+23,Jami Masjid (1794-95),Temple site,Jammalmaduguu,Anantapur,Andhra Pradesh,India,"Jammalmaduguu, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+24,Dargah of Dastgir Swami,Converted Jangam temple,Jangalapalle,Anantapur,Andhra Pradesh,India,"Jangalapalle, Anantpur, Andhra Pradesh",14.58402,77.63035,town
+25,Qutb Shahi Masjid (restored in 1808),Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+26,Jami Masjid (1701),Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+27,Dargah of Bismillah Khan Qadiri,Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+28,Fort and Gateways,Temple materials used,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+29,Chowk-ki-Masjid,Temple site,Siddhavatam,Anantapur,Andhra Pradesh,India,"Siddhavatam, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+30,Masjid at Naligoto,Temple site,Vutukuru,Anantapur,Andhra Pradesh,India,"Vutukuru, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+31,Masjid at Puttumiyyapeta,Temple site,Vutukuru,Anantapur,Andhra Pradesh,India,"Vutukuru, Anantpur, Andhra Pradesh",14.67832,77.6065,district
+32,Masjid,Temple materials used,Bikkavolu,East Godavari,Andhra Pradesh,India,"Bikkavolu, EAST GODAVARI, Andhra Pradesh",16.96101,82.04924,town
+33,Dargah of Shah Haidri (1609),Temple site,Nizampatnam,Guntur,Andhra Pradesh,India,"Nizampatnam, Guntur, Andhra Pradesh",15.90459,80.66684,town
+34,Jami Masjid (1640-41),Temple site,Vinukonda,Guntur,Andhra Pradesh,India,"Vinukonda, Guntur, Andhra Pradesh",16.05223,79.74213,town
 35,Masjid (1610),Temple site,Chikalgoda,Hyderabad,Telangana,India,"Chikalgoda, HYDERABAD, Andhra Pradesh",,,
 36,Masjid of Shah Wali (1601-02),Temple site,,Hyderabad,Telangana,India,"Dargah, HYDERABAD, Andhra Pradesh",,,
 37,Jami Masjid on Bala Hissar,Temple site,Golconda,Hyderabad,Telangana,India,"Golconda, HYDERABAD, Andhra Pradesh",,,

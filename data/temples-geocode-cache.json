@@ -1,0 +1,142 @@
+{
+ "Bikkavolu|East Godavari|Andhra Pradesh|India": {
+  "lat": 16.96101,
+  "lon": 82.04924,
+  "matched": "Bikkavolu, Biccavolu, East Godavari, Andhra Pradesh, 533343, India",
+  "precision": "town",
+  "query": "Bikkavolu, East Godavari, Andhra Pradesh"
+ },
+ "Duvvuru|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.55112,
+  "lon": 79.83366,
+  "matched": "Duvvuru, Sangam, Sri Potti Sriramulu Nellore, Andhra Pradesh, 524306, India",
+  "precision": "town",
+  "query": "Duvvuru, Andhra Pradesh"
+ },
+ "Gandikot|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ },
+ "Gangapuru|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ },
+ "Gooty|Anantapur|Andhra Pradesh|India": {
+  "lat": 15.12279,
+  "lon": 77.63601,
+  "matched": "Gooty, Anantapuramu, Andhra Pradesh, 515401, India",
+  "precision": "town",
+  "query": "Gooty, Anantapur, Andhra Pradesh"
+ },
+ "Gundlakunta|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.95615,
+  "lon": 78.41157,
+  "matched": "Gundlakunta, Peddamudium, YSR Kadapa, Andhra Pradesh, 516431, India",
+  "precision": "town",
+  "query": "Gundlakunta, Andhra Pradesh"
+ },
+ "Gurrumkonda|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ },
+ "Jammalmaduguu|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ },
+ "Jangalapalle|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.58402,
+  "lon": 77.63035,
+  "matched": "Jangalapalle, Anantapur, Anantapuramu, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Jangalapalle, Anantapur, Andhra Pradesh"
+ },
+ "Kadapa|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.47529,
+  "lon": 78.82169,
+  "matched": "Kadapa, YSR Kadapa, Andhra Pradesh, 516001, India",
+  "precision": "town",
+  "query": "Kadapa, Andhra Pradesh"
+ },
+ "Kadiri|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.10823,
+  "lon": 78.16107,
+  "matched": "Kadiri, Sri Sathya Sai, Andhra Pradesh, 515591, India",
+  "precision": "town",
+  "query": "Kadiri, Andhra Pradesh"
+ },
+ "Konakondla|Anantapur|Andhra Pradesh|India": {
+  "lat": 15.10729,
+  "lon": 77.36429,
+  "matched": "Konakondla, Vajrakarur, Anantapuramu, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Konakondla, Anantapur, Andhra Pradesh"
+ },
+ "Mahur|Adilabad|Telangana|India": {
+  "lat": 19.67595,
+  "lon": 78.53399,
+  "matched": "Adilabad, Adilabad Urban Mandal, Adilabad, Telangana, 504001, India",
+  "precision": "district",
+  "query": "Adilabad, Telangana"
+ },
+ "Nizampatnam|Guntur|Andhra Pradesh|India": {
+  "lat": 15.90459,
+  "lon": 80.66684,
+  "matched": "Nizampatnam, Bapatla, Andhra Pradesh, 522314, India",
+  "precision": "town",
+  "query": "Nizampatnam, Andhra Pradesh"
+ },
+ "Penukonda|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.08468,
+  "lon": 77.59665,
+  "matched": "Penukonda, Sri Sathya Sai, Andhra Pradesh, 515110, India",
+  "precision": "town",
+  "query": "Penukonda, Andhra Pradesh"
+ },
+ "Siddhavatam|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ },
+ "Tadpatri|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.89153,
+  "lon": 78.02084,
+  "matched": "Tadpatri Rural, TadIpatri, Anantapuramu, Andhra Pradesh, 515411, India",
+  "precision": "town",
+  "query": "Tadpatri, Anantapur, Andhra Pradesh"
+ },
+ "Thummala|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.44289,
+  "lon": 77.77676,
+  "matched": "Thummala, Dharmavaram, Sri Sathya Sai, Andhra Pradesh, India",
+  "precision": "town",
+  "query": "Thummala, Andhra Pradesh"
+ },
+ "Vinukonda|Guntur|Andhra Pradesh|India": {
+  "lat": 16.05223,
+  "lon": 79.74213,
+  "matched": "Vinukonda, Palnadu, Andhra Pradesh, 522647, India",
+  "precision": "town",
+  "query": "Vinukonda, Andhra Pradesh"
+ },
+ "Vutukuru|Anantapur|Andhra Pradesh|India": {
+  "lat": 14.67832,
+  "lon": 77.6065,
+  "matched": "Anantapur, Anantapuramu, Andhra Pradesh, 515001, India",
+  "precision": "district",
+  "query": "Anantapur, Andhra Pradesh"
+ }
+}
