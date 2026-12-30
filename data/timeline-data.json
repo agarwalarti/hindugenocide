@@ -66,7 +66,7 @@
     "year": "1561-1774",
     "sortYear": 1561,
     "category": "Christian Proselytization",
-    "title": "Atleast 16202 Hindus were tried under the Portuguese inquistion, charged with offences associated with practicing their own religion (Hinduism).",
+    "title": "Atleast 16202 Hindus were tried under the Portuguese inquistion for practicing Hinduism",
     "summary": "The setting up of the Goa Inquisition was requested by Jesuit missionary Francis Xavier from his headquarters Malacca in a letter dated 16 May 1546 to King John III of Portugal. Between the Inquisition's beginning in 1561 and its temporary abolition in 1774, at least 16,202 persons were brought to trial by the Inquisition.",
     "figure": "16,202",
     "figureLabel": "Tried under Portuguese Inquisition",
@@ -83,7 +83,7 @@
       "History"
     ],
     "image": "",
-    "link": "",
+    "link": "image/goa_inquisition.png",
     "historicalDate": "16-05"
   },
   {
@@ -92,7 +92,7 @@
     "sortYear": 1561,
     "category": "Christian Proselytization",
     "title": "Atleast 121 Hindus were brutally killed under the Portuguese Inquisition",
-    "summary": null,
+    "summary": "True number of Hindus murdered and tortured remains uncertain as most documents of the Portuguese inquisuition were burnt when their rule came to an end. The remaining documents confirm only 121 murders of Hindus for practicing Hinduism.",
     "figure": "121",
     "figureLabel": "Murdered",
     "number": 121,
@@ -106,7 +106,7 @@
     "tags": [
       "History"
     ],
-    "image": "",
+    "image": "image/goa_inquisition.png",
     "link": ""
   },
   {
