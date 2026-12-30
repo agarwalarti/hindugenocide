@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This page lives at <category>/<slug>.html, one folder below the
+       site root — the base tag below makes every relative path
+       (css/js/images/links/data) resolve correctly from that depth. -->
+  <base href="../">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Hindu Temples Converted to Mosques — Hindu Genocide</title>
+  <meta name="description" content="A map of 1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh." />
+  <link rel="canonical" href="https://hindugenocide.com/islamic-jihad/hindu-temples-converted-to-mosques.html" />
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn, iMessage) -->
+  <meta property="og:type"         content="article" />
+  <meta property="og:site_name"    content="Hindu Genocide" />
+  <meta property="og:title"        content="Hindu Temples Converted to Mosques" />
+  <meta property="og:description"  content="A map of 1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh." />
+  <meta property="og:url"          content="https://hindugenocide.com/islamic-jihad/hindu-temples-converted-to-mosques.html" />
+  <meta property="og:image"        content="https://hindugenocide.com/images/hindu-temples-converted-to-mosques.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@hindugenocide__" />
+  <meta name="twitter:title"       content="Hindu Temples Converted to Mosques" />
+  <meta name="twitter:description" content="A map of 1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh." />
+  <meta name="twitter:image"       content="https://hindugenocide.com/images/hindu-temples-converted-to-mosques.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Cabin:wght@500;600;700&family=Lora:ital,wght@0,500;1,500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <script src="js/partials.js" defer></script>
+
+  <style>
+    /* Map block — scoped to this page; uses the site's existing variables. */
+    .temple-map-figure{
+      margin-top: 2rem;
+      margin-bottom: 0;
+      border: 1px solid var(--paper-line);
+      background: var(--paper);
+    }
+    #temple-map{
+      height: 640px;
+      background: var(--paper-deep);
+    }
+    @media (max-width: 600px){
+      #temple-map{ height: 460px; }
+    }
+    .temple-map-figure figcaption{
+      font-family: var(--f-ui);
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      padding: 0.7em 1rem 0.2em;
+    }
+    .temple-map-figure .temple-map-note{
+      font-family: var(--f-ui);
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      padding: 0 1rem 0.8em;
+      margin: 0;
+    }
+    .temple-map-fallback{
+      padding: 2rem 1.5rem;
+      font-family: var(--f-ui);
+      color: var(--ink-soft);
+    }
+    .leaflet-tooltip,
+    .leaflet-popup-content{
+      font-family: var(--f-body);
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body data-page="islamic-jihad">
+
+  <div id="site-header"></div>
+
+  <article class="article">
+
+    <div class="article__hero">
+      <div class="container">
+        <div class="article__meta">
+          <span>Islamic Jihad</span>
+          <span>·</span>
+          <span>December 2026</span>
+        </div>
+
+        <h1>Hindu Temples Converted to Mosques</h1>
+        <p class="article__lede">
+          A map of 1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh.
+        </p>
+
+        <div class="fact-grid">
+          <div class="fact">
+            <div class="fact__label">Year</div>
+            <div class="fact__value">[Add period]</div>
+          </div>
+          <div class="fact">
+            <div class="fact__label">Number affected</div>
+            <div class="fact__value">1,862</div>
+          </div>
+          <div class="fact">
+            <div class="fact__label">Type</div>
+            <div class="fact__value">Temple Destruction</div>
+          </div>
+          <div class="fact">
+            <div class="fact__label">Location</div>
+            <div class="fact__value">India, Bangladesh</div>
+          </div>
+          <div class="fact">
+            <div class="fact__label">Temple impact</div>
+            <div class="fact__value">Converted</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== THE MAP =====
+         Reads data/temples-under-masjids.csv (columns used: mosque, town,
+         district, state, country, lat, lon, precision). Rows without lat/lon
+         are skipped. The temple_evidence column is not plotted. -->
+    <figure class="figure--wide temple-map-figure">
+      <div id="temple-map" role="region" aria-label="Map of mosques recorded as built on temple sites">
+        <noscript><p class="temple-map-fallback">The map needs JavaScript to display.</p></noscript>
+      </div>
+      <figcaption>
+        Each red dot is one entry in the list. Hover over a dot, or tap it on a phone, to see the name of the mosque; click it to see the town, district and state. Dots mark the centre of the town or district, and entries from the same town are spread slightly so that each can be selected. Zoom in to separate them.
+      </figcaption>
+      <p class="temple-map-note" id="temple-map-note"></p>
+    </figure>
+
+    <div class="article__body">
+
+      <nav class="toc" id="toc" aria-label="Table of contents"></nav>
+
+      <p>
+        This map plots the 1,862 entries in a list of mosques recorded as standing on temple sites, built from temple materials, or converted from temples.
+      </p>
+
+      <h2>About the list</h2>
+
+      <p>
+        The list has 1,862 entries in 849 distinct places across 21 Indian states and union territories, plus 25 entries in present-day Bangladesh. Uttar Pradesh has the most entries (300), followed by Karnataka (192), Tamil Nadu (175), Rajasthan (172) and Gujarat (170).
+      </p>
+
+      <p>
+        Grouped by how each entry describes the temple, 1,156 entries say the mosque stands on a temple site, 361 say temple materials were used in it, and 87 describe a converted temple. Eight entries describe the temple in other words, and 250 give no description of the temple. Twenty-five entries mention Jain temples and 21 mention Buddhist structures.
+      </p>
+
+      <h2>How the map was made</h2>
+
+      <p>
+        Each entry was placed using the town named in the list, or the centre of the district where no town is given. Old place names were updated to their current forms, for example Dacca to Dhaka, Allahabad to Prayagraj and Madras to Chennai, and districts that are now in Telangana are shown under Telangana. A dot marks the centre of the town and not the exact site of the mosque. Entries whose place could not be matched with confidence are left off the map and remain in the data.
+      </p>
+
+      <h2>Entries by state</h2>
+
+      <table>
+        <thead>
+          <tr><th>State or country</th><th>Entries</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Uttar Pradesh</td><td>300</td></tr>
+          <tr><td>Karnataka</td><td>192</td></tr>
+          <tr><td>Tamil Nadu</td><td>175</td></tr>
+          <tr><td>Rajasthan</td><td>172</td></tr>
+          <tr><td>Gujarat</td><td>170</td></tr>
+          <tr><td>Madhya Pradesh</td><td>150</td></tr>
+          <tr><td>Maharashtra</td><td>145</td></tr>
+          <tr><td>Andhra Pradesh</td><td>85</td></tr>
+          <tr><td>Bihar</td><td>78</td></tr>
+          <tr><td>West Bengal</td><td>77</td></tr>
+          <tr><td>Haryana</td><td>77</td></tr>
+          <tr><td>Delhi</td><td>72</td></tr>
+          <tr><td>Telangana</td><td>58</td></tr>
+          <tr><td>Jammu and Kashmir</td><td>52</td></tr>
+          <tr><td>Bangladesh</td><td>25</td></tr>
+          <tr><td>Punjab</td><td>14</td></tr>
+          <tr><td>Odisha</td><td>12</td></tr>
+          <tr><td>Assam</td><td>2</td></tr>
+          <tr><td>Kerala</td><td>2</td></tr>
+          <tr><td>Lakshadweep</td><td>2</td></tr>
+          <tr><td>Daman and Diu</td><td>1</td></tr>
+          <tr><td>Himachal Pradesh</td><td>1</td></tr>
+          <tr><td><strong>Total</strong></td><td><strong>1,862</strong></td></tr>
+        </tbody>
+      </table>
+
+      <div class="article__tags">
+        <h2>Type</h2>
+        <div class="tag-list">
+          <a href="posts.html?tag=Temple%20Destruction" class="tag-pill">Temple Destruction</a>
+        </div>
+      </div>
+
+      <div class="article__tags">
+        <h2>Tagged under</h2>
+        <div class="tag-list">
+          <a href="posts.html?tag=Hindu%20Temples" class="tag-pill">Hindu Temples</a>
+          <a href="posts.html?tag=Map" class="tag-pill">Map</a>
+        </div>
+      </div>
+
+      <div class="refs">
+        <h2>References</h2>
+        <ol>
+          <li>[Source of the list of mosques built on temple sites]</li>
+        </ol>
+      </div>
+
+      <!-- Citation box — title, URL, accessed date fill in automatically.
+           Only "Originally published" needs hand-editing. -->
+      <div class="citation-box">
+        <h2>How to cite this page</h2>
+        <p>
+          <a href="authors/arti-agarwal/">Arti Agarwal</a>.
+          &ldquo;<span class="citation-box__title"></span>.&rdquo;
+          <em>Hindu Genocide</em>. Originally published December 2026.
+          <a class="citation-box__url"></a>
+          (accessed <span class="citation-box__accessed"></span>).
+        </p>
+      </div>
+    </div>
+
+  </article>
+
+  <div id="site-footer"></div>
+
+  <!-- TABLE OF CONTENTS SCRIPT
+       Reads all h2 tags inside .article__body, assigns each an id,
+       and builds the TOC links. Hides the TOC if fewer than 2 sections.
+       The TOC excludes h2s inside .article__tags, .refs, and .citation-box
+       so "Type", "Tagged under", "References", and "How to cite" don't appear. -->
+  <script>
+  (function () {
+    const toc = document.getElementById('toc');
+    if (!toc) return;
+
+    // Only select content h2s — exclude tags, refs, citation box
+    const headings = [...document.querySelectorAll(
+      '.article__body h2:not(.article__tags h2):not(.refs h2):not(.citation-box h2)'
+    )];
+
+    if (headings.length < 2) { toc.remove(); return; }
+
+    const pagePath = window.location.pathname;
+
+    const links = headings.map((h, i) => {
+      const id = 'section-' + i;
+      h.id = id;
+      return `<li><a href="${pagePath}#${id}">${h.textContent.trim()}</a></li>`;
+    }).join('');
+
+    toc.innerHTML = `<p class="toc__label">In this article</p><ol>${links}</ol>`;
+  })();
+  </script>
+
+  <!-- MAP SCRIPT -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script>
+  (function () {
+    var CSV_URL   = 'data/temples-under-masjids.csv';
+    var DOT_COLOR = '#C1121F';           // red dots — change here if needed
+    var el   = document.getElementById('temple-map');
+    var note = document.getElementById('temple-map-note');
+
+    function fail(msg) {
+      el.innerHTML = '<p class="temple-map-fallback">' + msg + '</p>';
+    }
+
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (ch) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+      });
+    }
+
+    // Small CSV reader: handles quoted fields, commas and line breaks inside quotes, and a leading BOM.
+    function parseCSV(text) {
+      if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+      var rows = [], row = [], field = '', inQuotes = false, i, c;
+      for (i = 0; i < text.length; i++) {
+        c = text[i];
+        if (inQuotes) {
+          if (c === '"') {
+            if (text[i + 1] === '"') { field += '"'; i++; } else { inQuotes = false; }
+          } else { field += c; }
+        } else if (c === '"') { inQuotes = true; }
+        else if (c === ',')   { row.push(field); field = ''; }
+        else if (c === '\n')  { row.push(field); rows.push(row); row = []; field = ''; }
+        else if (c !== '\r')  { field += c; }
+      }
+      if (field !== '' || row.length) { row.push(field); rows.push(row); }
+      var head = rows.shift().map(function (h) { return h.trim(); });
+      return rows.filter(function (r) { return r.length > 1; }).map(function (r) {
+        var o = {};
+        head.forEach(function (h, j) { o[h] = r[j] || ''; });
+        return o;
+      });
+    }
+
+    if (typeof L === 'undefined') { fail('The map could not be loaded.'); return; }
+
+    fetch(CSV_URL)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (text) { draw(parseCSV(text)); })
+      .catch(function () { fail('The map data could not be loaded.'); });
+
+    function draw(rows) {
+      var pts = [];
+      rows.forEach(function (r) {
+        var lat = parseFloat(r.lat), lon = parseFloat(r.lon);
+        if (!isFinite(lat) || !isFinite(lon)) return;
+        pts.push({
+          lat: lat, lon: lon,
+          name: (r.mosque || '').trim() || 'Unknown',
+          place: [r.town, r.district, r.state || r.country].filter(Boolean).join(', '),
+          approx: r.precision === 'district'
+        });
+      });
+
+      var total = rows.length;
+      if (!pts.length) { fail('The map data is not available yet.'); return; }
+
+      // Entries that share a town have identical coordinates. Spread them on a
+      // small spiral (a few hundred metres) so each dot can be hovered.
+      var groups = {};
+      pts.forEach(function (p) {
+        var k = p.lat.toFixed(4) + ',' + p.lon.toFixed(4);
+        (groups[k] = groups[k] || []).push(p);
+      });
+      Object.keys(groups).forEach(function (k) {
+        var g = groups[k];
+        g.forEach(function (p, i) {
+          if (g.length === 1) { p.y = p.lat; p.x = p.lon; return; }
+          var angle = i * 2.399963, radius = 0.0035 * Math.sqrt(i);
+          p.y = p.lat + radius * Math.sin(angle);
+          p.x = p.lon + radius * Math.cos(angle) / Math.cos(p.lat * Math.PI / 180);
+        });
+      });
+
+      var map = L.map(el, { minZoom: 4, maxZoom: 14, scrollWheelZoom: false });
+      // Scroll-wheel zoom only after the map has been clicked, so the page still scrolls normally.
+      map.on('focus', function () { map.scrollWheelZoom.enable(); });
+      map.on('blur',  function () { map.scrollWheelZoom.disable(); });
+
+      L.tileLayer(
+        'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_2z75_1_075e1854e5ea4402ac4ee6f5',
+        {
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors ' +
+            '&copy; <a href="https://carto.com/attributions">CARTO</a>',
+          subdomains: 'abcd',
+          maxZoom: 20
+        }
+      ).addTo(map);
+
+      var renderer = L.canvas({ padding: 0.5 });
+      var bounds = L.latLngBounds([]);
+
+      pts.forEach(function (p) {
+        var marker = L.circleMarker([p.y, p.x], {
+          renderer: renderer,
+          radius: 4.5,
+          color: '#ffffff',
+          weight: 1,
+          fillColor: DOT_COLOR,
+          fillOpacity: 0.85
+        });
+        marker.bindTooltip(esc(p.name), { sticky: true, direction: 'top' });
+        marker.bindPopup(
+          '<strong>' + esc(p.name) + '</strong>' +
+          (p.place ? '<br>' + esc(p.place) : '') +
+          (p.approx ? '<br><em>Placed at the district centre</em>' : '')
+        );
+        marker.addTo(map);
+        bounds.extend([p.y, p.x]);
+      });
+
+      map.fitBounds(bounds, { padding: [24, 24] });
+
+      note.textContent = pts.length === total
+        ? 'All ' + total.toLocaleString('en-IN') + ' entries are shown.'
+        : pts.length.toLocaleString('en-IN') + ' of ' + total.toLocaleString('en-IN') +
+          ' entries are shown. The rest could not be matched to a town or district.';
+    }
+  })();
+  </script>
+
+</body>
+</html>
