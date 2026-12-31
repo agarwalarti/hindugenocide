@@ -110,30 +110,31 @@
     "link": ""
   },
   {
-    "id": 3,
-    "year": "1568",
-    "sortYear": 1568,
-    "category": "Islamic Jihad",
-    "title": "Akbar Killed 30,000 Hindus on Victory",
-    "summary": "After the siege of Chittorgarh, Akbar had the surviving defenders and 30,000 non-combatants massacred, their heads displayed on towers across the region.",
-    "figure": "30,000",
-    "figureLabel": "Murdered",
-    "number": 30000,
-    "type": [
-      "Murder"
-    ],
-    "geography": {
-      "country": "India",
-      "state": "Rajasthan"
-    },
-    "tags": [
-      "History",
-      "Islamic Invaders"
-    ],
-    "image": "",
-    "link": "islamic-jihad/akbar-killed-30000-hindus-on-victory/",
-    "historicalDate": "23-02"
+  "id": 3,
+  "year": "1556–1605 AD",
+  "sortYear": 1556,
+  "category": "Islamic Jihad",
+  "title": "Akbar's Persecution of Hindus",
+  "summary": "Akbar had around 30,000 Hindu non-combatants massacred after the siege of Chittorgarh, while his generals sold 500,000 Hindus into slavery.",
+  "figure": "5.38 Lakh",
+  "figureLabel": "Killed or enslaved",
+  "number": 538000,
+  "type": [
+    "Murder",
+    "Slavery"
+  ],
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
   },
+  "tags": [
+    "History",
+    "Islamic Invaders"
+  ],
+  "image": "images/akbar.jpeg",
+  "link": "islamic-jihad/akbar-persecution-of-hindus.html",
+  "historicalDate": "23-02"
+},
   {
     "id": 26,
     "year": "1608-1825",
