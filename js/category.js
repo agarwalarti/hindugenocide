@@ -38,9 +38,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
 
-  /* --- Filter and sort (newest first for category pages) --- */
+  /* --- Filter and sort (newest first for category pages) ---
+     Only entries that have a "link" are shown, so every card
+     leads to a page. --- */
   const filtered = entries
-    .filter((e) => e.category === categoryName)
+    .filter((e) => e.category === categoryName && e.link && e.link.trim())
     .sort((a, b) => b.sortYear - a.sortYear);
 
   /* --- Update count label --- */
