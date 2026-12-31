@@ -129,6 +129,80 @@ function barChart(canvasId, labels, values, valueLabel) {
   });
 }
 
+/* ---------- Polar chart for "by type of crime" ----------
+   Wedge colour runs from the lightest shade (#FDD4CD) through
+   oxblood (#770000) to dark maroon (#520D1B) as totals grow.
+   Chart.js cannot draw a log radius on a polar chart, so the
+   radius uses log10 of the total, while tooltips show the real figure. */
+function hexToRgb(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+
+function colorOnScale(t) {
+  const stops = ["#FDD4CD", "#770000", "#520D1B"].map(hexToRgb);
+  const pos = Math.min(Math.max(t, 0), 1) * (stops.length - 1);
+  const i = Math.min(Math.floor(pos), stops.length - 2);
+  const f = pos - i;
+  const c = stops[i].map((v, k) => Math.round(v + (stops[i + 1][k] - v) * f));
+  return `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
+}
+
+function polarChart(canvasId, totalsByLabel) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas || typeof Chart === "undefined") return;
+
+  const rows = Object.entries(totalsByLabel)
+    .filter(([, v]) => v > 0)
+    .sort((a, b) => b[1] - a[1]);
+
+  const labels = rows.map((r) => r[0]);
+  const real = rows.map((r) => r[1]);
+  const radius = real.map((v) => Math.log10(v + 1));
+
+  const lo = Math.min(...radius);
+  const hi = Math.max(...radius);
+  const colors = radius.map((r) => colorOnScale(hi === lo ? 1 : (r - lo) / (hi - lo)));
+
+  new Chart(canvas, {
+    type: "polarArea",
+    data: {
+      labels,
+      datasets: [
+        {
+          data: radius,
+          backgroundColor: colors,
+          borderColor: "#770000",
+          borderWidth: 0.5,
+        },
+      ],
+    },
+    options: {
+      responsive: true,
+      aspectRatio: 1.7,
+      plugins: {
+        legend: {
+          position: "right",
+          labels: { font: { family: "Cabin", size: 12 }, boxWidth: 14 },
+        },
+        tooltip: {
+          callbacks: {
+            label: (ctx) => `${formatNumber(real[ctx.dataIndex])} people`,
+          },
+        },
+      },
+      scales: {
+        r: {
+          beginAtZero: true,
+          ticks: { display: false },
+          grid: { color: "#D8D0C2" },
+          angleLines: { color: "#D8D0C2" },
+        },
+      },
+    },
+  });
+}
+
 function renderCharts(entries) {
   // By category — sum of "number" per category (no double-counting,
   // every entry has exactly one category).
@@ -147,7 +221,7 @@ function renderCharts(entries) {
       byType[t] = (byType[t] || 0) + (e.number || 0);
     });
   });
-  barChart("type-chart", Object.keys(byType), Object.values(byType), "People affected");
+  polarChart("type-chart", byType);
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
