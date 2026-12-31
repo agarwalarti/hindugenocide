@@ -57,8 +57,8 @@
       "Islamic Invaders",
       "History"
     ],
-    "image": "",
-    "link": "islamic-jihad/timur-slaughtered-enslaved-7-5-lakh-hindus-in-one-day/",
+    "image": "images/Timur_forensic.jpeg",
+    "link": "islamic-jihad/timur-slaughtered-enslaved-7-5-lakh-hindus-in-one-day",
     "historicalDate": "17-12"
   },
   {
@@ -931,8 +931,8 @@
     "tags": [
       "History"
     ],
-    "image": "",
-    "link": "",
+    "image": "images/noakhali-hindu-mahasabha.jpeg",
+    "link": "noakhali-massacre-of-1946-5000-hindus-killed-3-5l-forced-to-convert-to-islam",
     "peopleConverted": 350000
   },
   {
@@ -1085,8 +1085,8 @@
     "tags": [
       "History"
     ],
-    "image": "",
-    "link": ""
+    "image": "images/1950.jpg",
+    "link": "islamic-jihad/muslim-riots-of-east-bengal-in-1950-5-6m-hindus-massacred-or-estranged"
   },
   {
     "id": 58,
@@ -1251,8 +1251,8 @@
       "state": null
     },
     "tags": [],
-    "image": "",
-    "link": ""
+    "image": "images/1971.jpeg",
+    "link": "islamic-jihad/ruthless-massacre-of-hindus-in-1971-war-of-east-pakistan-2-5m-slaughtered"
   },
   {
     "id": 13,
@@ -3163,5 +3163,33 @@
   "templeFigure": "1,862 mosques mapped",
   "templesAffected": 1862,
   "templeFigureLabel": "Temples converted to mosques or built from their remains"
+},
+{
+  "id": 127,
+  "year": "1760–1790 AD",
+  "sortYear": 1760,
+  "category": "Islamic Jihad",
+  "title": "Tipu Sultan Killed, Enslaved 1.6L Hindus",
+  "summary": "Tipu Sultan attacked unarmed Kodava men, women and children, slaughtering more than 70,000 and enslaving 90,000 Hindus.",
+  "figure": "1.6 Lakh",
+  "figureLabel": "Killed or enslaved and forced to convert",
+  "number": 160000,
+  "type": [
+    "Murder",
+    "Slavery",
+    "Conversion"
+  ],
+  "geography": {
+    "country": "India",
+    "state": "Karnataka"
+  },
+  "tags": [
+    "Tipu Sultan",
+    "Kodavas",
+    "Islamic Invaders",
+    "History"
+  ],
+  "image": "images/tipu-sultan.jpeg",
+  "link": "islamic-jihad/tipu-sultan-killed-enslaved-1-6l-hindus.html"
 }
 ]
