@@ -130,21 +130,31 @@ function barChart(canvasId, labels, values, valueLabel) {
 }
 
 /* ---------- Polar chart for "by type of crime" ----------
-   Wedge colour runs from the lightest shade (#FDD4CD) through
-   oxblood (#770000) to dark maroon (#520D1B) as totals grow.
+   Wedge colour runs from the lightest shade (#FDD4CD) through salmon
+   (#FCA99C) and oxblood (#770000) to dark maroon (#520D1B) as totals grow.
    Chart.js cannot draw a log radius on a polar chart, so the
-   radius uses log10 of the total, while tooltips show the real figure. */
+   radius uses log10 of the total (rings mark 10, 100, 1,000 ... people),
+   while tooltips show the real figure. Colour follows the real total. */
 function hexToRgb(hex) {
   const n = parseInt(hex.slice(1), 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
 function colorOnScale(t) {
-  const stops = ["#FDD4CD", "#770000", "#520D1B"].map(hexToRgb);
-  const pos = Math.min(Math.max(t, 0), 1) * (stops.length - 1);
-  const i = Math.min(Math.floor(pos), stops.length - 2);
-  const f = pos - i;
-  const c = stops[i].map((v, k) => Math.round(v + (stops[i + 1][k] - v) * f));
+  // [position, colour]: lightest shade, salmon, oxblood, dark maroon
+  const stops = [
+    [0.0, "#FDD4CD"],
+    [0.35, "#FCA99C"],
+    [0.75, "#770000"],
+    [1.0, "#520D1B"],
+  ].map(([p, c]) => [p, hexToRgb(c)]);
+  t = Math.min(Math.max(t, 0), 1);
+  let i = 0;
+  while (i < stops.length - 2 && t > stops[i + 1][0]) i++;
+  const [p0, c0] = stops[i];
+  const [p1, c1] = stops[i + 1];
+  const f = (t - p0) / (p1 - p0);
+  const c = c0.map((v, k) => Math.round(v + (c1[k] - v) * f));
   return `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
 }
 
@@ -160,9 +170,10 @@ function polarChart(canvasId, totalsByLabel) {
   const real = rows.map((r) => r[1]);
   const radius = real.map((v) => Math.log10(v + 1));
 
-  const lo = Math.min(...radius);
-  const hi = Math.max(...radius);
-  const colors = radius.map((r) => colorOnScale(hi === lo ? 1 : (r - lo) / (hi - lo)));
+  // Colour follows the real total (square-root scale), so the large
+  // totals at the top of the chart get clearly different shades.
+  const maxReal = Math.max(...real);
+  const colors = real.map((v) => colorOnScale(Math.sqrt(v / maxReal)));
 
   new Chart(canvas, {
     type: "polarArea",
@@ -194,7 +205,14 @@ function polarChart(canvasId, totalsByLabel) {
       scales: {
         r: {
           beginAtZero: true,
-          ticks: { display: false },
+          ticks: {
+            stepSize: 1,
+            backdropColor: "rgba(255, 226, 217, 0.85)",
+            color: "#520D1B",
+            font: { family: "IBM Plex Mono", size: 10 },
+            // ring n marks 10^n people
+            callback: (v) => (v < 1 ? "" : formatNumber(Math.pow(10, v))),
+          },
           grid: { color: "#D8D0C2" },
           angleLines: { color: "#D8D0C2" },
         },
