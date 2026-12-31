@@ -3143,5 +3143,21 @@
   "image": "images/ghazni.jpg",
   "link": "islamic-jihad/hindus-slaughtered-by-islamists.html",
   "historicalDate": ""
+},
+{
+  "id": 126,
+  "year": "712",
+  "category": "Islamic Jihad",
+  "title": "Hindu Temples Converted to Mosques",
+  "summary": "Documented ~1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh.",
+  "figure": "2000+",
+  "figureLabel": "Temples Converted to Mosques",
+  "number": 1862,
+  "type": ["Temple Destruction"],
+  "geography": { "country": "India", "state": null },
+  "tags": ["Hindu Temples"],
+  "image": "images/sun_temple_martand.jpg",
+  "link": "islamic-jihad/hindu-temples-converted-to-mosques.html",
+  "historicalDate": ""
 }
 ]
