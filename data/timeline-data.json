@@ -3146,18 +3146,22 @@
 },
 {
   "id": 126,
-  "year": "712",
+  "year": "c. 712–18th Century CE",
+  "sortYear": 712,
   "category": "Islamic Jihad",
   "title": "Hindu Temples Converted to Mosques",
   "summary": "Documented ~1,862 mosques recorded as standing on temple sites, built from temple materials, or converted from temples, across India and Bangladesh.",
-  "figure": "2000+",
-  "figureLabel": "Temples Converted to Mosques",
-  "number": 1862,
+  "figure": "",
+  "figureLabel": "",
+  "number": 0,
   "type": ["Temple Destruction"],
   "geography": { "country": "India", "state": null },
-  "tags": ["Hindu Temples"],
+  "tags": ["Hindu Temples", "Islamic Invaders", "History"],
   "image": "images/sun_temple_martand.jpg",
   "link": "islamic-jihad/hindu-temples-converted-to-mosques.html",
-  "historicalDate": ""
+  "templeType": ["Converted"],
+  "templeFigure": "1,862 mosques mapped",
+  "templesAffected": 1862,
+  "templeFigureLabel": "Temples converted to mosques or built from their remains"
 }
 ]
